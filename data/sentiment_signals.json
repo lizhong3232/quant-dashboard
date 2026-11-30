@@ -1,22 +1,60 @@
 {
-  "audit_time": "2026-11-29 19:15:18",
+  "audit_time": "2026-11-29 19:30:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 16,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "601318.SS": {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "avg_sentiment": 0.0,
-      "news_count": 3,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-11-30 11:30:03",
+      "text": "【九洲集团：相关股权质押债务已全部还清，实控人后续暂无股份减持计划】九洲集团在投资者关系活动中表示，实控人在2015年通过股权质押融资参与公司发行股份购买资产事项，期间近10年一直未减持参与定增增持的股份。近两年减持该部分增持股份用于偿还上述股票质押融资本息。目前，相关股权质押债务已全部还清，实控人后续暂无股份减持计划。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 11:30:00",
+      "text": "【花旗：印度股市反弹15%后仍有吸引力】花旗集团表示，印度股市自低点反弹约15%之后，风险收益比依旧具备吸引力，支撑因素包括估值合理、盈利增长强劲，以及资金寻求AI交易之外的分散配置机会。花旗分析师苏伦德拉·戈亚尔与维吉特·贾因在报告中写道，印度股市当前估值较五年均值低约0.7个标准差。市场预期盈利复合年增速约16%，同时市场对AI交易的担忧，有望持续利好印度市场。本月外资机构流入势头强劲，规模约150亿美元，而本土机构在现货市场大约卖出60亿美元。，外资本月净流入约150亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 11:27:32",
+      "text": "【振华新材：10—11月6系三元材料销量同比实现大幅增长】振华新材在11月30日举行的2026年第三季度业绩说明会上表示，公司10—11月6系三元材料销量较去年同期实现大幅增长。公司目前产能利用率较2025年有所提升，主要得益于6系三元材料的放量。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 11:15:59",
+      "text": "【小摩研判：金价明年Q4上看4600美元】摩根大通策略师Yuxuan Tang日前表示，随着货币政策继续收紧，金价短期内可能仍将承压。但央行购金以及黄金作为货币贬值对冲工具的需求，将在中期支撑金价，预计2027年底金价将升至4600美元/盎司。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-11-30 11:11:42",
       "text": "【瑞银：看好同程旅行存在长远潜力，维持“买入”评级】瑞银发表研报指，看好同程旅行存在长远潜力，维持“买入”评级及目标价15.5港元不变。该行认为，国际/出境游及酒店管理成为长远关键增长动力，管理层指短期内会优先做大国际业务，目标于2027财年末占住宿及交通总收入10%至15%，对比目前为约7%至8%，经营利润率亦有空间由现约10%进一步改善；酒店管理方面，管理层预期2027财年收入同比增长15%至20%，受网络由约3800家持续扩张及独立酒店业主更倾向加盟支持，并目标将净利率由现约5%提升至5%至10%。",
@@ -111,102 +149,6 @@
         "sentiment_score": -1.0,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:46:30",
-      "text": "【中国燃气涨逾10% 公司净利润超预期、花旗上调其评级至中性】中国燃气股价一度上涨10.5%，创2022年12月以来最大盘中涨幅。该公司公布的上半年净利润超出预期，花旗分析师将该股评级从“卖出”上调至“中性”。花旗Pierre Lau等分析师在报告中写道，上调中国燃气评级，理由是该股股息收益率较高，2027财年预期股息收益率在7.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:44:10",
-      "text": "【中国AI大模型周调用量环比增近50%：DeepSeek单款模型达100万亿Token创历史新高】根据OpenRouter最新数据测算，上周（11月23日至29日）全球AI大模型总调用量为252万亿Token，环比增长20%。其中，上榜的AI大模型中，中国AI大模型周调用量达165.94万亿Token，环比增长49.28%；同期美国AI大模型周调用量为13.94万亿Token，环比下滑27.43%。中国大模型周调用量已达到美国的11.9倍，且连续31周超过美国，稳居全球首位。上周，全球调用量排名前五的AI大模型中，有四款中国大模型。其中，DeepSeek V4.1-Flash-1017连续六周位居第一，周调用量达100万亿Token，超过其余8款上榜模型之和，创历史新高。（每经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:40:03",
-      "text": "【主力资金：新易盛净卖出超14亿】截至目前，今日主力资金净流出46.55亿；净流入昨日涨停、昨日首板、半导体设备等板块，其中昨日涨停板块净流入56.46亿；净流出纳入富时罗素、MSCI中国、MSCI概念等板块，其中纳入富时罗素板块净流出88.99亿。\n  \n个股方面，光迅科技净买入4.74亿元位居首位，中国平安、海光信息、四川长虹主力资金净流入居前；新易盛净卖出14.03亿元位居首位，中际旭创、天孚通信、东方财富净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "601318.SS"
-        ],
-        "matched_names": [
-          "中国平安"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:34:59",
-      "text": "【英伟达重磅大会召开在即，黄仁勋或缺席】美东时间11月30日至12月3日，英伟达2026年收官重磅活动GTC DC大会将在华盛顿召开。本次大会内容涉及开放模型、AI工厂、物理AI、高性能计算等各个方面，试图覆盖计算基础设施、软件安全、机器人和企业应用的完整AI版图：物理AI连接机器人、自主系统与制造业，开放模型支持政府机构和企业在一方硬件上运行AI系统，智能体则涉及可自主执行任务的软件及其安全问题。目前，大会重磅演讲还未开启，根据英伟达官网公布的会议议程，12月1日的开幕演讲，主讲人由黄仁勋变为英伟达副总裁兼总经理伊恩•巴克（Ian Buck），巴克目前负责英伟达超大规模与高性能计算业务，其演讲主题为“英伟达全栈平台：加速美国创新、产业和经济增长”。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:34:42",
-      "text": "港股保险股持续走强，中国人寿(02628.HK)、中国人民保险集团(01339.HK)涨近6%，中国平安(02318.HK)涨超4%，中国太平(00966.HK)、新华保险(01336.HK)涨超3.5%，中国太保(02601.HK)涨超3%。",
-      "analysis": {
-        "matched_tickers": [
-          "601318.SS"
-        ],
-        "matched_names": [
-          "中国平安"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:28:21",
-      "text": "【迅策一度涨超13% 拟斥资最高5亿港元回购股份】11月30日，港股公司迅策开盘后快速拉升，盘中一度涨超13%。迅策在11月27日发布自愿性公告披露，公司拟在未来6个月内于公开市场动用最高5亿港元资金回购公司H股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "真金白银回购增持",
-        "sentiment_score": 0.85,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 10:26:18",
-      "text": "【保险板块持续走高】保险板块持续走高，新华保险、中国太保、中国人寿、中国平安纷纷上扬。",
-      "analysis": {
-        "matched_tickers": [
-          "601318.SS"
-        ],
-        "matched_names": [
-          "中国平安"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
