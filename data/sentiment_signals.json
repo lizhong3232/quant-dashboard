@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-11-29 20:30:17",
+  "audit_time": "2026-11-29 20:45:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 16,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -35,6 +35,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-11-30 12:36:03",
+      "text": "【中国贸促会：10月累计签发各类证书同比增长7.26%】今天上午，中国贸促会举办新闻发布会，对外公布了2026年10月份全国贸促系统累计签发原产地证书、商事证明书等各类证书情况。数据显示，2026年10月份，全国贸促系统累计签发原产地证书、商事证明书等各类证书70.46万份，同比增长7.26%。此外，11月份中国贸促会签发的全国首份电子商事证明书，实现全流程线上申办、审核和电子证书推送，大幅降低涉外商事认证综合成本，以数字化服务有效提升外贸企业国际竞争力。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 12:31:07",
+      "text": "日本10月煤油销售同比下降10.1%；日本10月汽油销售同比下降2.4%；日本10月石油产品总销量同比下降1.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 12:30:35",
+      "text": "日本10月原油进口同比增长4.4。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-11-30 12:16:07",
       "text": "【IDC：成本上涨与需求承压并行 预计2027年中国PCD出货量同比下降12.4%】IDC发布2027年中国PCD市场十大洞察指出，2027年，中国PCD(PC及平板)市场面临成本上涨与需求承压，AI普及推动产品形态、应用场景和采购方式演变。市场呈现总量承压、价值迁移与需求分化的格局。IDC预计，2027年中国PCD出货5827万台，同比下降12.4%；销售额2725亿元，同比下降6.0%。硬件成本推动2027年中国PC和平板价格继续上行。内存、存储及核心芯片涨价推高终端价格。2027年游戏PC出货同比增速预计为-9.6%，高价仍制约需求。",
@@ -182,18 +218,6 @@
     {
       "timestamp": "2026-11-30 11:30:00",
       "text": "【花旗：印度股市反弹15%后仍有吸引力】花旗集团表示，印度股市自低点反弹约15%之后，风险收益比依旧具备吸引力，支撑因素包括估值合理、盈利增长强劲，以及资金寻求AI交易之外的分散配置机会。花旗分析师苏伦德拉·戈亚尔与维吉特·贾因在报告中写道，印度股市当前估值较五年均值低约0.7个标准差。市场预期盈利复合年增速约16%，同时市场对AI交易的担忧，有望持续利好印度市场。本月外资机构流入势头强劲，规模约150亿美元，而本土机构在现货市场大约卖出60亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 11:27:32",
-      "text": "【振华新材：10—11月6系三元材料销量同比实现大幅增长】振华新材在11月30日举行的2026年第三季度业绩说明会上表示，公司10—11月6系三元材料销量较去年同期实现大幅增长。公司目前产能利用率较2025年有所提升，主要得益于6系三元材料的放量。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
