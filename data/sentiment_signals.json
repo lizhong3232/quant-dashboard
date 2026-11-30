@@ -1,12 +1,62 @@
 {
-  "audit_time": "2026-11-29 18:15:15",
+  "audit_time": "2026-11-29 18:30:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 8,
+  "relevant_events_found": 9,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "601318.SS": {
+      "ticker": "601318.SS",
+      "name": "中国平安",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-11-30 10:28:21",
+      "text": "【迅策一度涨超13% 拟斥资最高5亿港元回购股份】11月30日，港股公司迅策开盘后快速拉升，盘中一度涨超13%。迅策在11月27日发布自愿性公告披露，公司拟在未来6个月内于公开市场动用最高5亿港元资金回购公司H股。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "真金白银回购增持",
+        "sentiment_score": 0.85,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 10:26:18",
+      "text": "【保险板块持续走高】保险板块持续走高，新华保险、中国太保、中国人寿、中国平安纷纷上扬。",
+      "analysis": {
+        "matched_tickers": [
+          "601318.SS"
+        ],
+        "matched_names": [
+          "中国平安"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-11-30 10:15:20",
+      "text": "泰国证交所：提价交易规则仅适用于收盘价较前一日收盘价下跌10%或以上的证券，且仅在下一个交易日生效。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "产品景气提价",
+        "sentiment_score": 0.7,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-11-30 10:14:41",
       "text": "泰国证交所：根据提价规则，卖空订单的定价必须高于上一交易价格。",
@@ -70,30 +120,6 @@
     {
       "timestamp": "2026-11-30 09:43:54",
       "text": "【今年以来沪深两市披露近千单回购计划 产业资本真金白银进场】A股上市公司回购与重要股东增持持续升温，今年以来，沪深两市新增披露近千单上市公司回购计划，预计回购金额上限超3000亿元，已接近去年全年的2倍，创单年度回购计划金额历史新高。 10月8日以来，沪深上市公司共新增披露400余单回购计划，预计回购金额上限超900亿元，新增披露近1500单回购实施进展。新增控股股东、实际控制人、董事、高管增持计划133单，预计增持金额上限近200亿元，新增披露股东增持实施进展300余单。 市场人士分析，上市公司集中披露回购、增持计划，反映产业资本对A股估值底部的认可度持续抬升。大规模回购叠加实控人、高管增持，是来自产业端的直接信心信号。密集披露实施进展，也意味着不再停留在预案层面，而是逐步转化为实实在在的进场资金，有助于对冲市场短期抛压，修复投资者预期，为市场企稳积蓄持续的内生动力。（央视财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 09:43:22",
-      "text": "【美团盘初涨逾2% 花旗称第三季度营收超预期】美团周一盘初涨约2.3%，此前花旗表示该公司第三季度收入及核心业务利润超预期，新业务大幅减亏，但净利润逊预期。花旗维持对美团的“买入”评级，并将目标价由120港元微调至121港元。分析师Alicia Yap等在报告中表示，美团将第三季度外卖利润率改善归因于行业竞争趋于理性、客单价结构优化，美团闪购在用户消费频次提升及即时零售供给扩张的支撑下保持健康增长；小象超市和Keeta均保持高速增长且运营效率持续提升。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-11-30 09:40:09",
-      "text": "【11月份中国制造业采购经理指数为49.4% 重回扩张区间】国家统计局服务业调查中心企业景气处副处长孙世淼表示，从行业看，邮政、电信、广播电视及卫星传输服务、货币金融服务等行业商务活动指数位于55%以上较高景气区间，业务总量增长较快。从预期看，非制造业业务活动预期指数较上月上升，稳定在54%以上。建筑业以及零售、住宿和餐饮等部分节日消费相关行业预期较上月均有上升，意味着企业对年底投资与消费增长保持乐观预期。（央视新闻）",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
