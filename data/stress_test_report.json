@@ -1,100 +1,100 @@
 {
   "tail_risk_metrics": {
-    "var_99_1d_pct": 2.0827120125163536,
-    "var_99_1d_cny": 19344.574069361166,
-    "cvar_99_1d_pct": 2.693655297549058,
-    "cvar_99_1d_cny": 25019.116472952926,
-    "var_99_5d_pct": 4.178194101615482,
-    "var_99_5d_cny": 38807.75872474782,
-    "cvar_99_5d_pct": 4.818693690334626,
-    "cvar_99_5d_cny": 44756.82497150313
+    "var_99_1d_pct": 1.7050798275492762,
+    "var_99_1d_cny": 16352.698865734108,
+    "cvar_99_1d_pct": 2.3681955949304423,
+    "cvar_99_1d_cny": 22712.36149378254,
+    "var_99_5d_pct": 2.999496418789942,
+    "var_99_5d_cny": 28766.90046578026,
+    "cvar_99_5d_pct": 3.838106156846792,
+    "cvar_99_5d_cny": 36809.65147998139
   },
   "scenarios": [
     {
       "scenario_key": "2015_CRASH_CASCADE",
       "scenario_name": "2015式千股跌停流动性踩踏",
       "desc": "场外配资杠杆去化，市场无差别跌停，流动性冻结 75%，强行变现折价 6.5%",
-      "pre_nav": 928816.56,
-      "post_nav": 845130.76,
-      "total_pnl_cny": -83685.80000000005,
-      "total_pnl_pct": -9.009938410228177,
+      "pre_nav": 959057.67,
+      "post_nav": 879760.6100000001,
+      "total_pnl_cny": -79297.05999999994,
+      "total_pnl_pct": -8.268226456079532,
       "bench_shock_pct": -9.5,
-      "relative_alpha_pct": 0.49006158977182324,
-      "cash_survival_ratio": 20.40850577962634,
-      "emergency_cash_available": 362945.353,
-      "frozen_liquidity_cny": 468944.39999999997,
-      "frozen_ratio_pct": 69.71573125011707,
+      "relative_alpha_pct": 1.2317735439204682,
+      "cash_survival_ratio": 30.10462925817967,
+      "emergency_cash_available": 445378.97490000003,
+      "frozen_liquidity_cny": 421831.4,
+      "frozen_ratio_pct": 68.6002942144854,
       "stock_details": [
-        {
-          "ticker": "600436.SS",
-          "name": "片仔癀",
-          "pre_mv": 128300.0,
-          "shock_pct": -10.0,
-          "post_mv": 115470.0,
-          "pnl_cny": -12830.0,
-          "is_frozen": true
-        },
-        {
-          "ticker": "300750.SZ",
-          "name": "宁德时代",
-          "pre_mv": 41684.0,
-          "shock_pct": -10.0,
-          "post_mv": 37515.6,
-          "pnl_cny": -4168.4000000000015,
-          "is_frozen": false
-        },
         {
           "ticker": "601166.SS",
           "name": "兴业银行",
-          "pre_mv": 124928.0,
+          "pre_mv": 113316.0,
           "shock_pct": -10.0,
-          "post_mv": 112435.2,
-          "pnl_cny": -12492.800000000003,
-          "is_frozen": false
-        },
-        {
-          "ticker": "000858.SZ",
-          "name": "五粮液",
-          "pre_mv": 100254.0,
-          "shock_pct": -10.0,
-          "post_mv": 90228.6,
-          "pnl_cny": -10025.399999999994,
+          "post_mv": 101984.40000000001,
+          "pnl_cny": -11331.599999999991,
           "is_frozen": true
         },
         {
           "ticker": "688981.SS",
           "name": "中芯国际",
-          "pre_mv": 134200.0,
+          "pre_mv": 107176.0,
           "shock_pct": -16.0,
-          "post_mv": 112728.0,
-          "pnl_cny": -21472.0,
-          "is_frozen": true
-        },
-        {
-          "ticker": "600584.SS",
-          "name": "长电科技",
-          "pre_mv": 103818.0,
-          "shock_pct": -10.0,
-          "post_mv": 93436.2,
-          "pnl_cny": -10381.800000000003,
-          "is_frozen": true
+          "post_mv": 90027.84,
+          "pnl_cny": -17148.160000000003,
+          "is_frozen": false
         },
         {
           "ticker": "601985.SS",
           "name": "中国核电",
-          "pre_mv": 63424.0,
+          "pre_mv": 57407.0,
           "shock_pct": -10.0,
-          "post_mv": 57081.6,
-          "pnl_cny": -6342.4000000000015,
-          "is_frozen": true
+          "post_mv": 51666.3,
+          "pnl_cny": -5740.699999999997,
+          "is_frozen": false
         },
         {
           "ticker": "601225.SS",
           "name": "陕西煤业",
-          "pre_mv": 59730.0,
+          "pre_mv": 106080.0,
           "shock_pct": -10.0,
-          "post_mv": 53757.0,
-          "pnl_cny": -5973.0,
+          "post_mv": 95472.0,
+          "pnl_cny": -10608.0,
+          "is_frozen": true
+        },
+        {
+          "ticker": "002415.SZ",
+          "name": "海康威视",
+          "pre_mv": 90639.0,
+          "shock_pct": -10.0,
+          "post_mv": 81575.1,
+          "pnl_cny": -9063.899999999994,
+          "is_frozen": true
+        },
+        {
+          "ticker": "600028.SS",
+          "name": "中国石化",
+          "pre_mv": 90965.0,
+          "shock_pct": -10.0,
+          "post_mv": 81868.5,
+          "pnl_cny": -9096.5,
+          "is_frozen": true
+        },
+        {
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "pre_mv": 71684.0,
+          "shock_pct": -15.0,
+          "post_mv": 60931.4,
+          "pnl_cny": -10752.599999999999,
+          "is_frozen": true
+        },
+        {
+          "ticker": "601138.SS",
+          "name": "工业富联",
+          "pre_mv": 57096.0,
+          "shock_pct": -10.0,
+          "post_mv": 51386.4,
+          "pnl_cny": -5709.5999999999985,
           "is_frozen": false
         }
       ]
@@ -103,87 +103,87 @@
       "scenario_key": "2020_PANDEMIC_SHOCK",
       "scenario_name": "2020疫情无差别流动性休克",
       "desc": "突发黑天鹅首日跳空低开，医药器械逆势暴涨，周期大金融消费普遍重挫",
-      "pre_nav": 928816.56,
-      "post_nav": 874775.21,
-      "total_pnl_cny": -54041.35000000009,
-      "total_pnl_pct": -5.818301732260252,
+      "pre_nav": 959057.67,
+      "post_nav": 918888.645,
+      "total_pnl_cny": -40169.02500000002,
+      "total_pnl_pct": -4.188384729773343,
       "bench_shock_pct": -7.8,
-      "relative_alpha_pct": 1.9816982677397474,
-      "cash_survival_ratio": 19.71690075670983,
-      "emergency_cash_available": 857217.79375,
+      "relative_alpha_pct": 3.6116152702266566,
+      "cash_survival_ratio": 28.82271659804872,
+      "emergency_cash_available": 902537.6456249999,
       "frozen_liquidity_cny": 0.0,
       "frozen_ratio_pct": 0.0,
       "stock_details": [
         {
-          "ticker": "600436.SS",
-          "name": "片仔癀",
-          "pre_mv": 128300.0,
-          "shock_pct": -7.5,
-          "post_mv": 118677.5,
-          "pnl_cny": -9622.5,
-          "is_frozen": false
-        },
-        {
-          "ticker": "300750.SZ",
-          "name": "宁德时代",
-          "pre_mv": 41684.0,
-          "shock_pct": -7.5,
-          "post_mv": 38557.700000000004,
-          "pnl_cny": -3126.2999999999956,
-          "is_frozen": false
-        },
-        {
           "ticker": "601166.SS",
           "name": "兴业银行",
-          "pre_mv": 124928.0,
+          "pre_mv": 113316.0,
           "shock_pct": -7.5,
-          "post_mv": 115558.40000000001,
-          "pnl_cny": -9369.599999999991,
-          "is_frozen": false
-        },
-        {
-          "ticker": "000858.SZ",
-          "name": "五粮液",
-          "pre_mv": 100254.0,
-          "shock_pct": -7.5,
-          "post_mv": 92734.95000000001,
-          "pnl_cny": -7519.049999999988,
+          "post_mv": 104817.3,
+          "pnl_cny": -8498.699999999997,
           "is_frozen": false
         },
         {
           "ticker": "688981.SS",
           "name": "中芯国际",
-          "pre_mv": 134200.0,
+          "pre_mv": 107176.0,
           "shock_pct": -5.5,
-          "post_mv": 126819.0,
-          "pnl_cny": -7381.0,
-          "is_frozen": false
-        },
-        {
-          "ticker": "600584.SS",
-          "name": "长电科技",
-          "pre_mv": 103818.0,
-          "shock_pct": -7.5,
-          "post_mv": 96031.65000000001,
-          "pnl_cny": -7786.349999999991,
+          "post_mv": 101281.31999999999,
+          "pnl_cny": -5894.680000000008,
           "is_frozen": false
         },
         {
           "ticker": "601985.SS",
           "name": "中国核电",
-          "pre_mv": 63424.0,
+          "pre_mv": 57407.0,
           "shock_pct": -7.5,
-          "post_mv": 58667.200000000004,
-          "pnl_cny": -4756.799999999996,
+          "post_mv": 53101.475000000006,
+          "pnl_cny": -4305.524999999994,
           "is_frozen": false
         },
         {
           "ticker": "601225.SS",
           "name": "陕西煤业",
-          "pre_mv": 59730.0,
+          "pre_mv": 106080.0,
           "shock_pct": -7.5,
-          "post_mv": 55250.25,
-          "pnl_cny": -4479.75,
+          "post_mv": 98124.0,
+          "pnl_cny": -7956.0,
+          "is_frozen": false
+        },
+        {
+          "ticker": "002415.SZ",
+          "name": "海康威视",
+          "pre_mv": 90639.0,
+          "shock_pct": -7.5,
+          "post_mv": 83841.075,
+          "pnl_cny": -6797.925000000003,
+          "is_frozen": false
+        },
+        {
+          "ticker": "600028.SS",
+          "name": "中国石化",
+          "pre_mv": 90965.0,
+          "shock_pct": -7.5,
+          "post_mv": 84142.625,
+          "pnl_cny": -6822.375,
+          "is_frozen": false
+        },
+        {
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "pre_mv": 71684.0,
+          "shock_pct": 7.5,
+          "post_mv": 77060.3,
+          "pnl_cny": 5376.300000000003,
+          "is_frozen": false
+        },
+        {
+          "ticker": "601138.SS",
+          "name": "工业富联",
+          "pre_mv": 57096.0,
+          "shock_pct": -9.5,
+          "post_mv": 51671.880000000005,
+          "pnl_cny": -5424.119999999995,
           "is_frozen": false
         }
       ]
@@ -192,87 +192,87 @@
       "scenario_key": "2024_DMA_SPIRAL",
       "scenario_name": "2024量化微盘踩踏与期货深贴水",
       "desc": "中证2000与微盘流动性枯竭，高股息红利中字头国家队拉升护盘",
-      "pre_nav": 928816.56,
-      "post_nav": 908321.8,
-      "total_pnl_cny": -20494.76000000001,
-      "total_pnl_pct": -2.2065454991457094,
+      "pre_nav": 959057.67,
+      "post_nav": 938534.71,
+      "total_pnl_cny": -20522.96000000008,
+      "total_pnl_pct": -2.139908854490479,
       "bench_shock_pct": 3.2,
-      "relative_alpha_pct": -5.406545499145709,
-      "cash_survival_ratio": 18.988706425410022,
-      "emergency_cash_available": 897284.1514000001,
+      "relative_alpha_pct": -5.33990885449048,
+      "cash_survival_ratio": 28.219379334409485,
+      "emergency_cash_available": 928429.4194,
       "frozen_liquidity_cny": 0.0,
       "frozen_ratio_pct": 0.0,
       "stock_details": [
         {
-          "ticker": "600436.SS",
-          "name": "片仔癀",
-          "pre_mv": 128300.0,
-          "shock_pct": -2.0,
-          "post_mv": 125734.0,
-          "pnl_cny": -2566.0,
-          "is_frozen": false
-        },
-        {
-          "ticker": "300750.SZ",
-          "name": "宁德时代",
-          "pre_mv": 41684.0,
-          "shock_pct": -2.0,
-          "post_mv": 40850.32,
-          "pnl_cny": -833.6800000000003,
-          "is_frozen": false
-        },
-        {
           "ticker": "601166.SS",
           "name": "兴业银行",
-          "pre_mv": 124928.0,
+          "pre_mv": 113316.0,
           "shock_pct": -2.0,
-          "post_mv": 122429.44,
-          "pnl_cny": -2498.5599999999977,
-          "is_frozen": false
-        },
-        {
-          "ticker": "000858.SZ",
-          "name": "五粮液",
-          "pre_mv": 100254.0,
-          "shock_pct": -2.0,
-          "post_mv": 98248.92,
-          "pnl_cny": -2005.0800000000017,
+          "post_mv": 111049.68,
+          "pnl_cny": -2266.320000000007,
           "is_frozen": false
         },
         {
           "ticker": "688981.SS",
           "name": "中芯国际",
-          "pre_mv": 134200.0,
+          "pre_mv": 107176.0,
           "shock_pct": -6.0,
-          "post_mv": 126148.0,
-          "pnl_cny": -8052.0,
-          "is_frozen": false
-        },
-        {
-          "ticker": "600584.SS",
-          "name": "长电科技",
-          "pre_mv": 103818.0,
-          "shock_pct": -2.0,
-          "post_mv": 101741.64,
-          "pnl_cny": -2076.3600000000006,
+          "post_mv": 100745.43999999999,
+          "pnl_cny": -6430.560000000012,
           "is_frozen": false
         },
         {
           "ticker": "601985.SS",
           "name": "中国核电",
-          "pre_mv": 63424.0,
+          "pre_mv": 57407.0,
           "shock_pct": -2.0,
-          "post_mv": 62155.52,
-          "pnl_cny": -1268.4800000000032,
+          "post_mv": 56258.86,
+          "pnl_cny": -1148.1399999999994,
           "is_frozen": false
         },
         {
           "ticker": "601225.SS",
           "name": "陕西煤业",
-          "pre_mv": 59730.0,
+          "pre_mv": 106080.0,
           "shock_pct": -2.0,
-          "post_mv": 58535.4,
-          "pnl_cny": -1194.5999999999985,
+          "post_mv": 103958.4,
+          "pnl_cny": -2121.600000000006,
+          "is_frozen": false
+        },
+        {
+          "ticker": "002415.SZ",
+          "name": "海康威视",
+          "pre_mv": 90639.0,
+          "shock_pct": -2.0,
+          "post_mv": 88826.22,
+          "pnl_cny": -1812.7799999999988,
+          "is_frozen": false
+        },
+        {
+          "ticker": "600028.SS",
+          "name": "中国石化",
+          "pre_mv": 90965.0,
+          "shock_pct": -2.0,
+          "post_mv": 89145.7,
+          "pnl_cny": -1819.300000000003,
+          "is_frozen": false
+        },
+        {
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "pre_mv": 71684.0,
+          "shock_pct": -3.5000000000000004,
+          "post_mv": 69175.06,
+          "pnl_cny": -2508.9400000000023,
+          "is_frozen": false
+        },
+        {
+          "ticker": "601138.SS",
+          "name": "工业富联",
+          "pre_mv": 57096.0,
+          "shock_pct": -4.5,
+          "post_mv": 54526.68,
+          "pnl_cny": -2569.3199999999997,
           "is_frozen": false
         }
       ]
@@ -281,91 +281,91 @@
       "scenario_key": "GEOPOLITICAL_TECH_BLOCKADE",
       "scenario_name": "突发地缘冲突与科技产业链断链",
       "desc": "芯片硬件等遭外部极限施压暴跌，煤炭石油黄金公用事业避险暴涨",
-      "pre_nav": 928816.56,
-      "post_nav": 888009.4199999999,
-      "total_pnl_cny": -40807.14000000013,
-      "total_pnl_pct": -4.393455258808061,
+      "pre_nav": 959057.67,
+      "post_nav": 918348.2999999998,
+      "total_pnl_cny": -40709.37000000023,
+      "total_pnl_pct": -4.244725971484095,
       "bench_shock_pct": -3.5000000000000004,
-      "relative_alpha_pct": -0.8934552588080602,
-      "cash_survival_ratio": 19.423055219391706,
-      "emergency_cash_available": 866543.4942000001,
-      "frozen_liquidity_cny": 0.0,
-      "frozen_ratio_pct": 0.0,
+      "relative_alpha_pct": -0.7447259714840944,
+      "cash_survival_ratio": 28.839675534870597,
+      "emergency_cash_available": 851113.8278999999,
+      "frozen_liquidity_cny": 49102.56,
+      "frozen_ratio_pct": 7.513785432441638,
       "stock_details": [
-        {
-          "ticker": "600436.SS",
-          "name": "片仔癀",
-          "pre_mv": 128300.0,
-          "shock_pct": -3.0,
-          "post_mv": 124451.0,
-          "pnl_cny": -3849.0,
-          "is_frozen": false
-        },
-        {
-          "ticker": "300750.SZ",
-          "name": "宁德时代",
-          "pre_mv": 41684.0,
-          "shock_pct": -3.0,
-          "post_mv": 40433.479999999996,
-          "pnl_cny": -1250.520000000004,
-          "is_frozen": false
-        },
         {
           "ticker": "601166.SS",
           "name": "兴业银行",
-          "pre_mv": 124928.0,
+          "pre_mv": 113316.0,
           "shock_pct": -3.0,
-          "post_mv": 121180.16,
-          "pnl_cny": -3747.8399999999965,
-          "is_frozen": false
-        },
-        {
-          "ticker": "000858.SZ",
-          "name": "五粮液",
-          "pre_mv": 100254.0,
-          "shock_pct": -3.0,
-          "post_mv": 97246.37999999999,
-          "pnl_cny": -3007.62000000001,
+          "post_mv": 109916.52,
+          "pnl_cny": -3399.479999999996,
           "is_frozen": false
         },
         {
           "ticker": "688981.SS",
           "name": "中芯国际",
-          "pre_mv": 134200.0,
+          "pre_mv": 107176.0,
           "shock_pct": -16.5,
-          "post_mv": 112057.0,
-          "pnl_cny": -22143.0,
-          "is_frozen": false
-        },
-        {
-          "ticker": "600584.SS",
-          "name": "长电科技",
-          "pre_mv": 103818.0,
-          "shock_pct": -3.0,
-          "post_mv": 100703.45999999999,
-          "pnl_cny": -3114.540000000008,
+          "post_mv": 89491.95999999999,
+          "pnl_cny": -17684.040000000008,
           "is_frozen": false
         },
         {
           "ticker": "601985.SS",
           "name": "中国核电",
-          "pre_mv": 63424.0,
+          "pre_mv": 57407.0,
           "shock_pct": -3.0,
-          "post_mv": 61521.28,
-          "pnl_cny": -1902.7200000000012,
+          "post_mv": 55684.79,
+          "pnl_cny": -1722.2099999999991,
           "is_frozen": false
         },
         {
           "ticker": "601225.SS",
           "name": "陕西煤业",
-          "pre_mv": 59730.0,
+          "pre_mv": 106080.0,
           "shock_pct": -3.0,
-          "post_mv": 57938.1,
-          "pnl_cny": -1791.9000000000015,
+          "post_mv": 102897.59999999999,
+          "pnl_cny": -3182.4000000000087,
           "is_frozen": false
+        },
+        {
+          "ticker": "002415.SZ",
+          "name": "海康威视",
+          "pre_mv": 90639.0,
+          "shock_pct": -3.0,
+          "post_mv": 87919.83,
+          "pnl_cny": -2719.1699999999983,
+          "is_frozen": false
+        },
+        {
+          "ticker": "600028.SS",
+          "name": "中国石化",
+          "pre_mv": 90965.0,
+          "shock_pct": -3.0,
+          "post_mv": 88236.05,
+          "pnl_cny": -2728.949999999997,
+          "is_frozen": false
+        },
+        {
+          "ticker": "300760.SZ",
+          "name": "迈瑞医疗",
+          "pre_mv": 71684.0,
+          "shock_pct": -2.0,
+          "post_mv": 70250.31999999999,
+          "pnl_cny": -1433.6800000000076,
+          "is_frozen": false
+        },
+        {
+          "ticker": "601138.SS",
+          "name": "工业富联",
+          "pre_mv": 57096.0,
+          "shock_pct": -14.000000000000002,
+          "post_mv": 49102.56,
+          "pnl_cny": -7993.440000000002,
+          "is_frozen": true
         }
       ]
     }
   ],
-  "updated_at": "2026-11-25 18:20:59"
+  "updated_at": "2026-11-29 18:14:48"
 }

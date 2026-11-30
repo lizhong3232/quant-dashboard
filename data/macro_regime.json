@@ -1,15 +1,15 @@
 {
-  "timestamp": "2026-11-25 18:19:31",
+  "timestamp": "2026-11-29 18:10:11",
   "benchmark": "510300.SS",
-  "bench_price": 4.023,
-  "bench_ma20": 4.099,
-  "bench_ma60": 4.354,
-  "trend_score": 0.0,
-  "volume_ratio": 1.24,
-  "market_breadth_pct": 55.6,
-  "total_score": 3.11,
-  "regime": "STRUCTURAL_BULL",
-  "regime_description": "结构性成长进攻态 (主线高景气/赚钱效应扩散)",
-  "target_equity_ratio": 0.85,
-  "target_cash_ratio": 0.15
+  "bench_price": 4.121,
+  "bench_ma20": 4.085,
+  "bench_ma60": 4.304,
+  "trend_score": 1.5,
+  "volume_ratio": 0.78,
+  "market_breadth_pct": 48.1,
+  "total_score": 2.46,
+  "regime": "NEUTRAL",
+  "regime_description": "震荡分化轮动态 (箱体整理/存量博弈)",
+  "target_equity_ratio": 0.75,
+  "target_cash_ratio": 0.25
 }
