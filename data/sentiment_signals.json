@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-11-30 23:00:19",
+  "audit_time": "2026-11-30 23:15:19",
   "total_news_scanned": 100,
   "relevant_events_found": 18,
   "black_swan_count": 0,
@@ -7,6 +7,102 @@
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-01 15:13:10",
+      "text": "【小摩：上调建设银行目标价至12港元，维持“增持”评级】摩根大通发表研报，更新对建设银行模型以反映其2026年第三季实际业绩，将2026至2028年净息差预测分别下调2个基点、4个基点及4个基点，部分反映定期存款重新订价效益放缓，令该三年收入预测分别下降0.5%、1.4%及1.5%。惟信贷成本下调抵销上述影响，2026至2028年信贷成本预测分别下调4个基点、6个基点及6个基点。按净额计算，该行将2026至2028年各年纯利预测分别上调1.9%、1.8%及1.8%，并将2026至2028年各年每股盈测分别上调至1.38、1.45及1.53元。该行将建行2027年12月目标价由11.5港元升至12港元，维持“增持”评级。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:11:03",
+      "text": "根据汇编网站 Bilstatistik.dk 的数据，11 月份丹麦特斯拉新车注册量同比增长 40.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:10:59",
+      "text": "【首款本迪布焦型埃博拉候选疫苗启动有效性试验】流行病防范创新联盟11月30日发表声明说，全球首款专门针对本迪布焦型埃博拉病毒研发的候选疫苗ChAdOx1 BDBV当天在刚果（金）启动有效性试验，首批受试者在该国东部伊图里省首府布尼亚完成接种。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:08:53",
+      "text": "【前10月江苏“新三样”出口增长22.5%】据南京海关统计，今年前10个月，江苏出口“新三样”产品达1867.8亿元，同比增长22.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:08:29",
+      "text": "现代汽车：11月全球销量同比下降5.9%至331,494辆。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:04:20",
+      "text": "起亚公司：11月汽车销量为278,180辆，同比增长6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:00:59",
+      "text": "Juniper Research：到2031年，全球电子商务交易量将增长59%至5810亿笔，增速超过交易金额，因小额购物增加。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:00:18",
+      "text": "土耳其第三季度 GDP 同比增长 3.0%；预计+2.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-01 14:58:57",
       "text": "【韩国股市连续第四个交易日上涨，科技股持续走强】韩国股市周二上涨逾1%，连续第四个交易日收高，主要受到人工智能（AI）领域乐观情绪回升推动，科技股表现强劲。韩元兑美元汇率则走低。韩国综合股价指数（KOSPI）上涨63.41点，涨幅1.21%，收于5284.58点，盘中一度升至5393.06点。隔夜美股收高，随着市场对AI估值的担忧有所缓解，科技股延续近期抛售后的反弹走势。市场对股市稳定基金扩大规模及投入运作的预期也提振了投资者情绪。此前，这一预期曾推动韩国股市在上一交易日大涨逾6%。强劲的出口数据进一步支撑了市场。受全球AI芯片需求旺盛、半导体出口激增推动，韩国11月出口额同比增长逾一倍，达到创纪录的1216亿美元。市场成交相对清淡，成交量为2.3542亿股，成交额为18.93万亿韩元（约142.8亿美元）。上涨股票数量为445只，下跌股票数量为410只。外国投资者净买入9250.9亿韩元，而个人投资者和机构投资者分别净卖出1.3万亿韩元和4579.3亿韩元。新韩证券分析师姜振赫（Kang Jin-hyuk）表示：“随着近期AI相关股票遭遇抛售后的避险情绪有所缓解，强劲的出口数据提振了科技股表现，并带动整体市场上涨。”",
@@ -89,102 +185,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:41:31",
-      "text": "【小摩：上调工商银行目标价至9.2港元，上调2026至2028年纯利预测】摩根大通发表研究报告，更新对工商银行模型，以反映其2026年第三季实际业绩，将2026年净息差预测上调1个基点，惟将2027至2028年净息差预测分别下调3个基点及7个基点，部分反映定期存款重新订价效益放缓，导致2027至2028年收入预测分别下降2.2%及4.9%。该行将工行2026至2028年各年纯利预测分别上调2.3%、3.5%及5.3%，并将2026至2028年各年调整后每股盈测分别上调至1.1元、1.16元及1.23元。该行维持工行“增持”评级，并将2027年12月目标价由8.7港元上调至9.2港元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:41:20",
-      "text": "【伊朗战事影响 美国出现罕见“玩具通胀”】圣诞和新年假期临近，为亲朋好友准备礼物成了不少美国人的重要日程。但今年，他们在挑选玩具时可能会大吃一惊——玩具不但价格更高，而且可选择种类也变少了。 据路透社11月30日报道，政府数据显示，过去10个月美国市面上的玩具价格平均上涨约13.2%，约为整体通胀率的三倍。劳工统计局说，如果这种涨势持续到年底，将创下美国有相关统计以来约50年的最高年涨幅纪录。 这对美国消费者而言可谓“稀罕事”，因为自20世纪90年代以来的很多年里，玩具价格几乎每年都在下降。即便在2021年整体通胀率高达7%的情况下，玩具价格也仅上涨2.2%。（新华社）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:38:30",
-      "text": "【印度卢比12月开局升破92关口 得益于外资涌入及经济增长超预期】经济增长快于预期，加上外资流入，推动印度卢比延续领跑亚洲货币的涨势，兑美元升破92关口。卢比兑美元周二一度上涨0.8%，至91.5550，为3月以来最高水平，在亚洲货币中表现最佳。卢比在12月首个交易日继续上涨，延续了11月录得八年来最佳单月表现的势头。在印度央行采取一系列紧急支持措施后，卢比已从5月创下的96.9650历史低点大幅反弹。经济展现韧性、投资者信心改善以及油价回落，正在支撑卢比走强。“卢比持续不断的涨势完全是由大量外资流入推动的，目前汇率已经升至出口商开始恐慌的水平，”Kotak Neo大宗商品、外汇及利率衍生品研究主管Anindya Banerjee表示。“卢比下一个可能触及的区间是1美元兑89至90卢比附近，因为伊朗战争爆发后，卢比正是从这一水平开始大幅贬值。”",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:34:06",
-      "text": "【小摩：下调网易港股目标价至250港元，短剧竞争忧虑过度】摩根大通发表报告指，网易第三季业绩逊预期后股价表现落后，投资者关注公司游戏收入同比跌2%(相比第二季增10%)。该行认为投资者对短剧消磨用户时间的竞争忧虑过度，因为在线游戏与短剧提供不同娱乐体验，两者之间不存在直接蚕食，并相信下跌是由于新旧游戏表现未如理想。《魔兽世界：永恒》及《无限大》分别于今年第四季及明年1月推出，预计可带动游戏收入回复健康增长，料明年游戏收入同比升7%。由于下调每股盈测，该行指将网易美股目标价由180美元下调至160美元，港股目标价则由280港元降至250港元，续予“增持”评级。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:32:06",
-      "text": "【AI热潮降温，全球矿业巨头市值蒸发5000亿美元】短短四个月内，全球头部矿业集团市值已缩水近5000亿美元。AI交易行情急剧反转，叠加各类不利的政治与经济政策，大宗商品价格承压。明晟金属与矿业指数自8月见顶以来累计下跌约四分之一，主要上市矿业板块市值合计蒸发约5000亿美元。10月、11月，不少主营黄金、铜矿的企业单家市值就缩水数百亿美元。投资者对铜的情绪转冷，铜价从9月近15000美元/吨的历史高点，跌至本周初约12170美元/吨。自由港麦克莫兰（Freeport-McMoRan）股价自8月创下历史新高后，跌幅接近40%，当前市值730亿美元。艾芬豪矿业（Ivanhoe Mines）股价较高点腰斩，南方铜业（Southern Copper）下跌约三分之一，市值约1250亿美元。美国中期选举民主党大获全胜，令投资者心生担忧。市场解读该结果意味着AI数据中心建设节奏或将放缓，进而压制铜需求；同时，市场也开始怀疑万众期待的铜关税政策能否落地。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:31:55",
-      "text": "【中金：下调六福集团目标价至24.76港元，维持“跑赢行业”评级】中金发表报告指，六福集团上半财年收入同比升20%至82亿港元，归母净利润同比升15%至7.1亿港元，业绩低于该行预期，主要因金价波动拖累毛利表现。公司宣派中期股息每股0.55港元，对应派息率45%。因金价回落及毛利率较低的计价产品占比提升，毛利率同比跌10个百分点至24%；期内黄金对冲收益2.9亿港元，对比去年同期亏损4.1亿港元。该行下调2027及2028财年每股盈利预测18%及24%至3.17港元及3.22港元，现价对应两年市盈率均约6倍，并相应下调目标价20%至24.76港元，对应2027财年8倍市盈率，维持“跑赢行业”评级。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:27:44",
-      "text": "塔塔汽车2026年11月商用车销量达42,028辆，同比增长18%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 14:24:24",
-      "text": "威刚董事长：目前观察到大型云端服务供应商（CSP）的需求量并未下滑，DDR5供货仍吃紧。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
