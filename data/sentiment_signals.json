@@ -1,12 +1,146 @@
 {
-  "audit_time": "2026-11-30 23:30:23",
+  "audit_time": "2026-11-30 23:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 20,
+  "relevant_events_found": 22,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "600887.SS": {
+      "ticker": "600887.SS",
+      "name": "伊利股份",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-01 15:42:55",
+      "text": "【交易所债券市场收盘，华发系存续债多数下滑】交易所债券市场收盘，华发系存续债多数下滑。“25华控01”涨超5%，“25珠华Y3”跌超3%，“25华控02”跌超6%，“24珠华01”跌超9%，“23珠华01”跌超12%。此外，“23投资02”、“25安建K1”涨超4%，“25上海10”涨超3%，“26合产04”跌超5%，“20双龙01”、“24越资02”跌超3%，“26安运02”、“26润置03”、“23邹城资”、“22苏城01”均跌超2%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:42:31",
+      "text": "通用汽车韩国公司：11月汽车销量为43,881辆，同比增长0.2%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:42:00",
+      "text": "【伊利股份：截至11月底累计回购股份耗资约2.00亿元】伊利股份公告称，公司拟使用10亿元-20亿元自有资金以集中竞价方式回购股份，用于注销减少注册资本，回购价格不超过39.53元/股，回购期限为2026年9月16日至2027年3月15日。2026年11月公司回购股份304.44万股，占总股本0.0481%，回购价区间32.60元/股-33.28元/股，支付金额9999.03万元。截至2026年11月底，公司累计回购股份652.50万股，占总股本0.1032%，回购价区间27.68元/股-33.28元/股，累计支付总金额约2.00亿元。",
+      "analysis": {
+        "matched_tickers": [
+          "600887.SS"
+        ],
+        "matched_names": [
+          "伊利股份"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:37:59",
+      "text": "【三星光掩模采购额今年猛增25%】三星电子芯片代工业务订单持续增长，光掩模采购额同步大幅攀升。据三星代工事业部外购光掩模采购额变化文件，三星去年光掩模采购额约为2400亿韩元，今年截至10月底，采购额同比增长约25%，预计全年将接近3000亿韩元。与此同时，三星近日已与供应商达成协议，将从2027年1月起上调光掩模采购单价，涨幅超过10%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:37:28",
+      "text": "【汉马科技：2026年11月货车销量1835辆 同比降8.34%】汉马科技公告称，2026年11月公司货车（含非完整车辆）产量1602辆，同比下降17.72%；销量1835辆，同比下降8.34%。其中新能源中重卡产量1311辆，同比降26.18%；销量1542辆，同比降15.46%。底盘总成产销同比分别增长323.53%、380.39%，醇氢动力系统产销同比分别下降51.65%、80.70%。2026年1-11月货车累计产量14869辆，同比增18.35%；累计销量14550辆，同比增13.68%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:37:07",
+      "text": "【奥精医疗：证监会立案调查尚在进行中 或涉退市风险】奥精医疗公告称，因公司涉嫌定期报告等财务数据虚假记载，中国证监会决定对公司立案。截至本公告披露日，中国证监会的调查尚在进行中，公司尚未收到就上述立案事项的结论性意见或决定。若后续经中国证监会行政处罚认定的事实触及科创板重大违法强制退市情形，公司股票将被实施重大违法强制退市。公司将积极配合调查，每月披露1次风险性提示公告说明立案调查进展，敬请广大投资者理性投资，注意投资风险。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:36:59",
+      "text": "【海欣股份：子公司拟接受以物抵债并处置保定长毛绒股权】海欣股份公告称，公司全资子公司海欣智汇因保定长毛绒剩余债务未结清提起诉讼，涉债务本金1251.37万元，判决进入执行程序后，保定长毛绒名下房屋建筑物及对应土地使用权经两次司法拍卖流拍、变卖未成交，且其除案涉房产外无力偿还到期债务。海欣智汇拟接受该房产以物抵债，公司董事会同意该抵债安排并授权经营层办理抵债及后续资产处置事宜；同时同意处置所持保定长毛绒60%股权，授权经营层选择处置路径并组织实施。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "涉诉法律风险",
+        "sentiment_score": -0.35,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:36:46",
+      "text": "【北汽蓝谷：11月销量48007辆 同比增长48.5%】北汽蓝谷公告，11月产量为45523辆，同比增长42.55%。本年累计产量236831辆，同比增长38.74%；11月销量48007辆，同比增长48.5%。本年累计销量243885辆，同比增长39.87%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:30:40",
+      "text": "匈牙利第三季度最终GDP环比增长0.4%，高于初值0.1%；预期值也为0.1%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 15:30:32",
+      "text": "【“天宫”首批中巴合作蓝藻样品交付 中国空间站第十一批科学实验样品顺利返回】11月30日，中国空间站第十一批空间科学实验样品随神舟二十三号飞船顺利返回。其中，包括“构建绿色微型工厂以支持太空生命可持续性”中巴合作蓝藻项目在内的生命科学类样品在昨天（11月30日）和今天（12月1日）分两个批次全部交付给科学家，开展下一步科学研究工作。（央视新闻）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-01 15:28:35",
       "text": "【造车新势力11月交付量“成绩单”一览】\n截至目前，多家造车新势力企业已公布11月的交付量“成绩单”。据不完全统计：\n零跑汽车：全球交付111823 台，实现连续 5 个月月销超 10 万台。今年1‑11 月海外出口累计超 20 万台，提前完成全年出口目标。截至2026年11月底，零跑全球累计交付突破 200 万台，成为国内首家实现 200 万台下线的造车新势力\n小鹏汽车：交付量达60,041辆，按年增长63%，按月增长20%。小鹏集团单月交付量首次突破60,000辆。截至2026年11月30日，本公司累计全球汽车交付量已突破140万辆。\n小米汽车：2026年11月，小米汽车交付量超过50000台。\n理想汽车：2026年11月，理想汽车交付新车45,250辆。截至2026年11月30日，理想汽车历史累计交付量为1,907,926辆。\n极狐汽车：11月销量达38504台，创历史新高；1-11月累计销量200304台，同比增长46.64%。\n鸿蒙智行：11月交付38343台。\n蔚来：交付34323辆汽车，其中蔚来品牌16148辆、乐道品牌7745辆、萤火虫品牌10430辆。2026年至今交付36.89万辆汽车，同比增长32.7%。截至2026年11月30日，累计汽车交付量达136.65万辆。\n极氪汽车：极氪11月交付32879辆，1-11月交付超35万辆，同比增长82.5%。\n深蓝汽车：深蓝汽车2026年11月全球销量30088辆，连续三个月月销超3万辆。",
@@ -65,126 +199,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:20:00",
-      "text": "【花旗：全球大型资管机构减持美股日股】花旗策略师称，部分全球大型资管机构正在减持美股与日股，增持新兴市场资产。由亚历克斯·桑德斯牵头的团队表示，11月投资者下调了美股和日股的敞口，但仍维持超配；同时增持东欧、中东、非洲及拉美股票。新兴市场股票仍是最受青睐的投资品类之一，75%的资管经理看好东欧、中东、非洲及拉美股市。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:15:18",
-      "text": "【极狐汽车1-11月累计销量同比增长46.64%】极狐汽车公布11月销量达38504台，创历史新高；1-11月累计销量200304台，同比增长46.64%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:13:10",
-      "text": "【小摩：上调建设银行目标价至12港元，维持“增持”评级】摩根大通发表研报，更新对建设银行模型以反映其2026年第三季实际业绩，将2026至2028年净息差预测分别下调2个基点、4个基点及4个基点，部分反映定期存款重新订价效益放缓，令该三年收入预测分别下降0.5%、1.4%及1.5%。惟信贷成本下调抵销上述影响，2026至2028年信贷成本预测分别下调4个基点、6个基点及6个基点。按净额计算，该行将2026至2028年各年纯利预测分别上调1.9%、1.8%及1.8%，并将2026至2028年各年每股盈测分别上调至1.38、1.45及1.53元。该行将建行2027年12月目标价由11.5港元升至12港元，维持“增持”评级。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:11:03",
-      "text": "根据汇编网站 Bilstatistik.dk 的数据，11 月份丹麦特斯拉新车注册量同比增长 40.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:10:59",
-      "text": "【首款本迪布焦型埃博拉候选疫苗启动有效性试验】流行病防范创新联盟11月30日发表声明说，全球首款专门针对本迪布焦型埃博拉病毒研发的候选疫苗ChAdOx1 BDBV当天在刚果（金）启动有效性试验，首批受试者在该国东部伊图里省首府布尼亚完成接种。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:08:53",
-      "text": "【前10月江苏“新三样”出口增长22.5%】据南京海关统计，今年前10个月，江苏出口“新三样”产品达1867.8亿元，同比增长22.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:08:29",
-      "text": "现代汽车：11月全球销量同比下降5.9%至331,494辆。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:07:11",
-      "text": "【大连电瓷：目前国内外整体订单体量基本持平，在手订单储备充足，交付节奏有序】有投资者向大连电瓷（002606.SZ）提问，公司今年公告的国内中标订单金额同比去年少了不少，是什么原因？另外海外部分的订单是否也有所减少？现在公司手握的订单大概还有多少？27年的业绩展望是否还能维持增长？近半年公司的股价一路下跌，公司也没有做出任何维护股价的表态，作为小股东非常的不安，望解答。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:04:20",
-      "text": "起亚公司：11月汽车销量为278,180辆，同比增长6%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 15:00:59",
-      "text": "Juniper Research：到2031年，全球电子商务交易量将增长59%至5810亿笔，增速超过交易金额，因小额购物增加。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
