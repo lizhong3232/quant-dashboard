@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_trades_1m": 19,
-    "total_trades_100k": 72,
+    "total_trades_100k": 73,
     "avg_saved_slippage_bps": 1.89,
     "stop_loss_execution_rate": "100.0%",
     "last_rebalance_time_1m": "2026-09-08 09:30:00 CST (实施进攻期增仓与负Alpha大扫除, 权益升至82.5%)",
-    "last_rebalance_time_100k": "2026-11-29 18:14:46"
+    "last_rebalance_time_100k": "2026-11-30 18:11:11"
   },
   "trades_1m": [
     {
@@ -1452,6 +1452,23 @@
       "fee": 6.29,
       "saved_bps": 2.1,
       "reason": "HYSTERESIS_ENTRY"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-11-30 18:11:11",
+      "contract_id": "WT-20261130-0093",
+      "action": "SELL",
+      "ticker": "301236.SZ",
+      "name": "软通动力",
+      "shares": 800,
+      "price": 38.42,
+      "amount": 30736.0,
+      "fee": 21.52,
+      "saved_bps": 1.9,
+      "pnl": -704.0,
+      "pnl_pct": -2.24,
+      "reason": "STOP_LOSS"
     }
   ]
 }
