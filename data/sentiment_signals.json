@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-11-30 20:45:17",
+  "audit_time": "2026-11-30 22:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 22,
+  "relevant_events_found": 16,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.4,
+      "news_count": 1,
+      "latest_events": [
+        "温和经营利好"
+      ]
+    },
     "601318.SS": {
       "ticker": "601318.SS",
       "name": "中国平安",
@@ -14,27 +23,121 @@
       "latest_events": [
         "温和经营利好"
       ]
-    },
-    "601633.SS": {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600031.SS": {
-      "ticker": "600031.SS",
-      "name": "三一重工",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-01 13:46:43",
+      "text": "【高盛预期2027年港股呈先低后高格局，恒指潜在上升空间约20%】高盛首席中国股票策略师刘劲津预期，2027年港股呈先低后高格局，随着美联储于3月完成最后一次加息，且大市估值及投资者仓位均较低，看好明年港股中后期表现，恒指潜在上升空间约20%。历史经验显示，每当MSCI中国指数的动态市盈率跌至10倍或以下，未来12个月出现正回报的机会超过80%，故目前估值具吸引力。 对于近日“国家队”入市，刘劲津估计“国家队”约有5.5万亿元“弹药”，约占A股总市值4.4%，对市场流动性影响不大，但政策明确尝试引导更多中长线资金入市，预期未来分红及回购力度会再创新高，“国家队”维稳的方向不会有太大改变。 盈利增长方面，刘劲津认为，2027年美股盈利增速放缓，回报仍为正但趋于放缓，虽然仍对AI的基本面、需求及资本开支持乐观取态，但会建议投资者构建一个较均衡的投资组合，如加入港股内的互联网及银行股，以及印度股票。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:42:30",
+      "text": "星展银行将菲律宾2026年经济增长预期从2.8%下调至2.3%，理由是投资疲软和国内经济活动低迷。 该行表示，预计在内需企稳和有利的基数效应支撑下，2027年菲律宾GDP增速有望恢复至3%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:39:32",
+      "text": "【Counterpoint：长期协议已锁定 NAND 厂商 2027-2028 年过半产能】受强劲的 AI 需求驱动，2026 年第三季度全球 NAND 比特出货量环比增长 6%，同比增长 14%。CounterPoint Research 最新报告指出，目前多家供应商的长期协议已覆盖其 2027 年和 2028 年超过一半的产能，NAND 正从现货定价的大宗商品转为合约驱动的产品。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:38:23",
+      "text": "【零跑汽车11 月全球交付111823 台】零跑汽车公布 11 月交付数据，全球交付111823 台，实现连续 5 个月月销超 10 万台。今年1‑11 月海外出口累计超 20 万台，提前完成全年出口目标。截至2026年11月底，零跑全球累计交付突破 200 万台，成为国内首家实现 200 万台下线的造车新势力，全面迈向主流车企。规模与效益同步增长，三季度全球交付达310052台，单季度营收创历史新高，达317亿元；实现连续季度盈利，前三季度净利润创新高；国内市占率提升至7.2%，稳居新势力第一。全球化合作同步推进，近期与欧宝达成联合研发协议；广州车展全新 Lafa5 完成焕新上市。未来零跑将立足全域自研，坚守务实造车，稳步向前发展。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:37:04",
+      "text": "【摩根大通：电池业提早减产显示2027年开局或偏审慎，予宁德时代A股“增持”评级】摩根大通发表报告指，中国电池及材料行业出现较往年更早的减产，显示2027年开局或偏审慎。虽然ZE Consulting最新调查显示2026年12月生产计划大致平稳，但该行仍保持谨慎，因宁德时代自9月起持续按月减产，12月实际产量最终或低于初步计划。按ZE Consulting 11月27日估算，宁德时代2026全年产量有望超过1100GWh，当中包括第四季约284GWh；前六大电池厂第四季合计产量料按季跌1%，明显弱于往年第四季按季增长20%至23%的季节性规律。尽管市场正重新调整对获利与产量的预期，导致市场情绪与股价可能持续承压，但该行仍认为，凭借强健的资产负债表、技术领先地位及生态系优势，宁德时代是中国电池产业链中最具备应对当前获利重整挑战能力的业者。在中国电池产业链中，宁德时代A股也是该行唯一给予“增持”评级的个股，H股评级为“中性”。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:31:51",
+      "text": "荷兰10月零售销售同比增长3.4%，9月修正后为增长3.7%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:27:31",
+      "text": "澳交所：影响AUSTRACLEAR用户的问题已解决。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:19:48",
+      "text": "【星展银行将印度2027财年经济增长预期从7.3%上调至7.7%】星展银行经济学家Radhika Rao在周二发布的展望报告中写道，鉴于政府支出、消费和服务业活动更为强劲，该行将截至2027年3月的2027财年印度经济增长预期从7.3%上调至7.7%。预计随着金融条件收紧和通胀高企抑制需求，2028财年经济增速将放缓至7%。预计印度央行（RBI）的政策利率将在2027年中期达到6.25%，且12月份存在进一步大幅加息的风险。预计2027财年通胀率为5.3%，2028财年回落至4.7%。预计印度2027财年经常账户赤字将扩大至约占GDP的1.5%，并在2028财年维持在该水平附近。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 13:18:10",
+      "text": "星展银行将印度2027财年经济增长预期从7.3%上调至7.7%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-01 12:42:14",
       "text": "印度政府：印度11月商品和服务税收达2.17万亿卢比，同比增长27.2%。",
@@ -109,122 +212,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 12:09:27",
-      "text": "【巴西总统卢拉任命副总统为公共安全部长】巴西总统卢拉11月30日宣布，任命副总统阿尔克明为新设立的公共安全部部长。巴西国会11月初通过涉公共安全的宪法修正案，以加强联邦、州和市政府在公共安全工作上的协同，加大对犯罪组织的惩处力度。修正案获得通过后，卢拉宣布将设立公共安全部。据巴西媒体报道，阿尔克明曾担任圣保罗州州长职务，在任内扩建监狱系统，加强对犯罪组织头目的隔离管理。巴西10月25日举行总统选举第二轮投票，卢拉击败前总统雅伊尔·博索纳罗之子、自由党候选人弗拉维奥·博索纳罗，成功连任。竞选期间，卢拉承诺将继续推动经济增长、加强社会治安管理，同时在国际事务中维护巴西主权。(新华社)",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 12:07:13",
-      "text": "【深圳体育产业冲刺1100亿元，35家“小巨人”数量居全国第一】12月1日，深圳市政府新闻办举行新闻发布会，介绍2026深圳全球招商大会相关情况。会上披露，2026年深圳全市体育产业增加值目前预测可达1100亿元，同比增长9.5%。同时，根据国家体育总局公布的2025年体育领域国家级专精特新“小巨人”企业名单，深圳共有35家企业入围，数量居全国城市首位，占全国294家入选企业的11.9%。（21世纪经济报道）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 12:05:24",
-      "text": "印尼统计局：11月居民消费价格指数（CPI）环比下降0.04%（调查预估为上涨0.03%）。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 12:00:06",
-      "text": "【上汽通用五菱11月全球销量141373辆】12月1日，据上汽通用五菱消息，上汽通用五菱11月全球销量141373辆，新能源月销突破10万，达106711辆，占比突破75.48%。1-11月海外累计销量突破361264台/套，同比增长48.1%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 11:59:50",
-      "text": "【深圳通关旅客已超去年全年 出入境外国旅客同比增长25%】今年截至11月27日，深圳边检总站累计查验出入境人员超2.74亿人次，同比增长12%，提前34天超去年全年总量。11月28日，单日查验量年内第5次创历史新高、达115.17万人次。在今年通关旅客中，外国人达818万人次，同比增长25%；其中，享受免签入境的外国人达224.5万人次，同比增长52%，占入境外国人总数的55%。今年以来，深圳边检以人工智能深度应用为引擎，迭代升级“数智畅行”预测模型，提升瞬时客流应对能力。同时，首创试行“虹膜”智能通关、“刷脸”无感通关，优化升级407条智能查验通道，应用移动查验终端、移动查验台等12类新型查验设备，通关整体效率提升37.2%。值得一提的是，皇岗口岸首创实施“合作查验、一次放行”模式，整体通关时长由30分钟压缩至5分钟内。11月28日，皇岗口岸单日出入境人员达17万人次，刷新该口岸复通以来新高。（深圳特区报）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 11:59:45",
-      "text": "现代汽车印度公司 ：2026年11月总月度销量为70,550辆，同比增长5.6%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 11:58:14",
-      "text": "【长城汽车法务部：网络上集中出现一批针对长城汽车的不实言论，已依法采取相应维权措施】12月1日，@长城汽车法务部 发布声明称，近期，在广州车展期间，网络上集中出现一批针对长城汽车的不实言论等侵权内容。其中，部分内容存在明显的有组织集中发布特征：同题稿件在多个平台、多个账号以近乎相同的文本批量扩散，部分疑似使用AI生成动画、拼接图与失实数据，个别内容已超出正常评论范畴，涉及对创始人人格的侮辱与对企业信誉的贬损。对此，我司已固定相关证据，并依法采取了相应维权措施。后续待有关部门依法作出处理决定，我们将及时公布相关结果。长城汽车持续聚焦产品研发与技术创新，始终欢迎公众基于事实的理性讨论和监督。对于任何侵害公司及创始人合法权益的行为，我司都将依法坚决维护自身权益。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS"
-        ],
-        "matched_names": [
-          "长城汽车"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 11:55:01",
-      "text": "【公募基金前11个月业绩出炉】在今年前11个月起伏震荡的行情下，Wind数据显示，万得偏股混合型基金指数下跌近10%。结合具体产品来看，截至11月末，基金经理杨宗昌管理的易方达供给改革、易方达产业机遇是全市场仅有的今年收益率突破90%的公募产品。三季报显示，易方达供给改革的前十大重仓股分别为药明康德、紫金矿业、西部矿业、兖矿能源、巨星科技、金诚信、三一重工、寒武纪、康龙化成、潞安环能。汇安趋势动力、诺安创新驱动、南方原油、东方人工智能紧随其后，前11个月收益率超过70%；易方达原油人民币、国泰半导体制造精选、嘉实原油、华商改革创新、银华集成电路、易方达积极成长、嘉实科技创新等收益率也超过60%。（中证金牛座）",
-      "analysis": {
-        "matched_tickers": [
-          "600031.SS"
-        ],
-        "matched_names": [
-          "三一重工"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 11:50:52",
-      "text": "【五矿证券：2026Q3冶炼普遍承压 前三季有色金属累计盈利延续改善】五矿证券发布研报称，高价或抑制需求，短期仍难现全面普涨，关注供给约束与政策催化品种。该行预计短期板块呈高位震荡，聚焦供给约束品种（钨、锡、铜）的结构性机会，关注稀土与战略小金属受政策催化可能性。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
