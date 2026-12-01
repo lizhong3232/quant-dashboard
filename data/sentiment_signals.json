@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-11-30 19:15:16",
+  "audit_time": "2026-11-30 19:30:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-01 11:20:03",
+      "text": "【荣昌生物：公司产能储备充分 不存在产能瓶颈】荣昌生物(688331)在12月1日举行的2026年第三季度业绩说明会上表示，公司已对未来产能需求做了充分准备，产能按需求逐步建设、逐步释放，与市场增长节奏相匹配。目前泰它西普有多条产线运行良好，另有不锈钢罐车间预计2029年获批，将进一步满足国内外市场的中长期需求。整体来看，公司产能储备充分，能够支持未来销量的持续增长，不存在产能瓶颈。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 11:18:10",
+      "text": "【零跑汽车：11月全球交付111823台 同比增长59%】零跑汽车公布11月全球交付量，11月全球交付达111823台，同比增长59%，实现连续5个月月销超10万台。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-01 11:16:51",
+      "text": "【房地产板块异动拉升，万科A涨停】房地产板块异动拉升，万科A、华远控股、*ST发展涨停。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-01 11:14:24",
       "text": "【前月之暗面开发者关系负责人唐飞虎确认入职Anthropic】12月1日，前月之暗面（Kimi）开发者关系负责人、高级研发工程师唐飞虎在社交平台回应了一则关于其入职Anthropic的帖子：“魔幻现实，Kimi前核心研究员‘岛娘’唐飞虎，刚刚确认入职Anthropic。但最炸裂的不是跳槽，而是他在国内竟然成了‘失信被执行人’。很多人纳闷，年薪百万的AI大牛还能欠钱不还？难道前东家给得太少？懂行的都笑而不语，大厂核心人才背上‘老赖’头衔，99%不是因为穷，而是为了奔赴新东家，直接硬刚了天价‘竞业限制协议’。宁可国内征信拉黑也要肉身出海，只能说——Anthropic给的筹码，实在太香了？” 唐飞虎回应称：“甘之如饴。” 此前，11月28日，唐飞虎在社交平台发布长文，宣布已与公司HR沟通离职及工作交接事宜。离开Kimi后，他曾转发一则有关Anthropic开发者关系岗位的评论，并配文“捞捞我”，被解读为有意求职。11月30日，唐飞虎对外确认，他已加入Anthropic，继续负责开发者关系业务。",
@@ -156,30 +192,6 @@
     {
       "timestamp": "2026-12-01 10:27:06",
       "text": "【QuestMobile：AI办公月活规模近2亿，千问办公多端月活第一】QuestMobile最新报告显示，2026年10月，AI办公赛道多端合计月活跃用户规模达1.93亿，较7月增长84.4%，其中千问办公、WorkBuddy、豆包工作多端合计月活规模分别为4670.9万、3666.5万和1926.3万。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 10:14:00",
-      "text": "石油天然气板块震荡拉升，ST洲际涨停。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 10:10:42",
-      "text": "【北京链家研究院：11月北京二手住宅网签量环比增长14.2%】北京链家研究院根据北京市住建委官网数据统计，11月北京市二手住宅网签量为14945套，同比增长3.5%，环比增长14.2%。北京链家研究院分析师冷会对证券时报记者表示，网签量环比增长主要是因为10月份基数低，而10月份网签量较低主要受国庆假期影响。实际上，国庆假期结束以来市场热度和成交节奏总体稳定，月度交易量变化主要由工作日和休息日的数量决定。与往年相比，今年11月网签量为近六年相对较高水平，仅次于2024年。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
