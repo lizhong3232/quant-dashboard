@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-11-30 19:30:18",
+  "audit_time": "2026-11-30 19:45:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 15,
+  "relevant_events_found": 16,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,18 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-01 11:33:30",
+      "text": "【极氪11月交付32879辆】极氪11月交付32879辆，1-11月交付超35万辆，同比增长82.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-01 11:20:03",
       "text": "【荣昌生物：公司产能储备充分 不存在产能瓶颈】荣昌生物(688331)在12月1日举行的2026年第三季度业绩说明会上表示，公司已对未来产能需求做了充分准备，产能按需求逐步建设、逐步释放，与市场增长节奏相匹配。目前泰它西普有多条产线运行良好，另有不锈钢罐车间预计2029年获批，将进一步满足国内外市场的中长期需求。整体来看，公司产能储备充分，能够支持未来销量的持续增长，不存在产能瓶颈。",
@@ -187,18 +199,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-01 10:27:06",
-      "text": "【QuestMobile：AI办公月活规模近2亿，千问办公多端月活第一】QuestMobile最新报告显示，2026年10月，AI办公赛道多端合计月活跃用户规模达1.93亿，较7月增长84.4%，其中千问办公、WorkBuddy、豆包工作多端合计月活规模分别为4670.9万、3666.5万和1926.3万。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
