@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-01 22:00:19",
+  "audit_time": "2026-12-01 22:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "601166.SS": {
+      "ticker": "601166.SS",
+      "name": "兴业银行",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "300750.SZ": {
       "ticker": "300750.SZ",
       "name": "宁德时代",
@@ -26,6 +35,46 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-02 14:09:33",
+      "text": "【美股明年迎“大反弹”？法兴：3月为加息终点，AI投资主线需切换】法国兴业银行（Société Générale）首席美国股票策略师Manish Kabra最新表示，美国股市已经反映出各大股指周期末期的估值下调预期，一旦美联储的鹰派立场在2027年初见顶，市场将迎来一轮强劲反弹。卡布拉在最新研报中写道，尽管市场近期波动加剧，其中包括 CoreWeave信用违约互换大幅上涨所引发的一轮抛售，但美股已经连续八周录得资金流入，背后得益于10 月、11 月科技板块资金持续涌入，以及中期选举后的买盘支撑。尽管如此，由于信贷和货币市场仍在等待美联储明确的政策转向，法国兴业银行的跨资产动量指标已连续13周保持谨慎信号，时长创下纪录。Kabra预计，美联储将在2027年3月完成最后一次加息，这将成为股市重估的重要催化剂。他指出，2000 年互联网泡沫时期，科技股相对标普500指数溢价110%；而当前科技股相对标普500指数却折价10%，二者情形截然不同。",
+      "analysis": {
+        "matched_tickers": [
+          "601166.SS"
+        ],
+        "matched_names": [
+          "兴业银行"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-02 14:07:11",
+      "text": "【花旗：土耳其2027年增长复苏温和且不均衡】花旗集团经济学家认为，土耳其长期存在结构性难题以及竞争力隐忧，预示该国2027年预期中的经济复苏将保持“温和且不均衡”的态势。花旗经济学家伊尔克尔·多马克与居尔泰金·伊西克拉尔在报告中写道：“消费与投资的环比复苏态势虽有积极信号，但力度偏弱、节奏不均，农业带来的大幅拉动效应料难以持续。生产率增长低迷，多项结构性与制度指标走弱，叠加投资动能不足，持续给中期前景蒙上阴影。”花旗预计，土耳其经济增速将从2025年的3.7%放缓至2026年的2.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-02 14:06:42",
+      "text": "【携程：来自AI相关渠道的流量和预订量正快速增长】携程CEO孙洁在今日的财报业绩会上透露，携程来自AI相关渠道的流量和预订量正在快速增长。“尽管目前它们的整体贡献占比仍然较小。随着这些渠道的发展，我们将重点关注它们带来的增量需求、预订转化率以及获客经济效益。”",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-02 13:50:23",
       "text": "乌干达财政部将2026-2027年经济增长预期下调至5.7%。",
@@ -148,30 +197,6 @@
         "matched_names": [
           "三一重工"
         ],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 12:56:23",
-      "text": "【行云科技：公司海外算力业务围绕“合规通道+词元出海”布局 目前形成三条推进路径】行云科技在投资者关系活动中表示，公司海外算力业务围绕“合规通道+词元出海”布局，目前形成三条推进路径。一是“来数加工”Token工厂合作持续深化，与SA供应商达成合计128套高端算力服务器及配套算力服务的框架采购约定；二是AI词元海外销售取得订单突破，与新丝路控股集团签署首期2亿元订单；三是探索海外Agent代理推广业务，以此带动海外场景下算力与词元服务的拓展，进一步打开AI算力出海增长空间。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 12:32:13",
-      "text": "【AI人才缺口大 AI工程师月起薪可达1.8万元】今年的秋招目前接近尾声，人社部数据显示，针对高校毕业生，26.4万家用人单位提供了551.5万个岗位，各地也结合毕业生实际需求，通过职业体验、岗位介绍和针对性培训，提高他们的就业能力。在北京的一个AI人才实训基地，培训老师告诉记者，今年，北京不少机器人、具身智能企业的岗位缺口都不小，对此，基地开设了工业机器人系统运维等课程。 数据显示，今年三季度，新质生产力相关岗位呈现招聘、求职双活跃的态势，人工智能、工业自动化/机器人行业招聘职位数同比增长5.2%、1.2%，AI工程师的月起薪也达到1.8万元。（央视财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
         "event_category": "温和经营利好",
         "sentiment_score": 0.4,
         "is_black_swan": false,
