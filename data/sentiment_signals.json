@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-01 19:30:19",
+  "audit_time": "2026-12-01 19:45:20",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "002594.SZ": {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "300750.SZ": {
       "ticker": "300750.SZ",
       "name": "宁德时代",
@@ -14,18 +23,37 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-02 11:43:29",
+      "text": "【比亚迪发文悼念巴菲特】沃伦·巴菲特先生逝世，我们深表哀悼。巴菲特先生是享誉全球的传奇投资家，也是价值投资理念的重要代表人物。他以卓越的投资智慧、长远的战略眼光和坚定的长期主义精神，深刻影响了全球资本市场与一代代企业经营者，其思想与智慧也将持续启迪后来者。2008年，在查理·芒格先生的推荐下，巴菲特先生领导的伯克希尔·哈撒韦公司选择投资比亚迪。在新能源汽车产业尚处于发展早期的阶段，这份来自国际顶级投资者的信任，成为比亚迪发展历程中值得铭记的重要时刻，也给予了我们坚守技术创新、深耕产业发展的信心与动力。长久以来，这份信任与同行，我们始终珍视。巴菲特先生的投资智慧、远见卓识与长期主义精神，将被大众铭记。我们谨向巴菲特先生致以最深切的敬意与哀思。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-02 11:33:26",
+      "text": "【中通快递成被执行人，执行标的11.93万元】中国执行信息公开网显示，12月1日，中通快递股份有限公司新增一则被执行人信息，执行标的11.93万余元，执行法院为河南省信阳市息县人民法院。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-02 11:10:08",
       "text": "【石油天然气板块震荡上涨，ST洲际涨近6%】石油天然气板块震荡上涨，ST洲际涨近6%，博汇股份、泰山石油等跟涨。",
@@ -131,12 +159,12 @@
       "text": "【主力资金：宁德时代净卖出超10亿】截至目前，今日主力资金净流出75.29亿；净流入商业航天、卫星互联网、云计算等板块，其中商业航天板块净流入32.52亿；净流出转融券标的、融资融券、大盘股等板块，其中转融券标的板块净流出59.28亿。\n  \n个股方面，东方海洋净买入7.91亿元位居首位，四川长虹、兴森科技、西部材料主力资金净流入居前；宁德时代净卖出10.55亿元位居首位，歌尔股份、比亚迪、中际旭创净流出额居前。",
       "analysis": {
         "matched_tickers": [
-          "002594.SZ",
-          "300750.SZ"
+          "300750.SZ",
+          "002594.SZ"
         ],
         "matched_names": [
-          "宁德时代",
-          "比亚迪"
+          "比亚迪",
+          "宁德时代"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -154,54 +182,6 @@
         "sentiment_score": 0.75,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:28:59",
-      "text": "越南政府：1-11月外商直接投资流入量同比增长13.6%，达268亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:25:33",
-      "text": "【卓创资讯：预计12月国内氧化铝现货价格延续弱势运行】据卓创资讯，11月，国内氧化铝现货价格低位运行，随着新产能不断落地，国内现货供应宽松，仍是市价承压主因。几内亚铝土矿政策细则的不确定性预期以及国内氧化铝企业检修规模是否扩大，均是后续价格扰动的关键，但基于当前供强需弱的基本面，预计12月国内氧化铝现货价格延续弱势运行。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:20:58",
-      "text": "【*ST宁视成立创新技术公司，含AI及集成电路芯片业务】企查查APP显示，近日，杭州视讯创新技术有限公司成立，经营范围包含：智能机器人销售；智能机器人的研发；集成电路芯片设计及服务；集成电路芯片及产品销售；人工智能理论与算法软件开发等。企查查股权穿透显示，该公司由*ST宁视全资持股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:17:18",
-      "text": "【20年间增长7倍多 残疾人家庭收入稳步提升】国务院新闻办公室召开发布会，发布《〈残疾人权利公约〉通过20年来中国残疾人权利保障的行动与成就》白皮书。会上介绍，残疾人家庭收入稳步提升，人均年收入从2005年的3000多元增长到2025年的23000多元，20年间增长7倍多。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
