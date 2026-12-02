@@ -2,112 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-03 15:30:14 CST",
-    "time_str": "15:30",
-    "date_str": "2026-11-03",
-    "portfolio_value": 82890.96,
-    "cash": 7486.96,
-    "stock_market_value": 75404.0,
-    "cash_ratio_pct": 9.03,
-    "stock_ratio_pct": 90.97,
-    "account_nav": 0.8289,
-    "bench_nav": 0.8865,
-    "bench_change_pct": 0.17,
-    "alpha_pct": -5.76,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [
-      {
-        "ticker": "300124.SZ",
-        "name": "汇川技术",
-        "shares": 600,
-        "avg_cost": 56.16,
-        "last_price": 56.52,
-        "market_value": 33912.0,
-        "change_pct": 2.47,
-        "pnl": 216.0,
-        "pnl_pct": 0.64,
-        "ofi": 0.193,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 40.91
-      },
-      {
-        "ticker": "300059.SZ",
-        "name": "东方财富",
-        "shares": 2200,
-        "avg_cost": 18.72,
-        "last_price": 18.86,
-        "market_value": 41492.0,
-        "change_pct": 0.8,
-        "pnl": 308.0,
-        "pnl_pct": 0.75,
-        "ofi": 0.12,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 50.06
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 82890.96,
-      "cash": 7486.96,
-      "stock_market_value": 75404.0,
-      "cash_ratio_pct": 9.03,
-      "stock_ratio_pct": 90.97,
-      "account_nav": 0.8289,
-      "bench_nav": 0.8865,
-      "alpha_pct": -5.76,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": [
-        {
-          "ticker": "300124.SZ",
-          "name": "汇川技术",
-          "shares": 600,
-          "avg_cost": 56.16,
-          "last_price": 56.52,
-          "market_value": 33912.0,
-          "change_pct": 2.47,
-          "pnl": 216.0,
-          "pnl_pct": 0.64,
-          "ofi": 0.193,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 40.91
-        },
-        {
-          "ticker": "300059.SZ",
-          "name": "东方财富",
-          "shares": 2200,
-          "avg_cost": 18.72,
-          "last_price": 18.86,
-          "market_value": 41492.0,
-          "change_pct": 0.8,
-          "pnl": 308.0,
-          "pnl_pct": 0.75,
-          "ofi": 0.12,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 50.06
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、东方财富高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 东方财富 (300059.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 东方财富 (300059.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-03 15:45:15 CST",
     "time_str": "15:45",
     "date_str": "2026-11-03",
@@ -31085,6 +30979,112 @@
           "ofi": 0.021,
           "flow_status": "买卖力量均衡",
           "weight_pct": 23.68
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，软通动力、海光信息高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 软通动力 (301236.SZ) | 海光信息 (688041.SS) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (软通动力 (301236.SZ) | 海光信息 (688041.SS)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-02 11:15:15 CST",
+    "time_str": "11:15",
+    "date_str": "2026-12-02",
+    "portfolio_value": 84398.95,
+    "cash": 20335.95,
+    "stock_market_value": 64063.0,
+    "cash_ratio_pct": 24.1,
+    "stock_ratio_pct": 75.9,
+    "account_nav": 0.844,
+    "bench_nav": 0.8951,
+    "bench_change_pct": -0.65,
+    "alpha_pct": -5.11,
+    "warnings_count": 0,
+    "warnings": [],
+    "positions": [
+      {
+        "ticker": "301236.SZ",
+        "name": "软通动力",
+        "shares": 1100,
+        "avg_cost": 39.5,
+        "last_price": 39.97,
+        "market_value": 43967.0,
+        "change_pct": 5.6,
+        "pnl": 517.0,
+        "pnl_pct": 1.19,
+        "ofi": 0.065,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 52.09
+      },
+      {
+        "ticker": "688041.SS",
+        "name": "海光信息",
+        "shares": 100,
+        "avg_cost": 199.84,
+        "last_price": 200.96,
+        "market_value": 20096.0,
+        "change_pct": 3.06,
+        "pnl": 112.0,
+        "pnl_pct": 0.56,
+        "ofi": 0.014,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 23.81
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 84398.95,
+      "cash": 20335.95,
+      "stock_market_value": 64063.0,
+      "cash_ratio_pct": 24.1,
+      "stock_ratio_pct": 75.9,
+      "account_nav": 0.844,
+      "bench_nav": 0.8951,
+      "alpha_pct": -5.11,
+      "warnings_count": 0,
+      "warnings": [],
+      "positions": [
+        {
+          "ticker": "301236.SZ",
+          "name": "软通动力",
+          "shares": 1100,
+          "avg_cost": 39.5,
+          "last_price": 39.97,
+          "market_value": 43967.0,
+          "change_pct": 5.6,
+          "pnl": 517.0,
+          "pnl_pct": 1.19,
+          "ofi": 0.065,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 52.09
+        },
+        {
+          "ticker": "688041.SS",
+          "name": "海光信息",
+          "shares": 100,
+          "avg_cost": 199.84,
+          "last_price": 200.96,
+          "market_value": 20096.0,
+          "change_pct": 3.06,
+          "pnl": 112.0,
+          "pnl_pct": 0.56,
+          "ofi": 0.014,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 23.81
         }
       ]
     },
