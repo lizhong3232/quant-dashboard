@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30 00:05:17.205050",
+  "timestamp": "2026-12-01 00:05:16.529444",
   "benchmark": "510300.SS",
   "evaluation_metrics": {
     "total_days": 483,
@@ -187,16 +187,16 @@
     "factor_Liquidity": 0.12
   },
   "live_portfolio_audit": {
-    "account_nav": 0.9619,
-    "stock_weight_pct": 72.47,
-    "cash_weight_pct": 27.53,
+    "account_nav": 0.9626,
+    "stock_weight_pct": 72.49,
+    "cash_weight_pct": 27.51,
     "industry_exposure_pct": {
-      "银行金融": 11.6,
-      "电子科技": 27.09,
-      "公用事业": 5.94,
-      "煤炭能源": 11.0,
-      "石油石化": 9.41,
-      "医药生物": 7.42
+      "银行金融": 11.7,
+      "电子科技": 26.39,
+      "公用事业": 6.01,
+      "煤炭能源": 11.32,
+      "石油石化": 9.63,
+      "医药生物": 7.43
     }
   }
 }
