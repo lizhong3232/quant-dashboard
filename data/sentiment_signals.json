@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-01 20:30:20",
+  "audit_time": "2026-12-01 20:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 7,
+  "relevant_events_found": 6,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -36,6 +36,18 @@
   },
   "recent_analyzed_news": [
     {
+      "timestamp": "2026-12-02 12:32:13",
+      "text": "【AI人才缺口大 AI工程师月起薪可达1.8万元】今年的秋招目前接近尾声，人社部数据显示，针对高校毕业生，26.4万家用人单位提供了551.5万个岗位，各地也结合毕业生实际需求，通过职业体验、岗位介绍和针对性培训，提高他们的就业能力。在北京的一个AI人才实训基地，培训老师告诉记者，今年，北京不少机器人、具身智能企业的岗位缺口都不小，对此，基地开设了工业机器人系统运维等课程。 数据显示，今年三季度，新质生产力相关岗位呈现招聘、求职双活跃的态势，人工智能、工业自动化/机器人行业招聘职位数同比增长5.2%、1.2%，AI工程师的月起薪也达到1.8万元。（央视财经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
       "timestamp": "2026-12-02 12:01:03",
       "text": "【港股午评：恒生指数跌1.10%，恒生科技指数跌1.92%】地平线机器人-W跌4.44%，小鹏集团-W跌5.34%，宁德时代跌5.47%，吉利汽车跌5.55%，智谱跌6.86%，比亚迪股份跌7.10%，蔚来-SW跌9.39%。",
       "analysis": {
@@ -44,8 +56,8 @@
           "300750.SZ"
         ],
         "matched_names": [
-          "比亚迪",
-          "宁德时代"
+          "宁德时代",
+          "比亚迪"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -111,30 +123,6 @@
         "sentiment_score": -0.9,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 11:10:08",
-      "text": "【石油天然气板块震荡上涨，ST洲际涨近6%】石油天然气板块震荡上涨，ST洲际涨近6%，博汇股份、泰山石油等跟涨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 11:08:02",
-      "text": "【腾势汽车：11月销售15044辆 同比增长13.5%】12月2日，腾势汽车官微发布消息，2026年11月，腾势汽车销售15044辆车，同比增长13.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
