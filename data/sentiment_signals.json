@@ -1,16 +1,25 @@
 {
-  "audit_time": "2026-12-01 20:00:18",
+  "audit_time": "2026-12-01 20:15:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 11,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": 0.0,
-      "news_count": 2,
+      "news_count": 3,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -23,18 +32,27 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "300750.SZ": {
-      "ticker": "300750.SZ",
-      "name": "宁德时代",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-02 12:01:03",
+      "text": "【港股午评：恒生指数跌1.10%，恒生科技指数跌1.92%】地平线机器人-W跌4.44%，小鹏集团-W跌5.34%，宁德时代跌5.47%，吉利汽车跌5.55%，智谱跌6.86%，比亚迪股份跌7.10%，蔚来-SW跌9.39%。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ",
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪",
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
     {
       "timestamp": "2026-12-02 12:00:12",
       "text": "比亚迪李云飞：怀念巴菲特，致敬长期主义！",
@@ -146,34 +164,6 @@
     {
       "timestamp": "2026-12-02 11:00:21",
       "text": "韩国央行预计，受人工智能热潮推动，2026-2028年潜在经济增长率将达2.4%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:53:32",
-      "text": "宁德时代港股跌幅扩大至6.1%。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-02 10:51:26",
-      "text": "【银座股份：已布局即时零售等新业态 新业务尚处培育期】银座股份在2026年第三季度业绩说明会上表示，公司已在自有品牌商品、即时零售、鲜花、冰淇淋、烘焙等新业态及奥莱、银发等创新模式方面持续布局，培育新的增长动能。上述业务目前多处于培育阶段，对公司整体业绩的贡献尚存在不确定性。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
