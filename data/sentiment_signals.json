@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-02 18:00:18",
+  "audit_time": "2026-12-02 18:15:14",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,90 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-03 10:14:15",
+      "text": "【越南11月出口同比增长66.1%】据越南国家统计局数据，越南11月出口同比增长66.1%，此前预期为增长49.0%；11月进口同比增长60%，此前预期为增长44.9%；11月贸易顺差为42.35亿美元，此前预期为44.00亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:08:53",
+      "text": "越南1至11月实际利用外商直接投资额预计为268亿美元，同比增长13.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:07:47",
+      "text": "美国财长贝森特：我认为我们会看到就业市场加速增长。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:04:49",
+      "text": "越南统计局：11月大米出口量同比增长85%，达到68.9万吨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:03:32",
+      "text": "越南11月工业产出同比增长18.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:03:24",
+      "text": "越南统计局：越南11月出口同比增长66.1%；预估+49.0%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 10:02:08",
+      "text": "【阳狮媒体中国任命李蕾为首席增长官】阳狮媒体中国宣布，任命李蕾（Leila Li）为首席增长官，进一步强化中国市场的增长战略与全球化服务能力。李蕾将向阳狮媒体中国总裁张晓涓（Mickey Zhang）汇报。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-03 09:56:29",
       "text": "【潘功胜：中国经济展现出强劲韧性和活力】中国人民银行行长潘功胜在中国人民银行-国际货币基金组织关于“人工智能、货币政策和金融稳定”高级别会议上表示，今年是中国“十五五”开局之年，中国经济展现出强劲韧性和活力。前三季度，中国经济同比增长4.6%，经济结构持续优化，科技创新活跃。中国“十五五”规划进一步强化以扩大内需为重点的发展战略，推进以“六张网”建设为核心的新型基础设施建设及国家重大项目建设，投资于人、促进服务业发展、提高居民收入、健全社会保障体系。",
@@ -111,30 +195,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 09:19:54",
-      "text": "【湖南发布首批4家国家级零碳园区培育名单】据湖南日报，湖南省发展和改革委员会、省工业和信息化厅、省能源局12月1日联合发布通知，确定望城经济技术开发区、株洲高新技术产业开发区河西示范园、祁阳高新技术产业开发区、郴州经济开发区等4家园区为首批国家级零碳园区湖南省培育名单，标志着湖南零碳园区建设进入培育推进阶段。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 09:15:15",
-      "text": "【中国信通院：10月国内市场手机出货量2965.6万部 同比下降8.1%】中国信通院数据显示，2026年10月，国内市场手机出货量2965.6万部，同比下降8.1%，其中，5G手机2708.1万部，同比下降7.7%，占同期手机出货量的91.3%。2026年1-10月，国内市场手机出货量2.18亿部，同比下降13.3%，其中，5G手机1.98亿部，同比下降8.5%，占同期手机出货量的90.7%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]

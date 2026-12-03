@@ -3,29 +3,29 @@
   "account_name": "10万元小微基金·20%高弹性复利账户",
   "initial_capital": 100000.0,
   "cash": 20335.95,
-  "portfolio_value": 85552.95,
-  "account_nav": 0.8555,
+  "portfolio_value": 86409.95,
+  "account_nav": 0.8641,
   "bench_nav": 1.0017,
   "positions": {
     "301236.SZ": {
       "name": "软通动力",
       "shares": 1100,
       "avg_cost": 39.5,
-      "last_price": 40.64,
-      "market_value": 44704.0,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
-      "highest": 39.5
+      "last_price": 41.52,
+      "market_value": 45672.0,
+      "pnl": 2222.0,
+      "pnl_pct": 5.11,
+      "highest": 41.52
     },
     "688041.SS": {
       "name": "海光信息",
       "shares": 100,
       "avg_cost": 199.84,
-      "last_price": 205.13,
-      "market_value": 20513.0,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
-      "highest": 199.84
+      "last_price": 204.02,
+      "market_value": 20402.0,
+      "pnl": 418.0,
+      "pnl_pct": 2.09,
+      "highest": 204.02
     }
   },
   "rules": {
@@ -35,7 +35,7 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-02 00:05:09",
+  "last_updated": "2026-12-02 18:11:09",
   "benchmark": {
     "last_price": 4.151,
     "nav": 0.8993
