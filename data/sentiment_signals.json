@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-02 19:00:15",
+  "audit_time": "2026-12-02 19:15:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 17,
+  "relevant_events_found": 16,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -10,13 +10,65 @@
       "ticker": "300750.SZ",
       "name": "宁德时代",
       "avg_sentiment": 0.0,
-      "news_count": 1,
+      "news_count": 2,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-03 11:13:32",
+      "text": "住友商事：人工智能与租赁业务将成为未来三年利润增长的主要驱动力。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 11:12:40",
+      "text": "【宁德时代独家战略投资华天航空动力A轮融资】记者获悉，无锡华天航空动力有限公司近期已完成A轮融资，由宁德时代独家投资，该轮融资资金将主要用于华天航空动力7MW、15MW燃机的量产。资料显示，无锡华天航空动力有限公司成立于2022年6月，主要推进中小型工业燃机产品的序列发展。今年8月，其全资控股公司无锡华天燃气轮机有限公司7MW、15MW、25MW级燃气轮机整机验证平台顺利运抵厂区并完成整机验收。（科创板日报）",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 11:03:18",
+      "text": "隔夜SHIBOR报1.2650%，下降0.70个基点。7天SHIBOR报1.2850%，下降1.20个基点。3个月SHIBOR报1.3930%，下降0.20个基点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-03 11:00:26",
+      "text": "【生益科技：产品结构与客户结构进一步优化】生益科技在12月3日举行的2026年第三季度业绩说明会上表示，在产能供不应求、原材料价格大幅提升的市场环境下，公司及时调整经营策略，大力调整产品结构，将有限产能聚焦到高经济价值或高市场价值订单，并进一步推进和加大国际目标终端的认证，取得更多高端存储、智能驾驶、光模块、AI服务器及电源等国际化大客户的认证及订单突破，产品结构与客户结构进一步优化。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "产品景气提价",
+        "sentiment_score": 0.7,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-03 10:57:58",
       "text": "【大和：携程第三季业绩表现稳固，重申“买入”评级及目标价508港元】大和发表研报指，携程第三季业绩表现稳固，国内业务具韧性，酒店佣金率优于预期，国际业务维持强劲收入增长且利润率改善，目前对其盈利韧性维持乐观。大和大致维持2027至2028年经调整每股盈利预测，重申“买入”评级及目标价508港元。",
@@ -144,54 +196,6 @@
     {
       "timestamp": "2026-12-03 10:14:15",
       "text": "【越南11月出口同比增长66.1%】据越南国家统计局数据，越南11月出口同比增长66.1%，此前预期为增长49.0%；11月进口同比增长60%，此前预期为增长44.9%；11月贸易顺差为42.35亿美元，此前预期为44.00亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 10:08:53",
-      "text": "越南1至11月实际利用外商直接投资额预计为268亿美元，同比增长13.6%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 10:07:47",
-      "text": "美国财长贝森特：我认为我们会看到就业市场加速增长。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 10:04:49",
-      "text": "越南统计局：11月大米出口量同比增长85%，达到68.9万吨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 10:03:32",
-      "text": "越南11月工业产出同比增长18.6%。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
