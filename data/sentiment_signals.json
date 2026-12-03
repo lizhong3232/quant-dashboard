@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-02 23:15:17",
+  "audit_time": "2026-12-02 23:30:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 21,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -21,12 +21,24 @@
       "avg_sentiment": 0.27,
       "news_count": 3,
       "latest_events": [
-        "温和经营利好",
-        "行业资讯/宏观动态"
+        "行业资讯/宏观动态",
+        "温和经营利好"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-03 15:15:39",
+      "text": "【滴滴听障司乘无障碍服务上线，同时为听障司机免费配备“沟通屏”】今天是国际残疾人日，滴滴面向听障司机和听障乘客的无障碍服务正式在全国上线，有听力障碍的司机或乘客，都可以通过选择滴滴App文字沟通提示、尾号核对、快捷消息等功能进行更顺畅的沟通。目前，首批100台沟通屏，已在上海、广州等城市面向认证听障司机陆续免费发放。滴滴和中国聋人协会将根据司乘的使用反馈继续优化，逐步增加测试城市和设备数量。（新浪科技）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-03 15:04:41",
       "text": "【瑞恩资本：过去24个月香港迎259家新上市公司 前四家保荐机构参与率超83.5%】瑞恩资本统计数据显示，在过去的24个月(2024年12月至2026年11月)香港新上市公司259家，共有50间券商参与255家新上市公司(不包括以简易方式从GEM转主板、借壳SPAC)的保荐工作。排在前四位的保荐人券商分别是：中金公司、中信证券、华泰国际、国泰君安；保荐参与率分别为32.5%、26.7%、16.1%、8.2%。根据统计，在过去的24个月，共有50间券商，以上市保荐人、联席保荐人的身份参与保荐工作。在这50间券商中，中资券商32间(占64.0%)，外资券商11间(占22.0%)，港资券商7间(占14.0%)。",
@@ -209,18 +221,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-03 14:33:10",
-      "text": "消息人士称，由于金价暴跌令借款人承压，印度各银行寻求印度储备银行提供救济。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
