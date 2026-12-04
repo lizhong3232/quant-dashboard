@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-02 18:11:07.010319",
+  "timestamp": "2026-12-03 18:10:55.297695",
   "model": "LightGBM GBDT Regressor (16 Microstructure Factors)",
   "features": [
     "mom5",
@@ -54,8 +54,8 @@
       "ticker": "002415.SZ",
       "name": "海康威视",
       "industry": "电子科技",
-      "last_price": 33.87,
-      "pure_ai_alpha": 3.315778138893057,
+      "last_price": 34.11,
+      "pure_ai_alpha": 3.2236028988130294,
       "opt_weight_pct": 12.0,
       "shares": 3500
     },
@@ -63,100 +63,100 @@
       "ticker": "300760.SZ",
       "name": "迈瑞医疗",
       "industry": "医药生物",
-      "last_price": 178.21,
-      "pure_ai_alpha": 1.2098704690594326,
+      "last_price": 178.38,
+      "pure_ai_alpha": 1.3144425082241888,
       "opt_weight_pct": 12.0,
       "shares": 600
-    },
-    {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "industry": "非银金融",
-      "last_price": 55.5,
-      "pure_ai_alpha": 0.9733482594108878,
-      "opt_weight_pct": 12.0,
-      "shares": 2100
-    },
-    {
-      "ticker": "601166.SS",
-      "name": "兴业银行",
-      "industry": "银行金融",
-      "last_price": 19.42,
-      "pure_ai_alpha": 0.8659147876751078,
-      "opt_weight_pct": 12.0,
-      "shares": 6100
-    },
-    {
-      "ticker": "000333.SZ",
-      "name": "美的集团",
-      "industry": "家用电器",
-      "last_price": 90.69,
-      "pure_ai_alpha": 0.797043172890247,
-      "opt_weight_pct": 12.0,
-      "shares": 1300
-    },
-    {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "industry": "电子科技",
-      "last_price": 131.31,
-      "pure_ai_alpha": 0.6242039757342498,
-      "opt_weight_pct": 12.0,
-      "shares": 900
-    },
-    {
-      "ticker": "601985.SS",
-      "name": "中国核电",
-      "industry": "公用事业",
-      "last_price": 9.74,
-      "pure_ai_alpha": 0.5727713951817154,
-      "opt_weight_pct": 12.0,
-      "shares": 12300
-    },
-    {
-      "ticker": "601225.SS",
-      "name": "陕西煤业",
-      "industry": "煤炭能源",
-      "last_price": 27.66,
-      "pure_ai_alpha": 0.4610560878088516,
-      "opt_weight_pct": 3.0,
-      "shares": 1000
     },
     {
       "ticker": "000858.SZ",
       "name": "五粮液",
       "industry": "食品饮料",
-      "last_price": 73.51,
-      "pure_ai_alpha": 0.375557416782309,
-      "opt_weight_pct": 2.0,
-      "shares": 200
+      "last_price": 74.43,
+      "pure_ai_alpha": 0.9830209229950447,
+      "opt_weight_pct": 12.0,
+      "shares": 1600
+    },
+    {
+      "ticker": "000333.SZ",
+      "name": "美的集团",
+      "industry": "家用电器",
+      "last_price": 90.54,
+      "pure_ai_alpha": 0.9224427126061207,
+      "opt_weight_pct": 12.0,
+      "shares": 1300
+    },
+    {
+      "ticker": "601166.SS",
+      "name": "兴业银行",
+      "industry": "银行金融",
+      "last_price": 19.15,
+      "pure_ai_alpha": 0.7755557089320438,
+      "opt_weight_pct": 12.0,
+      "shares": 6200
+    },
+    {
+      "ticker": "600276.SS",
+      "name": "恒瑞医药",
+      "industry": "医药生物",
+      "last_price": 47.69,
+      "pure_ai_alpha": 0.5491782591310628,
+      "opt_weight_pct": 12.0,
+      "shares": 2500
+    },
+    {
+      "ticker": "601318.SS",
+      "name": "中国平安",
+      "industry": "非银金融",
+      "last_price": 54.68,
+      "pure_ai_alpha": 0.517265678853731,
+      "opt_weight_pct": 4.32,
+      "shares": 700
+    },
+    {
+      "ticker": "688981.SS",
+      "name": "中芯国际",
+      "industry": "电子科技",
+      "last_price": 129.94,
+      "pure_ai_alpha": 0.5164310890053567,
+      "opt_weight_pct": 3.96,
+      "shares": 300
+    },
+    {
+      "ticker": "601225.SS",
+      "name": "陕西煤业",
+      "industry": "煤炭能源",
+      "last_price": 27.18,
+      "pure_ai_alpha": 0.5069305768611398,
+      "opt_weight_pct": 8.72,
+      "shares": 3200
     },
     {
       "ticker": "601138.SS",
       "name": "工业富联",
       "industry": "电子科技",
-      "last_price": 44.01,
-      "pure_ai_alpha": 0.2664397844239747,
+      "last_price": 44.52,
+      "pure_ai_alpha": 0.3794836865657609,
       "opt_weight_pct": 2.0,
       "shares": 400
+    },
+    {
+      "ticker": "601985.SS",
+      "name": "中国核电",
+      "industry": "公用事业",
+      "last_price": 9.7,
+      "pure_ai_alpha": 0.35031247807703314,
+      "opt_weight_pct": 2.0,
+      "shares": 2000
     },
     {
       "ticker": "600031.SS",
       "name": "三一重工",
       "industry": "机械装备",
-      "last_price": 18.56,
-      "pure_ai_alpha": 0.2349712845193741,
+      "last_price": 18.45,
+      "pure_ai_alpha": 0.2748683614990445,
       "opt_weight_pct": 2.0,
       "shares": 1000
-    },
-    {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "industry": "汽车制造",
-      "last_price": 73.53,
-      "pure_ai_alpha": 0.18140816130040907,
-      "opt_weight_pct": 2.0,
-      "shares": 200
     }
   ]
 }
