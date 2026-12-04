@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-03 19:00:15",
+  "audit_time": "2026-12-03 19:15:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 6,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,18 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-04 11:11:34",
+      "text": "【韩国股市从牛市边缘下跌，人工智能交易前景不明朗】由于有报道称 OpenAI 未能达到内部销售目标，打击了市场对人工智能交易的信心，韩国股市从牛市边缘回落。KOSPI指数下跌1.5%，抹去了此前3%的涨幅。此前该指数已从11月25日的低点累计上涨至约20%，有望步入技术性牛市。此前有报道称，OpenAI 第四季度营收未能达到其内部设定的目标。“OpenAI 似乎可能是一个影响因素，”Capital.com 高级分析师凯尔·罗达表示：“10 月和 11 月华尔街的抛售潮源于人们担心人工智能的商业化程度不如预期，这将导致投资减少，未来增长势头趋于平缓。这一事件印证了这些担忧。”",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-04 10:41:05",
       "text": "【铠侠拟收购日本北上工厂附近38英亩土地】铠侠控股发言人表示，该公司计划在其位于日本北部城市北上的工厂附近收购一处38英亩的地块。该发言人表示，将根据市场和业务状况决定如何使用该地块。铠侠最近几个季度的业绩大幅增长，得益于专注于生成式人工智能(AI)的数据中心客户的强劲需求。",
@@ -72,66 +84,6 @@
     {
       "timestamp": "2026-12-04 10:13:38",
       "text": "【华熙生物：PDRN原料已实现千万量级销售收入】华熙生物在12月4日举行的2026年第三季度业绩说明会上表示，公司PDRN原料已实现千万量级销售收入，有望逐步成为公司原料业务新的增长点。公司持续推进PDRN/PN、重组胶原蛋白、羟基磷灰石等高附加值医药材料的产品开发、客户导入和产业化，正逐步由以传统透明质酸为主，向多材料、多技术路线的产品体系拓展。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 10:12:25",
-      "text": "【华熙生物：正在改变过去依赖流量采买、价格促销及达人直播的经营模式】华熙生物在12月4日举行的2026年第三季度业绩说明会上表示，公司正在改变过去依赖流量采买、价格促销及达人直播的经营模式，持续加强品牌自营渠道建设、优质内容生产和消费者精细化运营。公司不会为了短期收入增长而回到过去依赖高额流量投入的发展模式，而是坚持长期主义，推动科研成果、产品创新及品牌建设逐步转化为增长动能。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 10:09:48",
-      "text": "【中国电信董事长柯瑞文：10月Token调用规模超120万亿】12月4日，2026数智科技生态大会在广州举办。会上，中国电信董事长柯瑞文透露，截止到10月，中国电信智能服务收入同比增长超过70%；10月当月Token（词元）调用规模超120万亿，比年初增长了15倍。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 10:05:23",
-      "text": "【OpenAI年末冲刺营收不及内部目标，上市前财务压力加大】OpenAI在年末冲刺阶段未能达到其设定的第四季度营收内部目标，这进一步加大了公司改善财务状况的压力。此前，OpenAI一直在为可能进行的公开上市做准备。据知情人士透露，自第三季度末以来，ChatGPT开发商OpenAI在提升销售额方面遭遇困难，主要原因之一是其最新模型GPT-6.2发布后的市场表现不及预期。知情人士称，截至11月底，OpenAI的一项年化营收指标为500亿美元，与两个月前基本持平。其中一位知情人士表示，这一数字较公司对第四季度设定的内部预期低近20%。OpenAI采用一种年化营收计算指标，将活跃订阅用户带来的收入，与近期产品使用情况按全年进行推算后得出的收入相结合，以此衡量业务增长速度。OpenAI以及其他人工智能实验室和初创企业，经常强调年化营收的快速增长，以证明其大规模投入的合理性，并支撑较高的公司估值。OpenAI首席财务官莎拉·弗里尔（Sarah Friar）在11月接受科技记者Deirdre Bosa采访时曾表示，得益于企业业务增长翻倍，OpenAI第三季度末的年化营收已接近500亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 10:04:25",
-      "text": "【OpenAI第四季度营收增长不及内部目标，GPT-6.2发布表现平淡拖累销售】据报道，OpenAI第四季度营收增长未达内部设定目标，公司在潜在上市前面临改善财务表现的压力。自第三季度末以来，ChatGPT开发商OpenAI的销售增长乏力，主要原因之一是最新模型GPT-6.2发布后的市场表现不及预期。截至11月底，OpenAI的营收年化运行率约为500亿美元，与两个月前基本持平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 10:00:15",
-      "text": "市场消息：OpenAI自第三季度末以来销售增长乏力。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
