@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-03 18:45:15",
+  "audit_time": "2026-12-03 19:00:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 11,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -132,18 +132,6 @@
     {
       "timestamp": "2026-12-04 10:00:15",
       "text": "市场消息：OpenAI自第三季度末以来销售增长乏力。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 09:53:08",
-      "text": "【特斯拉FSD入华再传新消息 马斯克称有望本月获批】特斯拉召开2026年年度股东大会。马斯克表示，预计FSD将在本月获得中国和欧盟范围内的批准，但他同时用了“希望如此”的表述，审批时间仍存在不确定性。 这意味着，中国市场的审批进展再次被提上日程。不过，马斯克的预期还不能等同于正式获批，更不能直接理解为国内车主将在12月全部用上最新版本。 此次大会上，马斯克还透露，FSD全球付费用户已超过170万。特斯拉第三季度财报披露的数字为174万，统计包含一次性买断和按月订阅用户，不包括免费试用。该数字较第二季度的148万增加26万，同比增长67%。 新版本也在推进。（快科技）",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
