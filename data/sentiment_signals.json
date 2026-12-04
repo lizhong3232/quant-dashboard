@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-03 22:15:20",
+  "audit_time": "2026-12-03 22:30:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 18,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,54 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-04 14:28:13",
+      "text": "【杭州11月成交二手房7239套】据杭州贝壳研究院统计，11月杭州市区（含富阳、临安）二手房共成交7239套，环比增长3.5%，同比增长10.3%，成交量连续第三个月增长。成交量虽涨，价格却仍在下行。11月杭州二手住宅成交均价为2.27万元/㎡，环比下跌1.7%，同比下跌13.2%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-04 14:27:16",
+      "text": "【浙江证监局：对浙江东方基因生物制品股份有限公司及相关人员采取出具警示函措施】浙江证监局：根据《上市公司信息披露管理办法》（证监会令第182号）第五十二条、《上市公司信息披露管理办法》（证监会令第226号）第五十三条规定，我局决定对公司、方剑秋、方效良、俞锦洪、席世昌、章叶平采取出具警示函的监督管理措施，并记入证券期货市场诚信档案。公司及相关人员应充分吸取教训，加强相关法律法规学习，规范募集资金管理和使用，提高规范运作意识，切实履行勤勉尽责义务，保证信息披露的真实、准确、完整、及时、公平。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "交易所监管关注",
+        "sentiment_score": -0.5,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-04 14:25:58",
+      "text": "【知情人士：宝来将退出中国市场】据报道，知情人士透露，一汽-大众宝来车型目前已停产停售，多数经销商门店无库存。这款国产25年、累计销量超过370万辆，曾一度与速腾并称为“家轿双雄”的一代明星车型，现在将要退出中国市场。 截至发稿，一汽-大众相关负责人未回应停产原因及后续规划。从产销情况来看。2026年1月至10月，宝来累计产量为22907辆，同比下降超六成，全部集中在前四个月。（中国经营报）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-04 14:22:20",
+      "text": "【10月重庆乘用车新能源渗透率达70.1% 自主品牌稳占近八成份额】从重庆市汽车商业协会获悉，今年10月重庆市广义乘用车累计销售3.39万辆，同比下滑19.2%，环比下滑5.1%。较全国27.1%的同比降幅，重庆市场展现出较强的结构性韧性，同时本地自主品牌市场份额稳居79.1%的高位，新能源汽车渗透率攀升至70.1%。（重庆日报）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-04 14:13:02",
       "text": "【大摩：维持港交所“增持”评级 目标价495港元】摩根士丹利发布研报称，港交所(00388)发表咨询文件，建议增设清晨香港时间上午6时至9时及晚间下午6时至凌晨1时现金交易时段。该行认为，延长交易时段是港交所保障交易份额的方式，维持“增持”评级及目标价495港元。",
@@ -151,42 +199,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 13:40:18",
-      "text": "菲律宾经济部长：菲律宾经济可在2027年重拾增长动能。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 13:37:39",
-      "text": "菲律宾经济部长：制约经济增长的因素开始缓解。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-04 13:33:27",
-      "text": "韩国KOSPI指数跌幅扩大至4.6%，芯片制造商股价下滑。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
