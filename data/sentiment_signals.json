@@ -1,20 +1,11 @@
 {
-  "audit_time": "2026-12-06 20:15:22",
+  "audit_time": "2026-12-06 22:00:24",
   "total_news_scanned": 100,
-  "relevant_events_found": 18,
+  "relevant_events_found": 5,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
-    "600030.SS": {
-      "ticker": "600030.SS",
-      "name": "中信证券",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
@@ -27,187 +18,67 @@
   },
   "recent_analyzed_news": [
     {
-      "timestamp": "2026-12-07 12:05:24",
-      "text": "【国金证券：关注设备材料、国产算力、覆铜板与端侧等方向】国金证券研报称，海外晶圆厂加码先进制程，设备需求强劲，销售额创新高、交期拉长。存储与逻辑扩产、国产替代深化及出海驱动下，设备订单明后年爆发，高深宽比刻蚀与先进薄膜沉积要求提升。国内存储缺口更大，国产份额有望提高，关注设备材料、国产算力、覆铜板与端侧等方向。",
+      "timestamp": "2026-12-07 13:56:26",
+      "text": "【豆包：剪映官方插件上线豆包一周使用次数超1000万】12月7日，豆包官方公布最新数据：自剪映官方插件独家上线豆包工作以来，一周内使用次数已超过1000万，位居豆包工作插件前列。目前，该插件已支持通过一句话调用剪映，完成视频剪辑与多轨编辑。此前，豆包工作已陆续上线首批覆盖21个专业场景的“工作台”功能，接入Kimi、GLM、DeepSeek等第三方模型，并于11月30日独家接入“即梦插件”与“即梦短剧创作插件”。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:56:46",
-      "text": "【全球AI大模型周调用量回落6.75%，TOP 5中国占四席】根据OpenRouter最新数据测算，上周（11月30日至12月6日）全球AI大模型总调用量为235万亿Token，环比下滑6.75%。其中，上榜的AI大模型中，中国AI大模型周调用量达131.44万亿Token，环比下滑20.79%；同期美国AI大模型周调用量为21.26万亿Token，环比增长52.51%。中国大模型周调用量连续32周超过美国，稳居全球首位，且整体体量仍是美国模型的6倍以上。上周，全球调用量排名前五的模型中，中国AI大模型占据四席。其中，DeepSeek V4.1 Flash 1017继续位居第一，周调用量达85.9万亿Token，环比下滑14%。尽管出现深度回调，其单周调用量依然占据全球总盘子的三分之一以上。DeepSeek V4.1 Flash排在第二，周调用量达13.3万亿Token，环比下滑1%；智谱GLM 5.3 Flash位居第三，周调用量达12万亿Token，环比持平。（每经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:51:33",
-      "text": "【中国商飞：中国有望成为全球最大的单一航空运输市场】12月7日，中国商飞发布《中国商飞公司市场预测年报(2026—2045)》。《年报》分析认为，未来20年，中国客机机队规模将达到10306架，占全球客机机队19.9%；喷气客机机队年均增长率为4.4%，将有9706架喷气客机交付，其中支线客机756架、单通道客机7300架、双通道客机1650架，中国旅客周转量（RPKs）将以每年5.8%的速度增长。中国有望成为全球最大的单一航空运输市场。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:48:41",
-      "text": "【山东路桥：子公司预中标32.54亿元高速工程项目】山东路桥公告，子公司山东省路桥集团有限公司被确定为G9911济南都市圈环线高速南环段控制性工程施工一标段（NHSG-1）项目第一中标候选人，预期中标价（总价）32.54亿元，占公司2025年度经审计营业收入的4.75%。上述项目最终能否中标、取得《中标通知书》及签署合同尚存在不确定性。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重磅业务突破",
-        "sentiment_score": 0.8,
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
       }
     },
     {
-      "timestamp": "2026-12-07 11:45:28",
-      "text": "【对冲基金自2025年以来首次转为看跌澳元 AI交易担忧打击风险情绪】对冲基金一年来首次转为看空澳元，围绕AI交易的担忧以及降息预期恐将加剧澳元跌势。据商品期货交易委员会上周五公布的数据，截至12月1日当周，杠杆基金的净空头头寸转为1888份合约，这是自2025年12月以来的首次此类押注立场。数据显示，资产管理公司自6月以来一直在押跌澳元。澳元可能面临进一步下行压力，因为对AI交易的担忧打击风险情绪，并且经济疲软迹象加剧市场对澳大利亚央行从2027年年中开始降息的预期。金属价格下跌可能会加剧澳元颓势，澳元上周五跌至一年来的最低点。“CFTC数据并未给澳元带来任何缓解，”澳元的空头头寸整体接近极端水平，澳大利亚国民银行策略师Rodrigo Catril表示。“澳元仍然是风险敏感度最高的货币对，因此，除非我们看到风险情绪有所改善，否则澳元本周仍将承压。”",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:39:09",
-      "text": "印度汽车经销商协会联合会（FADA）：需求增长现已呈现结构性特征，已融入日常购买行为，而非季节性的短暂高峰。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:37:58",
-      "text": "印度汽车经销商协会联合会（FADA）：印度11月整体零售销售同比增长21.23%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:37:45",
-      "text": "印度汽车经销商协会（FADA）：11月份乘用车零售销量同比增长10.74%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:37:38",
-      "text": "印度汽车经销商协会联合会（FADA）：印度11月商用车零售销量同比增长3.47%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:37:10",
-      "text": "印度汽车经销商协会联合会（FADA）：印度11月汽车总零售销量同比增长21.23%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:36:54",
-      "text": "印度汽车经销商协会联合会：印度11月两轮车零售销量同比增长28.03%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:36:44",
-      "text": "【野村：美国国债收益率回升或反映市场重新评估非农就业数据】野村控股表示，美国国债收益率周一小幅回升，可能表明交易员正在重新评估最新非农就业数据的影响。野村驻悉尼策略师Andrew Ticehurst表示：“市场可能正在重新审视非农就业数据”。“非农就业人数意外下降，而且此前数据也遭下修，数据公布后，美债收益率下跌幅度相当大。”。“但家庭调查显示，失业率和就业不足率均有所下降，并且包括首次申领失业救济人数和ISM指数在内的一系列美国经济数据表明，美国经济增长势头良好”。野村美国研究团队预计，美联储将在12月、1月和3月分别加息25个基点。“非农就业报告或许降低了美联储12月大幅加息50个基点的可能性，但美联储要让通胀回归目标水平，显然仍有大量工作要做”。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:31:24",
-      "text": "【马斯克表示，他的净资产是他所创建公司的股份，而非现金】他说：“我所谓的财富不过是我所创建公司的股份，几乎全部是特斯拉和SpaceX，还有Neuralink和Boring Company。但我并没有大量现金。”“我并没有一万亿美元的实际现金，而是我在SpaceX和特斯拉的持股比例，因为这两家公司制造了大量产品、进行了大量建设，并为众多人提供了非常有用的服务——汽车和Starlink，所以这些公司价值很高。我创建了这些公司，且没有大量出售股份。”“随着这些公司做越来越多有用的事，我的财富将随着SpaceX和特斯拉所做有用之事而增长。”",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:27:09",
-      "text": "【高盛：维持对农夫山泉增长可持续性正面看法，评级“买入”】高盛发表研报指，农夫山泉控股股东、主席钟睒睒全资持有的养生堂将向杭州钱塘教育基金会捐赠近2.51亿股农夫山泉H股，占已发行股份总数2.23%。按12月3日收市价46.62港元计算，捐赠股份价值约117亿港元，折合约100亿元人民币，将用于钱塘大学(暂名)的建设及营运。该行认为，此举延续钟睒睒于2025年1月承诺未来10年出资400亿元人民币在杭州设立新大学、聚焦基础科学研究及技术产业化的计划。完成后，养生堂直接持股将由66.91%降至64.68%，钟睒睒合计直接及间接持股由84.07%降至81.84%；惟基金会已不可撤销地将捐赠股份表决权委托予钟睒睒，并承诺收受后六个月内不出售股份，故不影响其控股股东地位。高盛维持对农夫山泉增长可持续性正面看法，认为业务执行力、品牌及产品组合稳健，旗下品牌东方树叶仍有下沉空间，并将继续推出能量饮料、新即饮咖啡等新品以争取软饮市占；无糖茶及运动饮料、NFC果汁等新品有望支持公司实现高于行业的增长，给予“买入”评级，目标价59.8港元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:23:38",
-      "text": "【中信证券年内保荐34家香港新股，其中八成募资逾1亿美元】2026年前十一个月，香港新上市公司共130家（其中126家IPO；2家介绍上市、2家GEM转主板上市，不涉及募资），IPO募资合计约4，102.86亿元（港元，以下同）。 截至目前（2026年12月3日），香港证监会官网显示拥有保荐人牌照（6号牌）的券商共116间，其中的39间券商作为保荐人或联席保荐人参与了今年130家新股中的128家保荐工作（其他2家由GEM转主板上市，不涉及保荐人），所保荐新股数量超过5家的券商共17间。 中信证券，以保荐34家新股的数量（8家独家保荐、26家联席保荐），保荐参与率（占所有保荐新股（128家））约26.6%；其所保荐的34家相应的IPO募资共1，152.54亿元，占IPO募资总金额的28.1%。",
+      "timestamp": "2026-12-07 13:38:55",
+      "text": "【比亚迪车载数据管控专利公布】天眼查知识产权信息显示，比亚迪股份有限公司申请的一项名为“一种车载数据管控方法、车载数据管控系统及车辆”的发明专利于12月4日公布，申请公布号为CN123227165A，当前法律状态为“发明专利申请公布”。摘要记载，该方法先获取车辆所处区域，再根据车辆所处区域匹配当地法规，并按当地法规对车载数据进行管控，以满足车辆跨国或跨区域的出行需求。",
       "analysis": {
         "matched_tickers": [
-          "600030.SS"
+          "002594.SZ"
         ],
         "matched_names": [
-          "中信证券"
+          "比亚迪"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-07 13:23:54",
+      "text": "【ST豆神：公司孙公司香港豆神签署的算力订单正在有序推进】有投资者在互动平台向ST豆神（300010.SZ）提问，近期公司股价波动幅度较大，想了解一下，8亿算力订单是否出现推进延期，内控整改进展是否存在不利变化？如有相关重大信息，是否会及时公告？12月7日，公司回答表示，公司孙公司香港豆神签署的算力订单正在有序推进，本次算力业务合同周期较长，在合同履约、外部环境政策变动等环节存在不确定性，具体请详见《关于全资孙公司签订＜云计算服务协议＞的公告》第六条“风险提示”。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-07 13:02:05",
+      "text": "加拿大养老基金投资公司 (CPP INVESTMENTS) 与 Investa 成立 5 亿澳元澳大利亚合资企业。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-07 12:56:37",
+      "text": "【华明装备：目前原材料的影响处于可控范围】华明装备在接受调研时表示，铜、钨等原材料及部分零部件价格上涨确实带来成本增加，但真空泡等部件国产化，还有其他一些零部件成本下降形成了对冲，叠加海外业务增长和收入结构改善，最终整体毛利率仍保持稳定，公司仍然认为目前原材料的影响处于可控范围。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
