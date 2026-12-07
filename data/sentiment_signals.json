@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-06 20:00:17",
+  "audit_time": "2026-12-06 20:15:22",
   "total_news_scanned": 100,
-  "relevant_events_found": 21,
+  "relevant_events_found": 18,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,18 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-07 12:05:24",
+      "text": "【国金证券：关注设备材料、国产算力、覆铜板与端侧等方向】国金证券研报称，海外晶圆厂加码先进制程，设备需求强劲，销售额创新高、交期拉长。存储与逻辑扩产、国产替代深化及出海驱动下，设备订单明后年爆发，高深宽比刻蚀与先进薄膜沉积要求提升。国内存储缺口更大，国产份额有望提高，关注设备材料、国产算力、覆铜板与端侧等方向。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-07 11:56:46",
       "text": "【全球AI大模型周调用量回落6.75%，TOP 5中国占四席】根据OpenRouter最新数据测算，上周（11月30日至12月6日）全球AI大模型总调用量为235万亿Token，环比下滑6.75%。其中，上榜的AI大模型中，中国AI大模型周调用量达131.44万亿Token，环比下滑20.79%；同期美国AI大模型周调用量为21.26万亿Token，环比增长52.51%。中国大模型周调用量连续32周超过美国，稳居全球首位，且整体体量仍是美国模型的6倍以上。上周，全球调用量排名前五的模型中，中国AI大模型占据四席。其中，DeepSeek V4.1 Flash 1017继续位居第一，周调用量达85.9万亿Token，环比下滑14%。尽管出现深度回调，其单周调用量依然占据全球总盘子的三分之一以上。DeepSeek V4.1 Flash排在第二，周调用量达13.3万亿Token，环比下滑1%；智谱GLM 5.3 Flash位居第三，周调用量达12万亿Token，环比持平。（每经）",
@@ -196,18 +208,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-07 11:17:29",
-      "text": "【地瓜机器人CEO王丛：芯片出货破1000万，明年将发三款“旭日7”系列芯片】在DDC 2026地瓜机器人开发者大会上，地瓜机器人CEO王丛交出了过去一年的成绩单，并公布了明年的产品规划蓝图。王丛透露，过去一年公司实现了爆发式增长，芯片累计出货量已突破1000万+，下游机器人品类超100+，生态圈开发者达25万+。与去年同期相比，出货量增长+180%，客户数量同比增长+200%，营收与出货量均实现翻倍以上增长。值得一提的是，在国内具身智能客户中，已有六七成正在使用地瓜S100及S600芯片。（新浪科技）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
