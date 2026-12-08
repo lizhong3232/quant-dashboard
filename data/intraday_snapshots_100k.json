@@ -2,54 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-09 15:15:13 CST",
-    "time_str": "15:15",
-    "date_str": "2026-11-09",
-    "portfolio_value": 82117.1,
-    "cash": 82117.1,
-    "stock_market_value": 0.0,
-    "cash_ratio_pct": 100.0,
-    "stock_ratio_pct": 0.0,
-    "account_nav": 0.8212,
-    "bench_nav": 0.8947,
-    "bench_change_pct": 0.15,
-    "alpha_pct": -7.35,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [],
-    "quant_data": {
-      "portfolio_value": 82117.1,
-      "cash": 82117.1,
-      "stock_market_value": 0.0,
-      "cash_ratio_pct": 100.0,
-      "stock_ratio_pct": 0.0,
-      "account_nav": 0.8212,
-      "bench_nav": 0.8947,
-      "alpha_pct": -7.35,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": []
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，无持仓高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓  高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 () 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-09 15:30:11 CST",
     "time_str": "15:30",
     "date_str": "2026-11-09",
@@ -31969,6 +31921,129 @@
       "macro_score": 0.58,
       "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 软通动力 (301236.SZ) | 海光信息 (688041.SS) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
       "holding_news": [],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (软通动力 (301236.SZ) | 海光信息 (688041.SS)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-08 10:00:18 CST",
+    "time_str": "10:00",
+    "date_str": "2026-12-08",
+    "portfolio_value": 81158.95,
+    "cash": 20335.95,
+    "stock_market_value": 60823.0,
+    "cash_ratio_pct": 25.06,
+    "stock_ratio_pct": 74.94,
+    "account_nav": 0.8116,
+    "bench_nav": 0.8804,
+    "bench_change_pct": 0.02,
+    "alpha_pct": -6.88,
+    "warnings_count": 2,
+    "warnings": [
+      "[🚨硬性止损预警] 软通动力 (301236.SZ) 浮亏 -4.03% 跌破 -2.8% 止损保护红线！",
+      "[🚨硬性止损预警] 海光信息 (688041.SS) 浮亏 -4.31% 跌破 -2.8% 止损保护红线！"
+    ],
+    "positions": [
+      {
+        "ticker": "301236.SZ",
+        "name": "软通动力",
+        "shares": 1100,
+        "avg_cost": 39.5,
+        "last_price": 37.91,
+        "market_value": 41701.0,
+        "change_pct": 0.45,
+        "pnl": -1749.0,
+        "pnl_pct": -4.03,
+        "ofi": -0.042,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 51.38
+      },
+      {
+        "ticker": "688041.SS",
+        "name": "海光信息",
+        "shares": 100,
+        "avg_cost": 199.84,
+        "last_price": 191.22,
+        "market_value": 19122.0,
+        "change_pct": -0.92,
+        "pnl": -862.0,
+        "pnl_pct": -4.31,
+        "ofi": -0.013,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 23.56
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 81158.95,
+      "cash": 20335.95,
+      "stock_market_value": 60823.0,
+      "cash_ratio_pct": 25.06,
+      "stock_ratio_pct": 74.94,
+      "account_nav": 0.8116,
+      "bench_nav": 0.8804,
+      "alpha_pct": -6.88,
+      "warnings_count": 2,
+      "warnings": [
+        "[🚨硬性止损预警] 软通动力 (301236.SZ) 浮亏 -4.03% 跌破 -2.8% 止损保护红线！",
+        "[🚨硬性止损预警] 海光信息 (688041.SS) 浮亏 -4.31% 跌破 -2.8% 止损保护红线！"
+      ],
+      "positions": [
+        {
+          "ticker": "301236.SZ",
+          "name": "软通动力",
+          "shares": 1100,
+          "avg_cost": 39.5,
+          "last_price": 37.91,
+          "market_value": 41701.0,
+          "change_pct": 0.45,
+          "pnl": -1749.0,
+          "pnl_pct": -4.03,
+          "ofi": -0.042,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 51.38
+        },
+        {
+          "ticker": "688041.SS",
+          "name": "海光信息",
+          "shares": 100,
+          "avg_cost": 199.84,
+          "last_price": 191.22,
+          "market_value": 19122.0,
+          "change_pct": -0.92,
+          "pnl": -862.0,
+          "pnl_pct": -4.31,
+          "ofi": -0.013,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 23.56
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，软通动力、海光信息高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 软通动力 (301236.SZ) | 海光信息 (688041.SS) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [
+        {
+          "ticker": "688041.SS",
+          "name": "海光信息",
+          "time": "08:55:02",
+          "title": "【伯恩斯坦：随着投资激增，是时候转向中国AI股票了】投行伯恩斯坦（Bernstein）指出，随着基础设施投资的加速以及国...",
+          "source": "7x24 财经直播 / 财联社",
+          "sentiment": "积极偏多",
+          "score": 0.4,
+          "summary": "【伯恩斯坦：随着投资激增，是时候转向中国AI股票了】投行伯恩斯坦（Bernstein）指出，随着基础设施投资的加速以及国内半导体供应链机遇的不断涌现，现在正是投资者将资金转向中国AI板块的时机。伯恩斯坦分析师Qingyuan Lin等人在一份报告中写道：“我们认为，现在是转向中国AI板块的时候了。”“中国的AI发展正从单纯的技术应用故事，演变为一场长周期的基础设施建设。其特点是：政策协同支持、大规模资金投入，以及与国家产业战略的深度融合。”该投行预测，中国AI资本支出将从2025年的约810亿美元，激增至2030年的5470亿美元，年复合增长率达46%；相比之下，美国同期的年复合增长率为29%。该机构给予中芯国际、华虹半导体、北方华创、拓荆科技、寒武纪以及海光信息“跑赢大盘”的评级。"
+        }
+      ],
       "nlp_score": 0.62,
       "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
     },
