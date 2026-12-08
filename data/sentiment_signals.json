@@ -1,20 +1,11 @@
 {
-  "audit_time": "2026-12-07 22:00:21",
+  "audit_time": "2026-12-07 22:15:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 19,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
-    "601633.SS": {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "avg_sentiment": 0.4,
-      "news_count": 1,
-      "latest_events": [
-        "温和经营利好"
-      ]
-    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
@@ -23,9 +14,114 @@
       "latest_events": [
         "温和经营利好"
       ]
+    },
+    "601633.SS": {
+      "ticker": "601633.SS",
+      "name": "长城汽车",
+      "avg_sentiment": 0.4,
+      "news_count": 1,
+      "latest_events": [
+        "温和经营利好"
+      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-08 14:14:38",
+      "text": "印尼11月摩托车销量同比增长13.84%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:11:20",
+      "text": "印尼11月汽车销量同比增长14.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:10:53",
+      "text": "【TrendForce：AMOLED产能释放加速显示规格升级，RGB MiniLED以价格优势切入高端电视市场】TrendForce集邦咨询针对2027年科技产业发展，整理十大重点趋势。其中提到，随着SDC（三星显示）、BOE（京东方）等面板厂的8.6代AMOLED产线陆续量产，2027年中大尺寸AMOLED产能将大幅释放，预估成本将逐步下降。通过高对比、轻薄与低功耗等优势，搭配Tandem叠层与LTPO等技术，AMOLED可望推动终端产品的显示规格全面升级，于笔记本电脑、平板与车载显示的渗透也将加速。另一方面，RGB MiniLED以红、绿、蓝三色LED作为背光，大幅提升色域与亮度表现，在大尺寸应用上更具竞争优势，获多家电视品牌导入旗舰机型。从终端零售价格观察，同尺寸AMOLED电视售价约为RGB MiniLED机型的1.3至1.8倍。在规格可匹配，且售价较具吸引力的情况下，预期未来RGB MiniLED将逐渐在高端旗舰市场站稳脚步，有望与AMOLED技术角逐主导地位。了对市场、供应链面的带动效应，Apple在产品体验与设计的布局，同样将影响产业发展方向。其折叠手机强化端侧AI功能，能够依照不同使用情境下的铰链角度、摆放位置判读需求，主动提供使用者对应的功能，后续也将开始搭配Apple Pencil，可以进一步增加AI协同使用的情境。宽屏幕设计实现内、外画面缩放比例一致，势必将牵动其他品牌在此市场的布局，特别有助于整体宽屏幕机型的需求。此外，未来的折叠手机将更讲求解决折痕的整体方案设计，如何在有限空间内有效升级硬件规格，也是重要课题。结果转化为精细操作。预估2027年全球人形机器人出货量上看15万台，主要受益于整机厂商扩大生产规模，以及工业、商用服务场景部署增加。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:10:34",
+      "text": "【TrendForce： Apple为折叠手机市场注入活水，AI体验、宽屏幕设计成产业新焦点】TrendForce集邦咨询针对2027年科技产业发展，整理十大重点趋势。其中提到，在Apple（苹果）正式入局的推动下，2027年折叠手机市场有望迎来新一波成长动能。凭借品牌号召力与完整生态系统，Apple的加入预计可促使供应链加快改良面板、铰链与超薄玻璃等关键零部件，进一步提升无折痕效果、人机互动体验，并扩大市场渗透率。预期Android（安卓）阵营也将积极推出新品布局，折叠手机渗透率有望增长至2.3%。除了对市场、供应链面的带动效应，Apple在产品体验与设计的布局，同样将影响产业发展方向。其折叠手机强化端侧AI功能，能够依照不同使用情境下的铰链角度、摆放位置判读需求，主动提供使用者对应的功能，后续也将开始搭配Apple Pencil，可以进一步增加AI协同使用的情境。宽屏幕设计实现内、外画面缩放比例一致，势必将牵动其他品牌在此市场的布局，特别有助于整体宽屏幕机型的需求。此外，未来的折叠手机将更讲求解决折痕的整体方案设计，如何在有限空间内有效升级硬件规格，也是重要课题。结果转化为精细操作。预估2027年全球人形机器人出货量上看15万台，主要受益于整机厂商扩大生产规模，以及工业、商用服务场景部署增加。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:06:53",
+      "text": "政府数据显示，沙特第三季度石油活动同比下降21.0%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:06:42",
+      "text": "政府数据显示，沙特非石油经济活动第三季度同比增长2.8%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:04:35",
+      "text": "【小摩：上调招商局港口目标价至24港元，维持“增持”评级】摩根大通发表报告指，招商局港口定价前景改善，加上吞吐量增长加快，该行上调2027至2028年纯利预测11%至15%，高于市场预期。该行指，公司正去杠杆，管理层表示2025年约48%派息比率可逐步上调，投资者关注公司如何平衡股东回报与投资机会。该行对招商局港口目标价由18港元上调至24港元，维持“增持”评级。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:04:30",
+      "text": "【高盛展望2027全球股市：看好欧洲和中国市场 美联储政策转向为最大推动力】随着2026年接近尾声，高盛策略师安德烈亚·费拉里奥已经展望2027年全球股市前景。他认为，如果投资者期待2027年股市上涨，最有可能仰仗的推动力，并非AI乐观情绪回暖，而是美联储转向鸽派政策。高盛推荐买入投资者欧洲斯托克600指数、MSCI欧澳远东指数以及标普500等权重指数的看涨期权，并指出，中国市场具备盈利高增长带来的结构性机会。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-08 13:52:33",
       "text": "《纽约时报》 在诉讼中要求赔偿数十亿美元，声称SpaceXSI侵犯了该报的版权，并将该报的网络流量转移到了Grok身上。",
@@ -108,96 +204,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:33:34",
-      "text": "乘联分会预计：2027年中国汽车销量将增长5%-6%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:24:37",
-      "text": "【乘联分会：11月新能源乘用车出口55.0万辆 同比增长93.5%】乘联分会数据显示，11月新能源乘用车出口55.0万辆，同比增长93.5%，环比下降5.6%。占乘用车出口62.3%，较去年同期增长15个百分点；其中纯电动占新能源出口的59.6%(去年同期56.9%)，作为核心焦点的A00+A0级纯电动车占纯电动出口的58.9%(去年同期61%)。伴随着中国新能源车的规模优势显现和市场需求的扩张，中国制造的新能源品牌产品越来越多地走出国门，在海外的认可度持续提升。其中狭义插混占新能源出口的34.9%(去年同期42.0%)，增程占新能源出口的5.4%(去年同期1.1%)。虽然近期受到外部国家的一些干扰，但自主狭义插混出口发展中国家的数量在迅猛增长，优势明显。11月新能源出口方面优秀的企业是：比亚迪汽车(168,429辆)、吉利汽车(78,736辆)、奇瑞汽车(72,854辆)、特斯拉中国(31,138辆)、上汽乘用车(28,855辆)、零跑汽车(27,795辆)、长安汽车(25,451辆)、上汽通用五菱(22,155辆)、长城汽车(14,299辆)、小鹏汽车(13,397辆)、广汽埃安(11,616辆)。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS",
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪",
-          "长城汽车"
-        ],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:09:11",
-      "text": "【乘联分会：11月新能源乘用车国内零售销量124.6万辆 同比下降5.8%】乘联分会数据显示，11月新能源乘用车国内零售销量124.6万辆，同比下降5.8%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:07:29",
-      "text": "【ST天玑成立食安科技公司 含AI软件开发业务】企查查APP显示，近日，河南天玑食安科技有限公司成立，经营范围包含：软件开发；网络与信息安全软件开发；人工智能基础软件开发；互联网安全服务等。企查查股权穿透显示，该公司由ST天玑(300245)全资持股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:03:06",
-      "text": "【乘联分会：11月全国乘用车市场零售172.5万辆 同比下降23.1%】乘联分会数据显示，11月全国乘用车市场零售172.5万辆，同比下降23.1%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 12:59:08",
-      "text": "澳大利亚储备银行行长布洛克：希望确保通胀率能够持续下降。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 12:46:26",
-      "text": "澳大利亚储备银行行长布洛克： 全球背景加剧了通胀挑战。有信心在不衰退的情况下降低通胀。委员会今日仅考虑了维持利率不变。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
