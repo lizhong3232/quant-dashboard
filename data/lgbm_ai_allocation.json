@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03 18:10:55.297695",
+  "timestamp": "2026-12-07 18:11:24.295006",
   "model": "LightGBM GBDT Regressor (16 Microstructure Factors)",
   "features": [
     "mom5",
@@ -26,137 +26,137 @@
     "graph_catchup_potential"
   ],
   "feature_importance": {
-    "amihud_illiq": 127,
-    "mom120": 116,
-    "skewness": 100,
-    "vol60": 91,
-    "gp_alpha_3": 81,
-    "tail_kurtosis": 79,
-    "downside_vol": 78,
-    "gp_alpha_1": 72,
-    "vol20": 69,
-    "mom20": 62,
-    "turnover_stability": 59,
-    "residual_mom": 59,
-    "ma60_bias": 58,
-    "vpt_mom": 53,
-    "vwap_div": 50,
-    "mom60": 48,
-    "graph_peer_lead": 46,
-    "volume_surge": 41,
-    "gp_alpha_2": 40,
-    "mom5": 31,
-    "graph_catchup_potential": 20,
+    "amihud_illiq": 154,
+    "mom120": 124,
+    "skewness": 108,
+    "downside_vol": 97,
+    "tail_kurtosis": 83,
+    "gp_alpha_1": 78,
+    "vol60": 78,
+    "residual_mom": 73,
+    "gp_alpha_3": 71,
+    "vol20": 67,
+    "mom20": 65,
+    "ma60_bias": 61,
+    "turnover_stability": 58,
+    "mom60": 52,
+    "volume_surge": 50,
+    "vpt_mom": 47,
+    "vwap_div": 44,
+    "graph_peer_lead": 43,
+    "gp_alpha_2": 35,
+    "mom5": 29,
+    "graph_catchup_potential": 28,
     "graph_upstream_shock": 12
   },
   "portfolio": [
     {
-      "ticker": "002415.SZ",
-      "name": "海康威视",
-      "industry": "电子科技",
-      "last_price": 34.11,
-      "pure_ai_alpha": 3.2236028988130294,
-      "opt_weight_pct": 12.0,
-      "shares": 3500
-    },
-    {
-      "ticker": "300760.SZ",
-      "name": "迈瑞医疗",
+      "ticker": "600276.SS",
+      "name": "恒瑞医药",
       "industry": "医药生物",
-      "last_price": 178.38,
-      "pure_ai_alpha": 1.3144425082241888,
+      "last_price": 48.47,
+      "pure_ai_alpha": 2.306962181939661,
       "opt_weight_pct": 12.0,
-      "shares": 600
+      "shares": 2400
     },
     {
       "ticker": "000858.SZ",
       "name": "五粮液",
       "industry": "食品饮料",
-      "last_price": 74.43,
-      "pure_ai_alpha": 0.9830209229950447,
+      "last_price": 76.03,
+      "pure_ai_alpha": 1.966200136539179,
       "opt_weight_pct": 12.0,
-      "shares": 1600
-    },
-    {
-      "ticker": "000333.SZ",
-      "name": "美的集团",
-      "industry": "家用电器",
-      "last_price": 90.54,
-      "pure_ai_alpha": 0.9224427126061207,
-      "opt_weight_pct": 12.0,
-      "shares": 1300
-    },
-    {
-      "ticker": "601166.SS",
-      "name": "兴业银行",
-      "industry": "银行金融",
-      "last_price": 19.15,
-      "pure_ai_alpha": 0.7755557089320438,
-      "opt_weight_pct": 12.0,
-      "shares": 6200
-    },
-    {
-      "ticker": "600276.SS",
-      "name": "恒瑞医药",
-      "industry": "医药生物",
-      "last_price": 47.69,
-      "pure_ai_alpha": 0.5491782591310628,
-      "opt_weight_pct": 12.0,
-      "shares": 2500
-    },
-    {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "industry": "非银金融",
-      "last_price": 54.68,
-      "pure_ai_alpha": 0.517265678853731,
-      "opt_weight_pct": 4.32,
-      "shares": 700
-    },
-    {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "industry": "电子科技",
-      "last_price": 129.94,
-      "pure_ai_alpha": 0.5164310890053567,
-      "opt_weight_pct": 3.96,
-      "shares": 300
-    },
-    {
-      "ticker": "601225.SS",
-      "name": "陕西煤业",
-      "industry": "煤炭能源",
-      "last_price": 27.18,
-      "pure_ai_alpha": 0.5069305768611398,
-      "opt_weight_pct": 8.72,
-      "shares": 3200
-    },
-    {
-      "ticker": "601138.SS",
-      "name": "工业富联",
-      "industry": "电子科技",
-      "last_price": 44.52,
-      "pure_ai_alpha": 0.3794836865657609,
-      "opt_weight_pct": 2.0,
-      "shares": 400
-    },
-    {
-      "ticker": "601985.SS",
-      "name": "中国核电",
-      "industry": "公用事业",
-      "last_price": 9.7,
-      "pure_ai_alpha": 0.35031247807703314,
-      "opt_weight_pct": 2.0,
-      "shares": 2000
+      "shares": 1500
     },
     {
       "ticker": "600031.SS",
       "name": "三一重工",
       "industry": "机械装备",
-      "last_price": 18.45,
-      "pure_ai_alpha": 0.2748683614990445,
+      "last_price": 18.18,
+      "pure_ai_alpha": 1.3899705215906417,
+      "opt_weight_pct": 12.0,
+      "shares": 6600
+    },
+    {
+      "ticker": "601318.SS",
+      "name": "中国平安",
+      "industry": "非银金融",
+      "last_price": 55.32,
+      "pure_ai_alpha": 1.0846996509007587,
+      "opt_weight_pct": 12.0,
+      "shares": 2100
+    },
+    {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "industry": "公用事业",
+      "last_price": 30.85,
+      "pure_ai_alpha": 0.8585396376120834,
+      "opt_weight_pct": 12.0,
+      "shares": 3800
+    },
+    {
+      "ticker": "600584.SS",
+      "name": "长电科技",
+      "industry": "电子科技",
+      "last_price": 57.67,
+      "pure_ai_alpha": 0.8224834705118437,
+      "opt_weight_pct": 12.0,
+      "shares": 2000
+    },
+    {
+      "ticker": "601225.SS",
+      "name": "陕西煤业",
+      "industry": "煤炭能源",
+      "last_price": 28.4,
+      "pure_ai_alpha": 0.7030184530649003,
+      "opt_weight_pct": 12.0,
+      "shares": 4200
+    },
+    {
+      "ticker": "600028.SS",
+      "name": "中国石化",
+      "industry": "石油石化",
+      "last_price": 5.86,
+      "pure_ai_alpha": 0.5905541255488439,
+      "opt_weight_pct": 3.0,
+      "shares": 5100
+    },
+    {
+      "ticker": "601138.SS",
+      "name": "工业富联",
+      "industry": "电子科技",
+      "last_price": 38.17,
+      "pure_ai_alpha": 0.49272684450063853,
       "opt_weight_pct": 2.0,
-      "shares": 1000
+      "shares": 500
+    },
+    {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "industry": "汽车制造",
+      "last_price": 72.49,
+      "pure_ai_alpha": 0.43713445495200864,
+      "opt_weight_pct": 2.0,
+      "shares": 200
+    },
+    {
+      "ticker": "000333.SZ",
+      "name": "美的集团",
+      "industry": "家用电器",
+      "last_price": 93.36,
+      "pure_ai_alpha": 0.43619526658939123,
+      "opt_weight_pct": 2.0,
+      "shares": 200
+    },
+    {
+      "ticker": "600690.SS",
+      "name": "海尔智家",
+      "industry": "家用电器",
+      "last_price": 22.6,
+      "pure_ai_alpha": 0.2100386826409759,
+      "opt_weight_pct": 2.0,
+      "shares": 800
     }
   ]
 }
