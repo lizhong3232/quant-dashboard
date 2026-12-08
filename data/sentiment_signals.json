@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-07 19:45:19",
+  "audit_time": "2026-12-07 20:00:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 11,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-08 11:56:51",
+      "text": "【兰剑智能：推动营收利润同步改善】兰剑智能在12月8日举行的2026年第三季度业绩说明会上回应“增收不增利”的提问时表示，公司营收增长主要是市场拓展见效，利润增长偏弱，一方面是新赛道标杆项目让利，另一方面公司持续加大物理AI、具身智能、通用大脑等研发投入，叠加项目周期长、利润确认节奏波动导致。后续公司将重点优化项目筛选，优先高附加值项目；推进产品标准化、供应链降本，发力高毛利海外及机器人业务，推动营收利润同步改善。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 11:51:54",
+      "text": "【华夏幸福等被执行66.3亿】天眼查法律诉讼信息显示，12月7日，华夏幸福基业股份有限公司等新增17则被执行人信息，执行标的合计66.3亿余元人民币，执行法院为固安县人民法院。该公司成立于1993年5月，法定代表人为王文学，注册资本约39.14亿人民币，经营范围包括房地产中介服务、提供施工设备服务、企业管理咨询等，由华夏幸福基业控股股份公司、鼎基资本管理有限公司、浙江春晖集团有限公司等共同持股。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 11:46:53",
+      "text": "【兰剑智能：海外业务已在多个国家取得阶段性进展】兰剑智能在12月8日举行的2026年第三季度业绩说明会上表示，海外业务方面，公司重点推进亚太、欧洲、东南亚等区域市场布局，已在多个国家取得阶段性进展、部分新兴市场实现突破，公司持续完善海外渠道、属地认证与本地化合作，海外业务持续增长。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-08 11:31:25",
       "text": "澳洲联储：失业率上升幅度略超预期，预计还将进一步上升。",
