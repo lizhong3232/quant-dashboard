@@ -1,12 +1,72 @@
 {
-  "audit_time": "2026-12-07 23:15:18",
+  "audit_time": "2026-12-07 23:30:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 18,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-08 15:29:33",
+      "text": "【机构：Q3联发科与高通当季芯片出货量均同比下滑超30%】市场调查机构CounterPoint Research 报告显示，2026年第三季度全球智能手机AP-SoC芯片市场明显承压。报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略，导致该季度全球智能手机出货量同比下降22%。受此影响，联发科与高通当季芯片出货量均同比下滑超过 30%。中低端市场预计将承受最大压力，厂商可能减少入门级机型，并优化产品组合以保障利润率。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 15:24:54",
+      "text": "【联赢激光：目前产能利用率接近饱和】联赢激光在2026年第三季度业绩说明会上表示，因新签订单快速增长，目前公司产能利用率接近饱和；目前公司员工人数较期初增长30%以上。2027年，随着前期订单逐渐转化为收入，公司收入规模将进一步提升，期间费用率仍有下降空间。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 15:22:49",
+      "text": "【场外科创债指数基金热销 两家公募宣布提前结募】作为国内首批获批场外科创债指数基金的公募机构，摩根士丹利基金、淳厚基金12月8日双双发布公告称基金提前结募。摩根士丹利基金旗下大摩中债AAA科技创新债券指数基金募集顺利收官，提前结束募集。淳厚基金旗下淳厚上海清算所AAA科技创新债券指数证券投资基金也提前结束募集。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 15:20:24",
+      "text": "阿布扎比金融中心管理的资产规模同比增长50%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 15:18:06",
+      "text": "【标普：铠侠即便实施回购，财务状况仍将保持稳健】标普全球评级表示，即便铠侠控股开展“大规模”回购，公司依旧可以维持稳健的财务基本面。公司依靠强劲盈利持续提升财务弹性。标普预计铠侠未来一至两年将优先谋求增长，同步增加资本开支与股东回报。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-08 15:10:39",
       "text": "【浙江证监局：对浙江六和律师事务所、朱炜、陈帆采取出具警示函监管措施】浙江证监局：经查，该律所在为嘉兴湾北科创发展集团有限公司2026年面向专业投资者非公开发行低碳转型挂钩公司债券提供证券法律服务过程中，存在以下问题： 一是部分工作底稿所载核验时间与该项目法律服务工作时间不匹配、缺乏部分核验工作的留痕、部分底稿资料上存在异常涂抹痕迹，不符合《律师事务所证券法律业务执业规则（试行）》（证监会公告〔2010〕33号，以下简称《执业规则》）第十四条、第十五条、第十六条、第三十九条第一款的规定。 二是工作底稿制作不规范，不符合《执业规则》第四十一条的规定。 上述情形违反了《律师事务所从事证券法律业务管理办法》（证监会令第223号，以下简称《管理办法》）第十三条第一款及第十九条的规定，依据《管理办法》第三十三条第三项、第六项的规定，我局决定采取出具警示函的行政监督管理措施。",
@@ -101,90 +161,6 @@
         "sentiment_score": 0.75,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:44:07",
-      "text": "【苏垦农发：经营现金流阶段性承压 不具有可持续性】苏垦农发在12月8日举行的2026年第三季度业绩说明会上表示，公司经营现金流阶段性承压，主要是上年同期去库存形成较高基数，以及本期农资采购备货增加、农产品去化节奏放缓所致，属农业季节性波动，不具有可持续性，公司将统筹产销节奏、加快库存变现、收紧赊销，推动现金流逐步修复。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:42:32",
-      "text": "【突破300万人次 重庆机场2026年出入境人员量创近6年之最】截至12月6日，重庆江北国际机场口岸2026年出入境人员量突破300万人次，同比增长31%，创下近6年来江北国际机场口岸年度出入境人员量之最，旅客增速位居全国吞吐量前十机场首位，其中港澳台居民和外国游客149万余人次，占比高达53.5%，创历史新高，出入境外国人数量突破100万人次，是2019年同期的3.5倍。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:41:45",
-      "text": "【群益证券(香港)：山西汾酒估值仍处于合理偏低位置，予“买进”建议】群益证券(香港)研报指出，山西汾酒以年轻化为引擎，以全国化为硬核，汾酒复兴进入第二阶段。在复兴第一阶段，公司基本完成全国化布局，省外市场稳步拓展，2022-2025年，省外营收年均复合增长率约为16.3%，长江以南核心市场实现显著增长。2027年，市场工作将重点围绕“三度工程”展开：1）广度工程，实现全国2800个县级行政区95%以上覆盖；2）深度工程，环山西市场、长三角、珠三角市场持续下沉，实现乡镇行政区全覆盖；3）力度工程，持续完善考核机制，从“收入考核”转向“收入、利润双考核”，并细化省级、县级具体考核机制。年轻化为引擎，打造未来消费者底座。产品端，青花30、青花25动销均表现出色，而玻汾为代表的大众价位产品仍表现扎实，反映两头大单品支撑能力出色，经营底盘稳固，在走出周期底部后有望获得更稳健的增长动力。估值仍处于合理偏低位置，予以“买进”的投资建议。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:41:29",
-      "text": "【苏垦农发：今年夏粮单产处于历史较高水平】苏垦农发在12月8日举行的2026年第三季度业绩说明会上表示，公司耕地经营规模总体稳定，今年夏粮单产处于历史较高水平。今年三季度毛利率的改善，主要源于夏粮单产提升带动单位成本下降，叠加自产粮及良种销售占比提高带来的结构优化。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:40:56",
-      "text": "【占全球六成！我国变压器产能全球第一】中国电力企业联合会最新数据显示，今年以来，依托完整的产业体系、产品解决方案和科技创新能力，中国电力装备出口结构持续优化，高端产品出海步伐加快。今年，随着全球AI算力需求爆发、数据中心建设提速，“变压器”这个传统电力设备成了“香饽饽”。数据显示，今年前十个月，我国变压器出口总值为642亿元，同比增长23%。今年以来，中国电力装备的出口结构不断升级，不再只靠性价比取胜，而是靠创新能力和高附加值赢得市场。中国电力企业联合会秘书长郝英杰：我国已构建起垂直整合、高效协同的变压器产业集群，产能约占全球六成，是全球第一大变压器生产国。（央视新闻）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:37:28",
-      "text": "【星河AI园区网络解决方案升级 万兆AI园区将规模化落地】近日，在2026中国通信学会学术年会期间，万兆AI园区赋能行业智能化升级专题研讨会举办。华为数据通信产品线副总裁程剑发表主题演讲时提到，随着AI大模型与具身智能应用爆发式增长，Agent加速应用、海量终端接入、企业智能运营等需求，正推动园区网络向万兆AI园区演进。华为以AI+无线、AI+安全、AI+运维持续提升星河AI园区网络解决方案能力，以万兆接入为基础设施，打造面向Agentic AI时代的万兆AI园区网络。（广州日报）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 14:35:04",
-      "text": "【波音看好非洲航空市场，认为该地区即将迎来“强劲增长”】波音非洲董事总经理Henok Teferra Shawl在采访中表示，公司对非洲航空市场前景“非常乐观”。“我们认为这个市场即将迎来巨大增长。”波音预测，未来二十年内，非洲将需要1200架飞机，主力为波音737 MAX这类窄体客机。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
