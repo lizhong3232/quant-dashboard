@@ -1,31 +1,72 @@
 {
-  "audit_time": "2026-12-07 22:15:18",
+  "audit_time": "2026-12-07 22:30:21",
   "total_news_scanned": 100,
-  "relevant_events_found": 19,
+  "relevant_events_found": 21,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.4,
-      "news_count": 1,
-      "latest_events": [
-        "温和经营利好"
-      ]
-    },
-    "601633.SS": {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "avg_sentiment": 0.4,
-      "news_count": 1,
-      "latest_events": [
-        "温和经营利好"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-08 14:28:40",
+      "text": "【花旗：康龙化成加入90日上行催化剂观察，列为首选股】花旗发表报告指，将康龙化成列为首选股，并纳入90日上行催化剂观察，基于2027年增长能见度高，受惠于更具规模的商业化项目支持，予其“买入”评级，目标价65港元。该行估计，公司CDMO收入于2026年及2027年分别增长33%及33%，并对2027年盈利能力提升具信心，预期管理层将于1月初就新订单及2027年前景提供更多细节。该股现时按2027年市盈增长率1倍交易，该行认为估值吸引。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:26:55",
+      "text": "【外媒：中国黄金储备超过意大利和法国，跃居全球第三】据德国新闻电视频道网站12月7日报道，随着中国央行持续增持黄金，中国已成为全球第三大黄金储备国。官方公布的数据显示，仅11月，中国央行的黄金储备就增加了19.9吨，达到2455.3吨，账面价值约为2884亿美元。据路透社测算，中国的黄金储备量由此超过意大利和法国，仅次于美国（8133.5吨）和德国（3349.1吨）。 “这是一个重要的里程碑。”MKS贵金属艺术制品集团的尼基·希尔斯说。分析师预计，作为全球第二大经济体，中国将继续增购黄金，排名还会进一步上升。（参考消息）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:26:32",
+      "text": "【前三季度上海可数字化交付服务贸易达905.1亿美元】2026年前三季度，上海可数字化交付服务贸易进出口总额达905.1亿美元，同比增长6.5%，规模长期稳定占全国30%左右。这是记者从今天举办的第三届上海数字贸易论坛上得到的消息。浦东新区商务委贸易促进处副处长徐远华介绍，浦东新区今年8月入选首批国家数字贸易示范区创建名单，目前已建成9个公共服务平台、形成7项可复制经验，下一步将瞄准2030年数字贸易总额780亿美元目标，围绕制度开放、主体培育、出海服务、治理机制四条主线推进示范区建设。（上观新闻）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:25:13",
+      "text": "【嘉友国际：当前非洲区域业务已形成公司第二增长曲线】嘉友国际在12月8日举行的2026年第三季度业绩说明会上表示，当前非洲区域业务已形成公司第二增长曲线。公司推动非洲业务实现“点—线—网”战略升级，由项目型运营向网络型运营转型，打造可标准化复制、可平台化输出、具备持续盈利能力的跨境综合物流体系。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-08 14:17:00",
+      "text": "南非表示，美国已就《非洲增长与机会法案》资格问题发来信函。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-08 14:14:38",
       "text": "印尼11月摩托车销量同比增长13.84%。",
@@ -137,66 +178,6 @@
     {
       "timestamp": "2026-12-08 13:51:31",
       "text": "【乘联分会崔东树：2027年汽车销量有望实现2%左右增长】中国汽车流通协会乘联分会负责人崔东树今日表示，预计2027年车市开局行情将出现明显转向。伴随成本下行，车市活力有望修复，叠加2027年底车辆购置税相关政策退出的背景，全年来看，市场不会出现显著的月度滑坡，整体将呈现前低后高、逐步走强的节奏，2027年全年销量有望实现2%左右的增长。渗透率方面，崔东树表示，近期新能源渗透率处于72%-75%区间，预计明年新能源渗透率维持在70%以上。综合判断，2030年新能源渗透率有望达到80%-90%；能否进一步突破90%，则取决于后续以旧换新、机动车报废更新等配套政策的落地细则。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:51:20",
-      "text": "【奥迪E7X获批L3级自动驾驶路试牌照】据上汽大众消息，自上海市实施新版《上海市智能网联汽车测试与示范实施办法》以来，上汽大众作为首批申报企业，已顺利通过技术方案专家评审，获批L3级自动驾驶公共道路测试牌照，奥迪E7X由此成为奥迪品牌首款L3级自动驾驶路测车型。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:49:13",
-      "text": "【华商基金：稳市动作有望从应急托底升级为常态化、制度化的顶层安排】12月7日召开的中央政治局会议指出，完善资本市场稳市机制，促进资本市场平稳健康发展。在华商基金看来，稳市动作有望从应急托底升级为常态化、制度化的顶层安排，纳入“加力稳就业、稳企业、稳市场、稳预期”的宏观框架。对资本市场而言，这意味着政策底更加明确、尾部风险持续收敛。未来相关政策重心预计由预期管理转向制度建设，市场将拥有更加可预期的流动性缓冲机制。华商基金分析称，稳市机制建设或重点涉及以下方面：完善保险、企业年金、社保基金等中长期资金入市支持引导政策；推动上市公司加大分红回购力度，强化股东回报导向；深化投融资综合改革、强化全链条监管，严查财务造假与违规减持，加强输入性风险防范；优化中央汇金类“平准基金”功能，完善触发标准、资金规则与退出路径。（上证报）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "财务与内控危机",
-        "sentiment_score": -1.0,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:37:27",
-      "text": "沙特政府数据：沙特第三季度实际国内生产总值同比下降3.2%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:35:03",
-      "text": "波音对非洲航空市场前景“非常乐观”，预计非洲航空业即将迎来“巨大增长”。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 13:34:40",
-      "text": "乘联分会预计2027年中国国内汽车销量将增长2%。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
