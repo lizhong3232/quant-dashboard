@@ -1,12 +1,24 @@
 {
-  "audit_time": "2026-12-07 20:30:18",
+  "audit_time": "2026-12-07 20:45:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 16,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-08 12:31:53",
+      "text": "【2026年11月全国期货市场交易情况 】中国期货业协会最新统计资料表明，以单边计算，11月全国期货交易市场成交量为1,188,366,309手，成交额为982,486.25亿元，同比分别增长54.42%和47.5%。1-11月全国期货市场累计成交量为10,477,358,847手，累计成交额为9,045,678.55亿元，同比分别增长28.98%和33.92%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-08 12:26:30",
       "text": "【翰思艾泰-B主席张发明拟增持不超过500万港元的股份】翰思艾泰-B(03378)公布，董事会获悉，公司董事会主席、执行董事兼联合创始人张发明博士基于对公司未来发展前景的信心及对公司长期投资价值的认同，拟于自本公告之日12个月以内，以自有资金于公开市场增持公司的普通股股份。根据增持股份计划，张发明博士拟合共增持股份的总代价不超过500万港元。董事会认为，增持股份计划反映张发明博士对公司长期发展前景及公司价值的坚定信心。",
@@ -130,54 +142,6 @@
     {
       "timestamp": "2026-12-08 11:30:56",
       "text": "澳洲联储：劳动力成本增长仍高于与通胀目标相符的水平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 11:29:28",
-      "text": "【拖欠货款5000万至6000万元，快来掌柜陷债务风波】近日，多位供应商负责人向记者透露，快来掌柜已拖欠其货款数月，累计拖欠上游供应商货款总额为5000万至6000万元。记者实地走访快来掌柜上海办公地点，门口张贴的公告显示，公司正在推进庭外债务重组，并临时调整为居家办公模式。但有知情人员透露，公司多数员工已于11月陆续离职。公开司法信息显示，快来掌柜运营主体上海邮康企业管理有限公司近期涉及多起买卖合同纠纷，一审开庭时间集中在2026年12月至2027年1月。截至目前，针对货款拖欠、相关诉讼及经营状况等问题，记者尝试通过多种渠道联系上海邮康企业管理有限公司，并未获得回应。（21世纪经济报道）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "涉诉法律风险",
-        "sentiment_score": -0.35,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 11:28:28",
-      "text": "【1至11月全国期货市场累计成交额同比增长33.92%】中国期货业协会最新统计数据显示，1—11月全国期货市场累计成交量为104.77亿手，累计成交额为904.57万亿元，同比分别增长28.98%和33.92%。截至2026年11月底，我国共上市期货期权品种175个。我国期货市场规模稳步扩大，品种体系不断丰富，服务实体经济的能力和水平持续提升。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 11:23:30",
-      "text": "【华特气体：南通基地正按计划有序推进建设】华特气体在12月8日举行的2026年第三季度业绩说明会上表示，公司南通基地正按计划有序推进建设。在中性假设、下游扩产平稳、认证导入顺利的前提下，一期产能大致可以承接未来3—5年公司在长三角区域的增量需求配套；如果下游扩产加速、高端气体渗透率提升更快，或者认证落地不及预期，这个时间会相应缩短或拉长。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 11:17:49",
-      "text": "AT&T预计全年调整后EBITDA至少增长4%。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
