@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-08 19:00:19",
+  "audit_time": "2026-12-08 19:15:48",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-09 11:11:56",
+      "text": "印尼央行调查：印尼10月零售销售同比增长1.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 11:11:29",
+      "text": "隔夜SHIBOR报1.2520%，下降0.45个基点。7天SHIBOR报1.2710%，下降0.50个基点。3个月SHIBOR报1.3845%，下降0.14个基点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 11:03:29",
+      "text": "【鹏程无限储能电芯制造基地投产】据“宜宾发布”消息，12月9日，位于宜宾储能产业园的鹏程无限储能电芯制造基地实现首批储能电芯下线，标志着该基地正式投产。资料显示，鹏程无限储能电芯制造基地是宜宾储能产业园首个储能电芯项目，主要建设54GWh储能电芯生产车间、原料及成品仓库、生活配套服务设施及相关配套基础设施。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-09 10:59:10",
       "text": "【全国首批南非车厘子抵达上海】12月8日，全国首批约2.2吨南非车厘子抵达上海辉展水果批发市场，这是南非车厘子获得中国市场准入后首次正式进口。",
