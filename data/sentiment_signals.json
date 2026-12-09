@@ -1,15 +1,113 @@
 {
-  "audit_time": "2026-12-07 23:45:20",
+  "audit_time": "2026-12-08 18:00:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
     {
-      "timestamp": "2026-12-08 15:43:37",
-      "text": "【爱诗科技PixVerse R2模型正式开放API】12月8日，爱诗科技宣布，通用实时世界模型PixVerse R2正式开放API，首批提供互动影视导演模式与数字人两大能力，并同步上线PixVerse影游编辑器。",
+      "timestamp": "2026-12-09 09:57:45",
+      "text": "【光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停】光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停，茂莱光学涨超10%，*ST京化、波长光电、福晶科技、苏大维格等跟涨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:40:24",
+      "text": "国家统计局称，11月同比看，黄金饰品价格由上月上涨4.5%转为下降8.5%，为2022年3月以来首次转降，影响CPI同比下降约0.05个百分点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:33:30",
+      "text": "【国家统计局：11月份CPI温和上涨，PPI涨幅有所回落】国家统计局城市司首席统计师董莉娟解读2026年11月份CPI和PPI数据时表示，11月份，居民消费价格指数（CPI）环比由上月持平转为下降0.2%；同比上涨0.6%，涨幅比上月小幅回落0.1个百分点；扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。工业生产者出厂价格指数（PPI）环比由上月上涨0.7%转为下降0.3%，同比上涨5.3%，涨幅比上月回落0.4个百分点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:31:41",
+      "text": "【国家统计局：11月份工业生产者出厂价格同比上涨5.3%，环比下降0.3%】国家统计局12月9日消息，11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:31:04",
+      "text": "宁德时代股价跌破200元，创一年多以来新低。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:30:29",
+      "text": "【国家统计局：11月份居民消费价格同比上涨0.6%】国家统计局数据显示，2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:15:41",
+      "text": "【苏州市委书记范波会见东山精密董事长袁永刚 共同出席项目签约仪式】据苏州日报消息，12月8日，苏州市委书记范波会见了东山精密集团董事长袁永刚一行，共同出席东山精密集团总部及光电集群项目签约活动。范波说，希望东山精密不断加大增资扩产力度，加强核心技术攻关，更好发挥链主企业引领支撑作用，吸引更多链上企业布局苏州。苏州将深入开展“三服务”专项行动，打响“有呼必应、事事闭环”营商环境品牌，全力服务保障企业创新发展。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 09:07:35",
+      "text": "【机构：WLAN市场收入创历史新高，2027年Wi-Fi 7收入预计增长超40%】根据Dell’Oro Group最新发布的报告，尽管市场普遍上调产品标价，2026年第三季度无线接入点（AP）出货量仍连续第二个季度突破1,000万台。Dell’Oro Group高级研究总监Siân Morgan表示：“高出货量、高AP价格以及软件许可收入增长三大因素共同推动WLAN市场季度收入创历史新高，并将助力2026年全球WLAN市场年度收入达到历史最高水平。”“2026年第三季度，Wi-Fi 7在室内AP出货量中的占比已超过50%。随着市场进一步向新一代技术过渡，我们预计2027年Wi-Fi 7收入将增长超过40%。即使首批Wi-Fi 8 AP于2027年底进入市场，Wi-Fi 7仍将保持增长势头。”Morgan补充道。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
@@ -20,8 +118,8 @@
       }
     },
     {
-      "timestamp": "2026-12-08 15:35:09",
-      "text": "【智利插电式汽车销量大幅增长，占比在南美市场仍然落后】智利媒体报道，2026年1-10月，智利轻型和中型插电式汽车销量达16502辆，同比增长141.8%；1-9月，智利插电式汽车注册量为15344辆，仅占当地新车销量的6.2%，在巴西、哥伦比亚、乌拉圭、智利和厄瓜多尔五个南美市场中排名末位。",
+      "timestamp": "2026-12-09 09:07:32",
+      "text": "【机构：第三季度全球可穿戴腕带设备出货量同比增长2.9%】据Omdia估算，2026年第三季度，全球可穿戴腕带设备出货量同比增长2.9%，达到5,620万台，继第一季度同比持平、第二季度同比下降2%后恢复增长。本次复苏伴随平均售价(ASP)创下历史新高：基础手环均价为64美元，智能手表均价为434美元，正向更高价值的设备倾斜。三大主流品类均实现增长，其中基础手表占总出货量的45%，同比上涨4.6%。基础手环出货量同比增长2.0%，智能手表出货量同比增长1.1%。这些趋势反映出市场结构正在发生变化，能够提升健康监测、运动和恢复体验的产品正发挥更大的带动作用。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
@@ -32,116 +130,8 @@
       }
     },
     {
-      "timestamp": "2026-12-08 15:33:54",
-      "text": "【神农集团：2026年11月商品猪销售收入同比下降39.85%】神农集团公告，2026年11月公司销售商品猪17.45万头，同比变动-36.91%（其中向集团内部屠宰企业销售商品猪6.41万头）；商品猪销售收入2.43亿元，同比变动-39.85%；商品猪销售均价9.56元/公斤，环比变动-2.75%。2026年1-11月商品猪累计销量320.7万头，累计销售收入42.74亿元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:30:46",
-      "text": "欧洲央行执行委员兼首席经济学家连恩：欧元区增长动能预计将维持在较低水平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:29:33",
-      "text": "【机构：Q3联发科与高通当季芯片出货量均同比下滑超30%】市场调查机构CounterPoint Research 报告显示，2026年第三季度全球智能手机AP-SoC芯片市场明显承压。报告指出由于存储芯片成本上升，以及手机厂商采取更谨慎的库存管理策略，导致该季度全球智能手机出货量同比下降22%。受此影响，联发科与高通当季芯片出货量均同比下滑超过 30%。中低端市场预计将承受最大压力，厂商可能减少入门级机型，并优化产品组合以保障利润率。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:24:54",
-      "text": "【联赢激光：目前产能利用率接近饱和】联赢激光在2026年第三季度业绩说明会上表示，因新签订单快速增长，目前公司产能利用率接近饱和；目前公司员工人数较期初增长30%以上。2027年，随着前期订单逐渐转化为收入，公司收入规模将进一步提升，期间费用率仍有下降空间。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:22:49",
-      "text": "【场外科创债指数基金热销 两家公募宣布提前结募】作为国内首批获批场外科创债指数基金的公募机构，摩根士丹利基金、淳厚基金12月8日双双发布公告称基金提前结募。摩根士丹利基金旗下大摩中债AAA科技创新债券指数基金募集顺利收官，提前结束募集。淳厚基金旗下淳厚上海清算所AAA科技创新债券指数证券投资基金也提前结束募集。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:20:24",
-      "text": "阿布扎比金融中心管理的资产规模同比增长50%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:18:06",
-      "text": "【标普：铠侠即便实施回购，财务状况仍将保持稳健】标普全球评级表示，即便铠侠控股开展“大规模”回购，公司依旧可以维持稳健的财务基本面。公司依靠强劲盈利持续提升财务弹性。标普预计铠侠未来一至两年将优先谋求增长，同步增加资本开支与股东回报。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:10:39",
-      "text": "【浙江证监局：对浙江六和律师事务所、朱炜、陈帆采取出具警示函监管措施】浙江证监局：经查，该律所在为嘉兴湾北科创发展集团有限公司2026年面向专业投资者非公开发行低碳转型挂钩公司债券提供证券法律服务过程中，存在以下问题： 一是部分工作底稿所载核验时间与该项目法律服务工作时间不匹配、缺乏部分核验工作的留痕、部分底稿资料上存在异常涂抹痕迹，不符合《律师事务所证券法律业务执业规则（试行）》（证监会公告〔2010〕33号，以下简称《执业规则》）第十四条、第十五条、第十六条、第三十九条第一款的规定。 二是工作底稿制作不规范，不符合《执业规则》第四十一条的规定。 上述情形违反了《律师事务所从事证券法律业务管理办法》（证监会令第223号，以下简称《管理办法》）第十三条第一款及第十九条的规定，依据《管理办法》第三十三条第三项、第六项的规定，我局决定采取出具警示函的行政监督管理措施。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "交易所监管关注",
-        "sentiment_score": -0.5,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:09:09",
-      "text": "【伯恩斯坦下调美光、三星电子、SK海力士评级 预计内存市场到2028年回归常态】投行伯恩斯坦下调美光、三星电子、SK海力士评级，提示存储芯片价格见顶时间可能早于市场预期。 该行分析师Mark Li下调美光整体评级，目标价下调41.5%，由1300美元降至760美元。他预计NAND闪存价格将在六个月内触顶，DRAM价格在十二个月内触顶，市场到2028年回归常态。其判断依据是现货价格走弱，订单下滑。 伯恩斯坦同时下调其余两家目标价：三星电子由44万韩元下调至23万韩元；SK海力士由270万韩元下调至160万韩元。Li认为，相较于高带宽内存（HBM），普通DRAM明年的价格与需求承压会更明显。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-08 15:07:09",
-      "text": "【花旗看好中国机器视觉及机器人零部件股，奥普特、双环传动和恒立液压为首选标的】花旗近日在香港及新加坡与投资者交流后发布研报称，尽管投资者因2028年需求前景不明朗而对AI相关设备股持谨慎态度，但普遍预计物理AI将成为2027年的重要投资主题，其中机器视觉较双足人形机器人具备更为明确的短期商业化前景。\n个股方面，花旗最看好奥普特，因其在工业机器视觉领域的布局覆盖工业相机、传感器及视觉识别系统等产品，并向感知、运动控制及AI应用拓展，有望直接受益于物理AI的商业化落地。 双环传动位列第二，其精密齿轮及摆线减速器业务有望受益于人形机器人规模化生产带来的传动零部件需求增长。 恒立液压紧随其后，其行星滚柱丝杠产品在人形机器人执行器及精密运动控制系统中具备潜在应用前景。",
+      "timestamp": "2026-12-09 09:02:43",
+      "text": "新西兰联储：长期通胀预期仍接近2%，工资增长受到抑制。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
