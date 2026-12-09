@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-08 18:15:17",
+  "audit_time": "2026-12-08 18:30:46",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 8,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -115,18 +115,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 09:15:41",
-      "text": "【苏州市委书记范波会见东山精密董事长袁永刚 共同出席项目签约仪式】据苏州日报消息，12月8日，苏州市委书记范波会见了东山精密集团董事长袁永刚一行，共同出席东山精密集团总部及光电集群项目签约活动。范波说，希望东山精密不断加大增资扩产力度，加强核心技术攻关，更好发挥链主企业引领支撑作用，吸引更多链上企业布局苏州。苏州将深入开展“三服务”专项行动，打响“有呼必应、事事闭环”营商环境品牌，全力服务保障企业创新发展。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
