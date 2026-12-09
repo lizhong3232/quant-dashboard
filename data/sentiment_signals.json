@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-12-08 19:15:48",
+  "audit_time": "2026-12-08 19:30:17",
   "total_news_scanned": 100,
   "relevant_events_found": 12,
   "black_swan_count": 0,
@@ -26,6 +26,18 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-09 11:17:15",
+      "text": "【欧盟将两美企列为首批云计算服务“守门人”企业】欧盟委员会8日宣布，根据欧盟《数字市场法》，将美国亚马逊公司和微软公司认定为云计算服务领域首批“守门人”企业。两家公司须在6个月内确保旗下云计算服务符合该法的相关规定。(新华社)",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-09 11:11:56",
       "text": "印尼央行调查：印尼10月零售销售同比增长1.5%。",
@@ -164,18 +176,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 09:57:45",
-      "text": "【光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停】光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停，茂莱光学涨超10%，*ST京化、波长光电、福晶科技、苏大维格等跟涨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
