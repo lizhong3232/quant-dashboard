@@ -2,20 +2,30 @@
   "account_id": "WHALE-100K-AGGRESSIVE",
   "account_name": "10万元小微基金·20%高弹性复利账户",
   "initial_capital": 100000.0,
-  "cash": 38584.27,
-  "portfolio_value": 82240.27,
-  "account_nav": 0.8224,
+  "cash": 16829.92,
+  "portfolio_value": 82763.92,
+  "account_nav": 0.8276,
   "bench_nav": 1.0017,
   "positions": {
     "300124.SZ": {
       "name": "汇川技术",
       "shares": 800,
       "avg_cost": 53.99,
-      "last_price": 54.57,
-      "market_value": 43656.0,
+      "last_price": 55.23,
+      "market_value": 44184.0,
+      "pnl": 992.0,
+      "pnl_pct": 2.3,
+      "highest": 55.23
+    },
+    "688041.SS": {
+      "name": "海光信息",
+      "shares": 100,
+      "avg_cost": 217.5,
+      "last_price": 217.5,
+      "market_value": 21750.0,
       "pnl": 0.0,
       "pnl_pct": 0.0,
-      "highest": 53.99
+      "highest": 217.5
     }
   },
   "rules": {
@@ -25,7 +35,7 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-08 00:05:10",
+  "last_updated": "2026-12-08 18:11:44",
   "benchmark": {
     "last_price": 4.088,
     "nav": 0.8856

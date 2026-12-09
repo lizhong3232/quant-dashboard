@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-08 18:00:18",
+  "audit_time": "2026-12-08 18:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 9,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-09 10:09:23",
+      "text": "【东方材料：工业油墨新产品已在多家客户中稳定使用】东方材料在2026年第三季度业绩说明会中介绍，公司今年开发的工业油墨新产品已经落地，并在多家客户中稳定使用，工业油墨产品销量稳步增长。工业油墨市场是独立于传统食品包装油墨市场的另一块广大领域，市场需求也比较旺盛，目前公司主要是以推广自研的工业油墨产品来适应这些需求。但不排除在合适的时机下，与有资源和市场的企业做一些深入的合作开发。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 10:06:21",
+      "text": "新西兰储备银行Silk表示，新西兰元贬值反映了经济增长及利率前景。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-09 09:57:45",
       "text": "【光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停】光刻机概念震荡反弹，东方嘉盛、张江高科双双涨停，茂莱光学涨超10%，*ST京化、波长光电、福晶科技、苏大维格等跟涨。",
@@ -96,42 +120,6 @@
     {
       "timestamp": "2026-12-09 09:15:41",
       "text": "【苏州市委书记范波会见东山精密董事长袁永刚 共同出席项目签约仪式】据苏州日报消息，12月8日，苏州市委书记范波会见了东山精密集团董事长袁永刚一行，共同出席东山精密集团总部及光电集群项目签约活动。范波说，希望东山精密不断加大增资扩产力度，加强核心技术攻关，更好发挥链主企业引领支撑作用，吸引更多链上企业布局苏州。苏州将深入开展“三服务”专项行动，打响“有呼必应、事事闭环”营商环境品牌，全力服务保障企业创新发展。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 09:07:35",
-      "text": "【机构：WLAN市场收入创历史新高，2027年Wi-Fi 7收入预计增长超40%】根据Dell’Oro Group最新发布的报告，尽管市场普遍上调产品标价，2026年第三季度无线接入点（AP）出货量仍连续第二个季度突破1,000万台。Dell’Oro Group高级研究总监Siân Morgan表示：“高出货量、高AP价格以及软件许可收入增长三大因素共同推动WLAN市场季度收入创历史新高，并将助力2026年全球WLAN市场年度收入达到历史最高水平。”“2026年第三季度，Wi-Fi 7在室内AP出货量中的占比已超过50%。随着市场进一步向新一代技术过渡，我们预计2027年Wi-Fi 7收入将增长超过40%。即使首批Wi-Fi 8 AP于2027年底进入市场，Wi-Fi 7仍将保持增长势头。”Morgan补充道。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 09:07:32",
-      "text": "【机构：第三季度全球可穿戴腕带设备出货量同比增长2.9%】据Omdia估算，2026年第三季度，全球可穿戴腕带设备出货量同比增长2.9%，达到5,620万台，继第一季度同比持平、第二季度同比下降2%后恢复增长。本次复苏伴随平均售价(ASP)创下历史新高：基础手环均价为64美元，智能手表均价为434美元，正向更高价值的设备倾斜。三大主流品类均实现增长，其中基础手表占总出货量的45%，同比上涨4.6%。基础手环出货量同比增长2.0%，智能手表出货量同比增长1.1%。这些趋势反映出市场结构正在发生变化，能够提升健康监测、运动和恢复体验的产品正发挥更大的带动作用。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 09:02:43",
-      "text": "新西兰联储：长期通胀预期仍接近2%，工资增长受到抑制。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
