@@ -1,20 +1,11 @@
 {
-  "audit_time": "2026-12-08 23:30:20",
+  "audit_time": "2026-12-08 23:45:22",
   "total_news_scanned": 100,
-  "relevant_events_found": 15,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
-    "000858.SZ": {
-      "ticker": "000858.SZ",
-      "name": "五粮液",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
     "600028.SS": {
       "ticker": "600028.SS",
       "name": "中国石化",
@@ -23,9 +14,66 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
+    },
+    "000858.SZ": {
+      "ticker": "000858.SZ",
+      "name": "五粮液",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-09 15:42:24",
+      "text": "【机构：DRAM市场将在2027年持续紧缺】TrendForce集邦咨询资深研究副总经理吴雅婷日前表示，在AI基建需求推动下，DRAM市场将在2027年持续紧缺。供应端而言，即便DRAM供应商积极扩产，2027年晶圆投片增长预估仅15%、并且显著的位元增长贡献需至2028年方显现。需求端则呈现消费级产品弱、Server强的趋势，其中，HBM、Server DRAM、Server LPDRAM在2027年仍将供不应求，促使AI Server、General Server需求端陆续下修搭载规格，带动低容量RDIMM、8hi HBM需求回升。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "产品景气提价",
+        "sentiment_score": 0.7,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 15:37:59",
+      "text": "【舍得酒业：拟回购注销股份并减少注册资本】舍得酒业公告称，因2023年员工持股计划首次授予部分第三个锁定期涉及的16.9464万股股份不予解锁，公司决定对该部分股份予以回购注销。本次回购注销完成后，公司已发行股份数将由33209.0865万股变更为33192.1401万股，注册资本将由33209.0865万元变更为33192.1401万元。公司将同步修订《公司章程》中对应注册资本、股份数的相关条款，该事项尚需提交公司股东会审议。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "真金白银回购增持",
+        "sentiment_score": 0.85,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 15:36:47",
+      "text": "【五洲特纸：副总经理曹亮因涉嫌短线交易被证监会立案】五洲特纸公告称，公司副总经理曹亮因涉嫌短线交易，于2026年12月2日收到中国证监会出具的《立案告知书》，中国证监会决定对其立案。此外，曹亮作为公司实际控制人的一致行动人，因未将利用他人证券账户持有公司股票事项及时告知公司，导致公司未及时准确披露相关持股信息及变动情况，被浙江证监局采取责令改正的监督管理措施，并记入证券期货市场诚信档案。上述事项均针对曹亮个人，与公司日常经营管理和业务活动无关，不会对公司生产经营产生影响。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-09 15:30:20",
+      "text": "欧洲航空航天与国防工业协会（ASD）：2025年欧洲国防行业总营业额增长9.6%，达到3636亿欧元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-09 15:28:33",
       "text": "【AI投资热潮料推升亚洲国际债券发行 明年规模或增两位数】银行家表示，AI算力需求激增仍将推动亚太地区发行人明年在国际市场发行更多债券。花旗集团预测，2027年亚太地区发行人以美元、欧元和日元计价的债券发行规模将增长约10%，最高达到4,750亿美元，其中不包括日本企业在本土市场发行的债券。德意志银行则预计，亚太地区这三种G3货币债券的发行规模将增长15%，超过5,000亿美元。",
@@ -79,8 +127,8 @@
       "text": "【五粮液旗下基金、德赛西威等入股乐橘科技】天眼查App显示，近日，上海乐橘科技有限公司发生工商变更，新增深圳市德赛西威产业投资有限公司、五粮液旗下四川普什产业发展基金合伙企业（有限合伙）等为股东，同时，注册资本由约2268万人民币增至约2562万人民币。该公司成立于2018年8月，法定代表人为石翔，经营范围含货物进出口、技术进出口、进出口代理等，现由石翔、中国石化化工销售有限公司及上述新增股东等共同持股。",
       "analysis": {
         "matched_tickers": [
-          "000858.SZ",
-          "600028.SS"
+          "600028.SS",
+          "000858.SZ"
         ],
         "matched_names": [
           "五粮液",
@@ -150,66 +198,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 14:58:11",
-      "text": "法国经济、财政和工业部长莱斯屈尔：鉴于经济增长放缓，政府需要额外增加30亿至40亿欧元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 14:56:05",
-      "text": "【国海证券赵阳：明年“春季躁动”值得期待，后AI时代关注三条主线】在国海证券“海纳新势·2027资本市场年会”上，国海证券策略首席分析师赵阳表示，2027年贯穿全年的重要宏观线索在于AI资本开支增速放缓，美债利率中枢下行。国内出口增速预计高位回落，内需增长动能亟待巩固，上半年“春季躁动”值得期待，下半年则可期待增量政策发力与海外流动性拐点驱动的新行情。赵阳表示，后AI时代关注三条配置主线：一是AI内部轮动，从硬件轮动到应用，自主可控逻辑更优；二是美债利率回落主线，红利作为底仓配置，博弈困境反转方向和主题；三是下半年降息主线，关注有色金属板块。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 14:51:16",
-      "text": "【方正证券：维持赛轮轮胎“推荐”评级，全球化+高端化实现品牌向上突围】方正证券日前研报指出，赛轮轮胎脱胎于产学研背景而自带研发基因，海外基地有序扩张推动产销规模稳步增长。公司作为轮胎行业全品类产品布局的龙头企业之一，海外扩张步伐稳健，规模优势明显，并且通过具有更高技术壁垒的巨胎和高端品牌液体黄金等实现产品结构升级，综合考虑公司未来墨西哥、印尼生产基地的产能爬坡，以及埃及生产基地的逐步放量，同时参考原材料成本的发展趋势，按照12月4日收盘价计算，对应PE分别为11、9、7倍，维持“推荐”评级。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 14:50:38",
-      "text": "俄罗斯联邦储蓄银行：11月按俄罗斯会计准则计算的净利润为1669亿卢布，同比增长12.2%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-09 14:42:56",
-      "text": "【沃格光电：湖北通格微今年产品打样需求量同比明显提升】沃格光电在12月9日举行的2026年第三季度业绩说明会上表示，公司旗下湖北通格微今年产品打样需求量较去年明显提升，受产品打样节奏及收入确认时点影响，上半年收入同比下降较多，部分打样收入年底正在验收中。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
