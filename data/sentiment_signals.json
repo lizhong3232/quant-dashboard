@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-09 18:45:17",
+  "audit_time": "2026-12-09 19:00:19",
   "total_news_scanned": 100,
   "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "600028.SS": {
+      "ticker": "600028.SS",
+      "name": "中国石化",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
@@ -14,18 +23,61 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "000858.SZ": {
-      "ticker": "000858.SZ",
-      "name": "五粮液",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-10 10:52:39",
+      "text": "【青海省政府与中国石化集团公司签署战略合作协议】据青海日报消息，12月8日，青海省人民政府与中国石油化工集团有限公司在北京签署战略合作协议。省委书记罗东川，省委副书记、代省长诸葛宇杰与中国石化集团公司董事长侯启军、总经理赵东座谈并见证签约。罗东川、诸葛宇杰说，希望以此次签约为契机，建立健全高层会商、常态化工作对接机制，深化战略资源勘探开发合作，共同建设国家清洁能源产业高地，打造新时代央地合作典范。侯启军、赵东表示，将进一步拓展在青投资布局，加大油气勘探开发力度，积极发展氢能等新能源产业，推进综合加能站建设，助力乡村全面振兴，为青海经济社会高质量发展贡献更大力量。",
+      "analysis": {
+        "matched_tickers": [
+          "600028.SS"
+        ],
+        "matched_names": [
+          "中国石化"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 10:47:12",
+      "text": "【美国ITC正式对电子控制单元及其下游产品启动337调查，车商Lucid、Rivian为列名被告】12月8日，美国国际贸易委员会（ITC）投票决定对特定电子控制单元及其下游产品启动337调查（调查编码：337-TA-1530）。2026年11月5日，美国Honeywell Aerospace US LLC of Phoenix, AZ向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款（侵权美国注册专利号10,867,522、7,908,053、8,258,936），请求美国ITC发布有限排除令、禁止令。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 10:45:45",
+      "text": "【美国ITC正式对DRAM设备、NAND闪存设备及其下游产品和组件启动337调查，金士顿、联想等为列名被告】12月8日，美国国际贸易委员会（ITC）投票决定对特定动态随机存取存储器(DRAM)设备、NAND闪存设备及其下游产品和组件启动337调查。11月5日，美国Netlist, Inc. of Irvine, CA向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款（侵权美国注册专利号10,025,731、11,200,120、11,914,481、12,675,407），请求美国ITC发布有限排除令、禁止令。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 10:45:39",
+      "text": "【机构：11月35个中国手游发行商全球合计吸金19亿美元】12月10日，Sensor Tower商店情报平台显示，2026年11月共35个中国厂商入围全球手游发行商收入榜TOP100，合计吸金19亿美元，占本期全球TOP100手游发行商收入39.5%。腾讯11月全球手游收入环比增长5%，蝉联中国手游发行商全球收入榜首。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-10 10:43:05",
       "text": "【11月份北京CPI环比下降 同比涨幅扩大】据国家统计局北京调查总队消息，2026年11月份，我市居民消费价格指数（CPI）环比下降，同比涨幅扩大。从环比看，CPI由上月持平转为下降0.2%。其中，食品价格由上月下降0.5%转为持平。食品中，低温雨雪天气，带动鲜菜价格由上月下降6.0%转为上涨0.8%，鲜果价格上涨0.3%；供应较为充足，猪肉价格下降4.7%，降幅比上月扩大4.0个百分点；鸡蛋价格下降1.2%，降幅比上月收窄3.7个百分点。非食品价格由上月上涨0.1%转为下降0.2%。非食品中，工业消费品价格由上月上涨0.2%转为下降0.3%，其中，受国际市场价格波动影响，我市黄金饰品、汽油价格分别下降6.2%和1.2%。服务价格由上月持平转为下降0.1%，其中，冬季出行需求有所回落，宾馆住宿价格由上月上涨3.7%转为下降4.5%，旅行社收费价格由上月上涨2.0%转为下降4.0%。（新京报）",
@@ -100,58 +152,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 09:58:35",
-      "text": "【苏州外贸进出口额单年首次突破4万亿元大关】据苏州日报消息，苏州外贸进出口额单年首次突破4万亿元大关，一年内连跨3万亿元、4万亿元两个万亿级台阶。据苏州海关最新数据，今年前11个月，苏州累计进出口达4.01万亿元，比去年同期增长57.5%，增速高于全国、全省36.7个、22.8个百分点，对全国、全省外贸增长的贡献度为17.1%、78.1%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 09:54:21",
-      "text": "【破晓智能联合哈工大团队发布并开源触觉灵巧操作模型TouchWAM】12月10日，破晓智能联合哈尔滨工业大学（深圳）杨朔教授团队发布并开源触觉灵巧世界动作模型TouchWAM。该模型基于8048小时统一数据预训练，支持跨机器人本体的触觉与动作数据训练。据团队披露，模型在十项真机任务中的平均成功率达60.1%，较采用设备原始表征的对照模型提高9.8个百分点。这次同步开放模型权重、训练及推理工具链，以及首批1106小时训练数据。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 09:50:37",
-      "text": "【韩国称将密切监测美联储加息对金融和外汇市场影响】根据韩国政府联合声明，韩国当局将继续监测美联储加息对国内金融和外汇市场的影响。政府将继续为启动股市稳定基金做准备；将密切评估全球人工智能产业发展和贸易环境变化对国内股市的影响。随着利率上升，当局将密切监测脆弱企业和行业面临的信用风险。声明称，受经济增长预测上调以及出口商抛售美元的支撑，韩元汇率稳定在1300区间的低端至中段。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 09:46:01",
-      "text": "【五粮液会员店APP今日首发上线】五粮液旗下会员中心官微消息，五粮液会员店APP当天正式首发上线。据悉，五粮液会员店APP聚合商品选购、扫码验真、专享福利、售后服务等功能。",
-      "analysis": {
-        "matched_tickers": [
-          "000858.SZ"
-        ],
-        "matched_names": [
-          "五粮液"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
