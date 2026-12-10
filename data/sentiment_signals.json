@@ -1,22 +1,72 @@
 {
-  "audit_time": "2026-12-09 22:45:18",
+  "audit_time": "2026-12-09 23:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 20,
+  "relevant_events_found": 17,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "601138.SS": {
-      "ticker": "601138.SS",
-      "name": "工业富联",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-10 14:59:08",
+      "text": "【四川前11月货物贸易进出口总值 历史同期首次突破万亿元】从成都海关获悉，前11月，四川货物贸易进出口总值10213.8亿元，历史同期首次突破万亿元，同比增长9.3%。其中，出口5538.2亿元，同比增长0.5%；进口4675.6亿元，同比增长21.9%。机电产品出口占比超八成。前 11 月，四川机电产品出口4469.8亿元，同比增长2.5%，占出口总值的80.7%。“新三样”产品出 口 338.8 亿 元 ，同 比 增 长10.5%，其中，锂电池出口94.5亿元，同比增长60%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:56:19",
+      "text": "【业界人士看好中国与海湾国家投资合作前景】第五届阿布扎比金融周7日至10日在阿联酋首都阿布扎比举行。参加活动的中东地区金融和投资界人士认为，中国与海湾国家经济互补性强，双方合作正从传统贸易和能源领域向金融服务和科技创新等领域拓展，双向投资合作有望在未来较长时期保持快速增长。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:55:31",
+      "text": "【高盛：重申鸣鸣很忙“买入”评级，看好股东回报提升空间】高盛发表报告指，鸣鸣很忙董事会已批准每股9.18元特别股息，合计20亿元。特别股息将于2027年2月1日派发，若至2027年1月8日前已发行股本总数有变，公司拟维持特别股息总额不变。该行指出，按12月9日收市价300.2港元计算，特别股息隐含股息率约3.5%；以2026年上半年经调整纯利24.5亿元计，派息比率约82%，特别股息总额已接近该行对2026年全年常规股息预测的21.8亿元。该行继续预期公司于全年业绩公布常规股息，而公司亦承诺按年逐步提高派息比率。该行正面看待此举，认为公司强劲自由现金流及净现金状况为提升股东回报提供空间，同时不影响增长投资，有助支持估值。该行重申对其“买入”评级，目标价490港元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:50:55",
+      "text": "【众钠能源中标400MWh锂钠混合储能项目】12月10日，众钠能源宣布中标400MWh锂钠混合储能项目，项目总投资超2.8亿元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "重磅业务突破",
+        "sentiment_score": 0.8,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:50:44",
+      "text": "【国博电子：射频芯片业务发展势头较好】国博电子在12月10日举行的2026年第三季度业绩说明会上表示，2026年，公司射频芯片业务发展势头较好，收入端同比增长较快，针对手机终端的硅基氮化镓功放芯片持续向客户批量供货。针对手机高性能射频前端模组，公司已逐步开展相关产品的研发。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-10 14:43:08",
       "text": "【AI算力需求持续释放，创业板算力ETF华夏（158041）成为布局利器】12月10日，创业板算力ETF华夏（158041）放量走高，截至发稿涨幅1.71%，成交额7.39亿元，近五日净申购4.62亿元，最新规模13.2亿元。资金持续加码背后，是市场对“纯正算力基建”稀缺标的的重新定价。产品策略上，该ETF跟踪创业板算力基础设施指数，锚定AI产业链基建环节，聚焦数据中心建设运营、算力租赁、液冷服务器等核心领域，其中“数据中心（AIDC）”概念含量达91.03%，为目前A股纯度最高的算力投资工具。市场基本面正从训练向推理迁移，算力消耗刚性上升。政策面暖风频吹，工信部规范IDC计费管理，推动算力服务标准化，武汉等地算力券年度补贴总额升至1亿元，补贴重心从建设端转向用算消费。消息面催化密集，海光信息即将发布国产高端GPU深算四号，昇腾950DT首批落地大湾区智算中心，国产算力商业化提速。估值层面，指数最新PE-TTM约25.5倍，处于近十年1.35%分位，低于历史98%以上时间。机构观点方面，高盛反驳“数据中心见顶论”，预计AI基建延续至2027年并2028年稳健增长；华泰证券建议优先关注超跌且逻辑强化的国产算力方向。在估值洼地与产业趋势共振下，创业板算力ETF华夏（158041）为投资者提供了一键布局算力基建的高效通道。",
@@ -135,70 +185,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 14:09:33",
-      "text": "【报告显示2026年初德国无家可归者逾52万】德国政府9日发布一份有关无家可归人口的报告。报告显示，德国2026年初逾52万人无家可归，这一数字较2024年的逾53.1万人略有下降。据德新社报道，根据这份报告，任何人如果没有自有住房，或者对其住所没有租房合同保障或物权保障，即被视为无家可归者。（新华社）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 14:07:43",
-      "text": "【机构：年末需求转淡、新单跟进不足，硅片、电池片延续跌势】据集邦咨询，当前硅片库存维持在28GW左右，小幅上升，市场价格重心继续下移。受硅片供给相对充裕、电池片价格下行影响，硅片价格继续承压下跌，部分厂商有低价出货现象。目前光伏电池库存维持8-10天左右，小幅上升，整体价格继续下降。具体来看，183尺寸产品维持供需双弱局面，价格下降至0.27元/W左右；同时，受海外需求快速回落及贸易商低价甩货影响，210R电池片价格主流成交价格维持在0.28元/W左右；国内集中式项目拉货力度减弱，叠加白银价格大幅下降，210尺寸电池片价格补跌，价格下降至0.28元/W左右。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 14:05:07",
-      "text": "标普将鸿海、工业富联评级上调至“A”；展望稳定。",
-      "analysis": {
-        "matched_tickers": [
-          "601138.SS"
-        ],
-        "matched_names": [
-          "工业富联"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 14:04:07",
-      "text": "“美联储传声筒”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 14:02:04",
-      "text": "【迪拜可用Uber打“飞的”了？首批空中出租车运营在即】国际知名的全电动垂直起降空中出租车（eVTOL Air Taxi）开发商Joby Aviation正为其在迪拜的商业运营能够顺利展开而加紧准备中。该公司计划先以单架飞机启动运营，仅在白天时段飞行，之后根据乘客需求和基础设施可用情况扩大机队规模及航线网络。不过，商业运营的启动日期尚未确定，因监管审批、飞机资质认证、飞行员培训以及载客测试等工作仍有待完成。Joby Aviation阿联酋部总经理Anthony Khoury透露，最新的飞行测试活动于12月初启动，重点在于将这款eVTOL整合到迪拜现有的航空基础设施中。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
       }
     }
   ]
