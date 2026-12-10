@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-09 20:15:20",
+  "audit_time": "2026-12-09 20:30:20",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [
@@ -22,15 +22,6 @@
       "news_count": 1,
       "latest_events": [
         "技术与产品批件"
-      ]
-    },
-    "600028.SS": {
-      "ticker": "600028.SS",
-      "name": "中国石化",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
       ]
     }
   },
@@ -181,22 +172,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 10:52:39",
-      "text": "【青海省政府与中国石化集团公司签署战略合作协议】据青海日报消息，12月8日，青海省人民政府与中国石油化工集团有限公司在北京签署战略合作协议。省委书记罗东川，省委副书记、代省长诸葛宇杰与中国石化集团公司董事长侯启军、总经理赵东座谈并见证签约。罗东川、诸葛宇杰说，希望以此次签约为契机，建立健全高层会商、常态化工作对接机制，深化战略资源勘探开发合作，共同建设国家清洁能源产业高地，打造新时代央地合作典范。侯启军、赵东表示，将进一步拓展在青投资布局，加大油气勘探开发力度，积极发展氢能等新能源产业，推进综合加能站建设，助力乡村全面振兴，为青海经济社会高质量发展贡献更大力量。",
-      "analysis": {
-        "matched_tickers": [
-          "600028.SS"
-        ],
-        "matched_names": [
-          "中国石化"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
