@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-09 22:00:22",
+  "audit_time": "2026-12-09 22:15:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 18,
+  "relevant_events_found": 17,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "601138.SS": {
+      "ticker": "601138.SS",
+      "name": "工业富联",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "000858.SZ": {
       "ticker": "000858.SZ",
       "name": "五粮液",
@@ -26,6 +35,82 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-10 14:09:33",
+      "text": "【报告显示2026年初德国无家可归者逾52万】德国政府9日发布一份有关无家可归人口的报告。报告显示，德国2026年初逾52万人无家可归，这一数字较2024年的逾53.1万人略有下降。据德新社报道，根据这份报告，任何人如果没有自有住房，或者对其住所没有租房合同保障或物权保障，即被视为无家可归者。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:07:43",
+      "text": "【机构：年末需求转淡、新单跟进不足，硅片、电池片延续跌势】据集邦咨询，当前硅片库存维持在28GW左右，小幅上升，市场价格重心继续下移。受硅片供给相对充裕、电池片价格下行影响，硅片价格继续承压下跌，部分厂商有低价出货现象。目前光伏电池库存维持8-10天左右，小幅上升，整体价格继续下降。具体来看，183尺寸产品维持供需双弱局面，价格下降至0.27元/W左右；同时，受海外需求快速回落及贸易商低价甩货影响，210R电池片价格主流成交价格维持在0.28元/W左右；国内集中式项目拉货力度减弱，叠加白银价格大幅下降，210尺寸电池片价格补跌，价格下降至0.28元/W左右。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:05:07",
+      "text": "标普将鸿海、工业富联评级上调至“A”；展望稳定。",
+      "analysis": {
+        "matched_tickers": [
+          "601138.SS"
+        ],
+        "matched_names": [
+          "工业富联"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:04:07",
+      "text": "“美联储传声筒”Nick Timiraos：预计11月份汽油价格的下跌将导致整体CPI环比下降，核心通胀预计也将有所放缓，涨幅可能低于过去几个月的水平。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:02:04",
+      "text": "【迪拜可用Uber打“飞的”了？首批空中出租车运营在即】国际知名的全电动垂直起降空中出租车（eVTOL Air Taxi）开发商Joby Aviation正为其在迪拜的商业运营能够顺利展开而加紧准备中。该公司计划先以单架飞机启动运营，仅在白天时段飞行，之后根据乘客需求和基础设施可用情况扩大机队规模及航线网络。不过，商业运营的启动日期尚未确定，因监管审批、飞机资质认证、飞行员培训以及载客测试等工作仍有待完成。Joby Aviation阿联酋部总经理Anthony Khoury透露，最新的飞行测试活动于12月初启动，重点在于将这款eVTOL整合到迪拜现有的航空基础设施中。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 14:00:29",
+      "text": "【我国新能源汽车月度新车销量占比持续提升】中国汽车工业协会10日发布数据显示，2026年11月，我国汽车产销量均超过300万辆，环比实现增长，其中新能源汽车产销量双超200万辆，新能源汽车市场主体地位进一步巩固，月度新车销量占比持续提升，达到66.4%。具体来看，11月，汽车产销分别完成317.2万辆和309万辆，其中新能源汽车产销分别完成210.9万辆和205万辆，同比分别增长12.2%和12.5%。整体来看，前11个月，汽车产销分别完成2949万辆和2937.6万辆，其中新能源汽车产销分别完成1661.8万辆和1646.1万辆，同比分别增长11.5%和11.4%，新能源汽车新车销量累计占比进一步上升至56%。出口延续快速增长态势。11月，汽车出口103.2万辆，同比增长41.8%，其中新能源汽车出口56.2万辆，同比增长86.9%。前11个月，汽车累计出口1030.3万辆，同比增长62.4%，其中新能源汽车出口517.4万辆，同比增长1.2倍。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-10 13:57:17",
       "text": "印度政府首席经济顾问纳格斯瓦兰表示，经济增长前景非常强劲。",
@@ -129,82 +214,6 @@
     {
       "timestamp": "2026-12-10 13:30:19",
       "text": "台积电11月销售额5,619.1亿元台币，同比增长63.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 13:09:20",
-      "text": "【美的集团子公司新增AI及民用航空器业务】企查查APP显示，近日，广东美的白色家电技术创新中心有限公司发生工商变更，企业名称更名为广东美的创新科技有限公司，经营范围变更为“人工智能基础软件开发；人工智能应用软件开发；光电子器件制造；民用航空器维修；民用航空器零部件设计和生产等”。企查查显示，该公司成立于2017年1月，法定代表人为XU JUN，由美的集团全资持股。",
-      "analysis": {
-        "matched_tickers": [
-          "000333.SZ"
-        ],
-        "matched_names": [
-          "美的集团"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:55:07",
-      "text": "【我国科研团队成功破解“拉德克利夫波”起源之谜】记者12月10日从中国科学院国家天文台获悉，我国科研团队依托郭守敬望远镜（LAMOST）等观测数据，重构银河系高精度三维尘埃消光图，革新了人们对于银河系星际介质的认识，成功破解备受学界关注的“拉德克利夫波”起源谜题。据悉，由北京师范大学、中国科学院国家天文台等单位组成的科研团队，融合郭守敬望远镜高精度恒星光谱与欧空局盖亚空间望远镜观测数据，对太阳周边4千秒差距范围内星际空间完成高精度三维“CT”扫描，识别出30个突破银盘的开放超泡结构。（新华社）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:38:16",
-      "text": "【印度希望成为石油船对船转运枢纽】随着中东地区针对油轮的袭击事件不断增加，阿曼湾的转运枢纽面临更高的安全风险，印度港口正积极采取行动，以吸引更多石油船对船（STS）转运业务。印度西海岸附近水域位于交战区之外，这降低了保险成本，使印度在竞争中比靠近霍尔木兹海峡的地区更具优势。12月1日，位于印度南部的科钦港（Kochi）将船舶锚泊费和货物装卸费大幅削减了80%，该折扣优惠将持续两年。所谓“穿梭贸易”，是指石油通过短途运输穿过霍尔木兹海峡，随后转运至其他船只，再由这些船只运往全球市场。这一模式对波斯湾出口的复苏起到了至关重要的作用。然而，近期频发的袭击事件，尤其是在阿联酋富查伊拉（Fujairah）这一转运枢纽周边的袭击，使得该模式的风险日益增加。印度西海岸水域的船对船转运量在10月份达到峰值，与中东地区的数据趋势一致，但此后一直保持在相对较高的水平。据Kpler的数据，上个月在孟买附近以及靠近巴基斯坦边境的卡奇湾（Gulf of Kutch）海域，共发生了约12次转运，接近10月份15次的峰值水平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:37:11",
-      "text": "哈萨克斯坦经济部：1-11月国内生产总值同比增长4.7%，1-10月为4.5%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:35:32",
-      "text": "马来西亚棕榈油局：马来西亚11月毛棕榈油产量为188万吨，较10月下降12.73%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-10 12:35:28",
-      "text": "马来西亚棕榈油局（MPOB）：马来西亚11月棕榈油期末库存为370万吨，较10月增长2.17%。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
