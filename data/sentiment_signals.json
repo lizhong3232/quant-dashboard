@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-09 19:00:19",
+  "audit_time": "2026-12-09 19:15:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,54 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-10 11:09:52",
+      "text": "【博通CEO陈福阳：XPU正在快速抢占商用GPU的市场份额】美东时间周三盘后，博通CEO陈福阳在2026财年第四季度及全年财报电话会议上表示，目前全球仅有五家美国企业能够打造顶级前沿大模型，它们承载超过80%的AI算力负载，博通已经和这五家企业全部建立合作。显而易见，在我们服务的五家前沿模型客户当中，XPU（定制AI加速芯片）正在快速抢占商用GPU的市场份额。除此之外，每一代新产品迭代，即便出货规模持续扩大，XPU本身的复杂度也会显著提升，带来单颗芯片平均售价上行，推动我们营收加速增长。随着客户迭代新一代前沿大模型，训练需求持续走高，推理需求更是大幅扩张。与之配套，XPU之间互联需要更高的基数与带宽，持续催生网络设备的创新，带来巨大市场机遇。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 11:08:38",
+      "text": "本田中国：1-11月累计销量333,343辆，同比下降42.4%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 11:07:43",
+      "text": "隔夜SHIBOR报1.2520%，上涨0.00个基点。7天SHIBOR报1.2800%，上涨0.90个基点。3个月SHIBOR报1.3835%，下降0.10个基点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-10 11:00:53",
+      "text": "【倪光南院士：AI端侧芯片发展为RISC-V发展带来新机遇】在2026 RISC-V产业发展大会上，倪光南院士表示，端侧AI产品进入了规模化的拐点，据统计，全球端侧AI出货量5年的增长超过了10倍，2026年Q1出货量同比增长78%，AI正从云端向边缘侧加速下沉。当前国产RISC-V端侧芯片，例如进迭时空的K3和达摩院的A210等，在多方团队的配合下，经过6个月在机器人上的全方位验证，已成功地取代跨国公司芯片，有望成为国产智能机器人的主控芯片。展望未来，预计全球RISC-V SOC的出货量到2031年将增长到360亿颗，复合年增长率高达31.7%，相关收入达3000亿美元，市场占有率有望突破30%。中国RISC-V市场规模2025年约为240亿美元，2031年将达到864亿美元。未来，端侧推理和物理AI智能体应用将是RISC-V在AI领域的新增长点。倪光南称，中国芯片业界，可以将发展机器人端侧算力芯片作为一个新的赛道。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-10 10:52:39",
       "text": "【青海省政府与中国石化集团公司签署战略合作协议】据青海日报消息，12月8日，青海省人民政府与中国石油化工集团有限公司在北京签署战略合作协议。省委书记罗东川，省委副书记、代省长诸葛宇杰与中国石化集团公司董事长侯启军、总经理赵东座谈并见证签约。罗东川、诸葛宇杰说，希望以此次签约为契机，建立健全高层会商、常态化工作对接机制，深化战略资源勘探开发合作，共同建设国家清洁能源产业高地，打造新时代央地合作典范。侯启军、赵东表示，将进一步拓展在青投资布局，加大油气勘探开发力度，积极发展氢能等新能源产业，推进综合加能站建设，助力乡村全面振兴，为青海经济社会高质量发展贡献更大力量。",
