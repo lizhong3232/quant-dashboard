@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-10 19:30:34",
+  "audit_time": "2026-12-10 19:45:34",
   "total_news_scanned": 100,
-  "relevant_events_found": 8,
+  "relevant_events_found": 6,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -9,15 +9,6 @@
     "300750.SZ": {
       "ticker": "300750.SZ",
       "name": "宁德时代",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
@@ -100,34 +91,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 10:26:19",
-      "text": "【比亚迪储能钠离子电池成功装载于青岛港AGV并投运】比亚迪储能消息，近日，比亚迪储能自主研发的钠离子电池成功装载于青岛港全自动化码头AGV并投入实际作业运行。这是全球首台搭载钠离子电池的港口AGV，实现了钠电在港口AGV领域的首次装车应用。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 10:24:59",
-      "text": "【广东外贸规模历史同期首破10万亿元】12月11日，海关总署广东分署发布外贸数据，今年前11个月，广东货物贸易进出口达10.81万亿元，较去年同期（下同）增长25.7%，占全国总值21.7%。前11个月，广东对APEC其他经济体进出口7.14万亿元，增长27.7%。1至11月，广东出口6.35万亿元，其中超七成是附加值较高的机电产品，出口增长19.6%，高于整体出口增速4个百分点。（南方Plus）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
