@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-10 18:00:36",
+  "audit_time": "2026-12-10 18:15:35",
   "total_news_scanned": 100,
-  "relevant_events_found": 8,
+  "relevant_events_found": 5,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -72,42 +72,6 @@
     {
       "timestamp": "2026-12-11 09:31:30",
       "text": "【2026年全国粮食实现增产丰收】2026年，各地区各部门严格落实耕地保护和粮食安全责任，克服干旱、台风等不利天气影响，毫不放松抓好粮食生产工作，全年粮食实现增产丰收。2026年，全国粮食产量14446.9亿斤，比上年增加149.4亿斤，增长1.0%，稳定在1.4万亿斤以上。(国家统计局)",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:21:29",
-      "text": "央行：今日开展2560亿元隔夜逆回购操作，投标量2560亿元，中标量2560亿元，操作利率为1.25%，与此前持平。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重磅业务突破",
-        "sentiment_score": 0.8,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:10:17",
-      "text": "【美元势创特朗普2024年胜选以来的最长连周上涨纪录】美元势将创下美国总统特朗普2024年胜选以来的最长连周上涨纪录，美国通胀数据强化了市场对美联储未来一年进一步加息的预期。彭博美元指数本周目前累计上涨0.7%，势将连续第七周上涨，几乎追平2024年11月22日结束的八周连涨走势，当时交易员加大押注特朗普的贸易政策将提振美元并令其他货币承压。通胀数据强化美国加息押注，加上避险资产需求升温，本周美元走强至2025年4月以来最高水平。美元也受益于美联储今年第二次加息25个基点。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:09:19",
-      "text": "【摩根士丹利基于芯片优势将阿里巴巴列为中国科技股首选】摩根士丹利将阿里巴巴列为明年中国互联网板块的首选股，原因是芯片供应趋紧背景下，其平头哥（T-Head）芯片出货量表现强劲。包括 Gary Yu 在内的分析师在报告中指出，尽管2028年阿里云业务的同比增长率可能会放缓至30%（即30%-45%业绩指引区间的下限），但随着芯片供应进一步收紧，该公司的芯片业务将保持强劲增长，并创造更高的战略价值。报告称，该行在该板块中的第二大看好标的是网易，其次是腾讯和看准网（BOSS直聘）。摩根士丹利认为，腾讯推出微信AI智能体（AI agent）可能成为一项重大催化剂，不过行业竞争可能会在短期内阻碍其商业化进程。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
