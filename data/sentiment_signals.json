@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-10 18:30:35",
+  "audit_time": "2026-12-10 18:45:34",
   "total_news_scanned": 100,
-  "relevant_events_found": 7,
+  "relevant_events_found": 5,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -92,30 +92,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:32:45",
-      "text": "【国家统计局发布关于2026年粮食产量数据的公告】国家统计局发布关于2026年粮食产量数据的公告。根据对全国31个省（区、市）的调查，2026年全国粮食播种面积、单位面积产量和总产量分别如下：一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。二、全国粮食单位面积产量6040公斤/公顷（403公斤/亩），比2025年增加53.3公斤/公顷（3.6公斤/亩），增长0.9%。其中谷物单位面积产量6597公斤/公顷（440公斤/亩），比2025年增加35.7公斤/公顷（2.4公斤/亩），增长0.5%。三、全国粮食总产量72235万吨（14447亿斤），比2025年增加747万吨（149亿斤），增长1.0%。其中谷物产量66896万吨（13379亿斤），比2025年增加876万吨（175亿斤），增长1.3%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:31:30",
-      "text": "【2026年全国粮食实现增产丰收】2026年，各地区各部门严格落实耕地保护和粮食安全责任，克服干旱、台风等不利天气影响，毫不放松抓好粮食生产工作，全年粮食实现增产丰收。2026年，全国粮食产量14446.9亿斤，比上年增加149.4亿斤，增长1.0%，稳定在1.4万亿斤以上。(国家统计局)",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
