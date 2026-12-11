@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-12-10 18:45:34",
+  "audit_time": "2026-12-10 19:00:34",
   "total_news_scanned": 100,
   "relevant_events_found": 5,
   "black_swan_count": 0,
@@ -26,6 +26,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-11 10:59:39",
+      "text": "【环球富盛：给予MINIMAX买入评级 目标价278.0港元】环球富盛发布关于MINIMAX（00100.HK）的研报，首次覆盖给予“买入”评级，目标价278港元。开放平台驱动收入高增，M4模型迭代强化生态。DCF估值支撑目标价，预计2029年盈利转正，但需关注亏损及稀释风险。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-11 10:46:02",
+      "text": "【滑雪航线机票低至1折 机票价格跳水了】12月，民航市场进入传统出行淡季，冰雪游却让滑雪航线热度不减。旅客提前锁定雪季行程，航司忙着加密运力、打包产品。价格有多实惠？数据显示，12月12日至19日，从北京出发的国内机票价格（不含税）环比回调约6%。截至目前，北京飞往呼伦贝尔、乌鲁木齐、长春等热门滑雪目的地，仍有低至1折左右的机票；飞往大连、沈阳、哈尔滨、佳木斯、黑河等地，也有200至300元的票价。业内人士表示，截至12月9日，热门航线机票裸票均价同比下降超过四成。（央视财经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-11 10:26:19",
       "text": "【比亚迪储能钠离子电池成功装载于青岛港AGV并投运】比亚迪储能消息，近日，比亚迪储能自主研发的钠离子电池成功装载于青岛港全自动化码头AGV并投入实际作业运行。这是全球首台搭载钠离子电池的港口AGV，实现了钠电在港口AGV领域的首次装车应用。",
@@ -68,30 +92,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:46:14",
-      "text": "马来西亚12月1-10日棕榈油出口量环比增长7.4%。（AmSpec）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-11 09:40:34",
-      "text": "*ST亿晶盘中涨停，上演“地天板”，现报0.89元，成交额8037.54万元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
