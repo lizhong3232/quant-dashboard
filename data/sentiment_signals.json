@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-10 18:15:35",
+  "audit_time": "2026-12-10 18:30:35",
   "total_news_scanned": 100,
-  "relevant_events_found": 5,
+  "relevant_events_found": 7,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "002594.SZ": {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "688981.SS": {
       "ticker": "688981.SS",
       "name": "中芯国际",
@@ -17,6 +26,34 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-11 10:26:19",
+      "text": "【比亚迪储能钠离子电池成功装载于青岛港AGV并投运】比亚迪储能消息，近日，比亚迪储能自主研发的钠离子电池成功装载于青岛港全自动化码头AGV并投入实际作业运行。这是全球首台搭载钠离子电池的港口AGV，实现了钠电在港口AGV领域的首次装车应用。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-11 10:24:59",
+      "text": "【广东外贸规模历史同期首破10万亿元】12月11日，海关总署广东分署发布外贸数据，今年前11个月，广东货物贸易进出口达10.81万亿元，较去年同期（下同）增长25.7%，占全国总值21.7%。前11个月，广东对APEC其他经济体进出口7.14万亿元，增长27.7%。1至11月，广东出口6.35万亿元，其中超七成是附加值较高的机电产品，出口增长19.6%，高于整体出口增速4个百分点。（南方Plus）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-11 09:53:08",
       "text": "【集邦科技：台积电进一步扩大晶圆代工领先优势 第三季度市占率升至74%】市场研究机构集邦科技周四发布新闻稿称，台积电进一步巩固了在全球晶圆代工领域的领先地位，第三季度市场份额升至74%。集邦科技表示，台积电第三季度受益于新款iPhone发布，以及新一代人工智能GPU和xPU平台出货量持续攀升。晶圆出货量和平均销售价格均较前一季度上升，推动营收增长16.2%，至逾467亿美元。全球十大晶圆代工厂第三季度合计营收达到创纪录的609.4亿美元，环比增长13.9%。三星以5.4%的市场份额位居第二，中芯国际以5.1%的市场份额紧随其后展望第四季度，预计高性能计算客户的需求将使台积电和三星5/4纳米及以下先进制程产能维持满载。尽管消费电子产品订单偶有下修，预计成熟制程产能利用率也将保持高位。",
