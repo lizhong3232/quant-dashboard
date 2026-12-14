@@ -763,5 +763,126 @@
     "amount": 57096.0,
     "fee": 11.42,
     "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177063",
+    "action": "SELL",
+    "ticker": "688981.SS",
+    "name": "中芯国际",
+    "shares": 800,
+    "price": 120.32,
+    "amount": 96256.0,
+    "fee": 67.38,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177093",
+    "action": "SELL",
+    "ticker": "601985.SS",
+    "name": "中国核电",
+    "shares": 5900,
+    "price": 9.69,
+    "amount": 57171.0,
+    "fee": 40.02,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177108",
+    "action": "SELL",
+    "ticker": "600028.SS",
+    "name": "中国石化",
+    "shares": 5800,
+    "price": 5.65,
+    "amount": 32770.0,
+    "fee": 22.94,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177118",
+    "action": "SELL",
+    "ticker": "300760.SZ",
+    "name": "迈瑞医疗",
+    "shares": 400,
+    "price": 187.09,
+    "amount": 74836.0,
+    "fee": 52.39,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177126",
+    "action": "SELL",
+    "ticker": "601138.SS",
+    "name": "工业富联",
+    "shares": 1300,
+    "price": 37.22,
+    "amount": 48386.0,
+    "fee": 33.87,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177138",
+    "action": "BUY",
+    "ticker": "601225.SS",
+    "name": "陕西煤业",
+    "shares": 1000,
+    "price": 28.94,
+    "amount": 28940.0,
+    "fee": 5.79,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177149",
+    "action": "BUY",
+    "ticker": "002415.SZ",
+    "name": "海康威视",
+    "shares": 1000,
+    "price": 35.49,
+    "amount": 35490.0,
+    "fee": 7.1,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177162",
+    "action": "BUY",
+    "ticker": "601166.SS",
+    "name": "兴业银行",
+    "shares": 1000,
+    "price": 19.34,
+    "amount": 19340.0,
+    "fee": 3.87,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177171",
+    "action": "BUY",
+    "ticker": "600690.SS",
+    "name": "海尔智家",
+    "shares": 4100,
+    "price": 23.82,
+    "amount": 97662.0,
+    "fee": 19.53,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177182",
+    "action": "BUY",
+    "ticker": "600276.SS",
+    "name": "恒瑞医药",
+    "shares": 1500,
+    "price": 49.49,
+    "amount": 74235.0,
+    "fee": 14.85,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-13 18:18:19.177193",
+    "action": "BUY",
+    "ticker": "601318.SS",
+    "name": "中国平安",
+    "shares": 1300,
+    "price": 55.24,
+    "amount": 71812.0,
+    "fee": 14.36,
+    "reason": "LightGBM V2 调仓优化"
   }
 ]

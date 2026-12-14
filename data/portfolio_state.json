@@ -1,63 +1,56 @@
 {
   "initial_capital": 1000000.0,
-  "cash": 264848.67,
-  "portfolio_value": 957071.67,
+  "cash": 246506.58,
+  "portfolio_value": 951070.58,
   "positions": {
     "601166.SS": {
       "name": "兴业银行",
-      "shares": 5700,
-      "avg_cost": 19.728,
-      "last_price": 19.44,
-      "market_value": 110808.0
-    },
-    "688981.SS": {
-      "name": "中芯国际",
-      "shares": 800,
-      "avg_cost": 106.211,
-      "last_price": 127.0,
-      "market_value": 101600.0
-    },
-    "601985.SS": {
-      "name": "中国核电",
-      "shares": 5900,
-      "avg_cost": 9.882,
-      "last_price": 9.69,
-      "market_value": 57171.0
+      "shares": 6700,
+      "avg_cost": 19.671,
+      "last_price": 19.34,
+      "market_value": 129578.0
     },
     "601225.SS": {
       "name": "陕西煤业",
-      "shares": 3900,
-      "avg_cost": 27.398,
-      "last_price": 29.2,
-      "market_value": 113880.0
+      "shares": 4900,
+      "avg_cost": 27.714,
+      "last_price": 28.94,
+      "market_value": 141806.0
     },
     "002415.SZ": {
       "name": "海康威视",
-      "shares": 2700,
-      "avg_cost": 33.577,
+      "shares": 3700,
+      "avg_cost": 34.096,
       "last_price": 35.49,
-      "market_value": 95823.0
+      "market_value": 131313.0
     },
     "600028.SS": {
       "name": "中国石化",
-      "shares": 16100,
+      "shares": 10300,
       "avg_cost": 5.651,
-      "last_price": 5.6,
-      "market_value": 90160.0
+      "last_price": 5.65,
+      "market_value": 58195.0
     },
-    "300760.SZ": {
-      "name": "迈瑞医疗",
-      "shares": 400,
-      "avg_cost": 179.246,
-      "last_price": 184.98,
-      "market_value": 73992.0
+    "600690.SS": {
+      "name": "海尔智家",
+      "shares": 4100,
+      "avg_cost": 23.825,
+      "last_price": 23.82,
+      "market_value": 97662.0
     },
-    "601138.SS": {
-      "name": "工业富联",
+    "600276.SS": {
+      "name": "恒瑞医药",
+      "shares": 1500,
+      "avg_cost": 49.5,
+      "last_price": 49.49,
+      "market_value": 74235.0
+    },
+    "601318.SS": {
+      "name": "中国平安",
       "shares": 1300,
-      "avg_cost": 43.929,
-      "last_price": 37.53,
-      "market_value": 48789.0
+      "avg_cost": 55.251,
+      "last_price": 55.24,
+      "market_value": 71812.0
     }
   },
   "benchmark": {
@@ -67,7 +60,7 @@
     "last_price": 4.093,
     "nav": 0.8867
   },
-  "account_nav": 0.9571,
+  "account_nav": 0.9511,
   "nav_history": [
     {
       "date": "2026-09-06",

@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_trades_1m": 19,
-    "total_trades_100k": 84,
+    "total_trades_100k": 86,
     "avg_saved_slippage_bps": 1.89,
     "stop_loss_execution_rate": "100.0%",
     "last_rebalance_time_1m": "2026-09-08 09:30:00 CST (实施进攻期增仓与负Alpha大扫除, 权益升至82.5%)",
-    "last_rebalance_time_100k": "2026-12-10 18:11:40"
+    "last_rebalance_time_100k": "2026-12-13 18:18:17"
   },
   "trades_1m": [
     {
@@ -1642,6 +1642,38 @@
       "price": 57.6,
       "amount": 40320.0,
       "fee": 8.06,
+      "saved_bps": 2.1,
+      "reason": "HYSTERESIS_ENTRY"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-13 18:18:17",
+      "contract_id": "WT-20261213-0105",
+      "action": "SELL",
+      "ticker": "688036.SS",
+      "name": "传音控股",
+      "shares": 700,
+      "price": 58.1,
+      "amount": 40670.0,
+      "fee": 28.47,
+      "saved_bps": 1.9,
+      "pnl": 350.0,
+      "pnl_pct": 0.87,
+      "reason": "HYSTERESIS_REPLACE"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-13 18:18:17",
+      "contract_id": "WT-20261213-0106",
+      "action": "BUY",
+      "ticker": "300124.SZ",
+      "name": "汇川技术",
+      "shares": 700,
+      "price": 57.42,
+      "amount": 40194.0,
+      "fee": 8.04,
       "saved_bps": 2.1,
       "reason": "HYSTERESIS_ENTRY"
     }
