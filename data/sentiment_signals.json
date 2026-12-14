@@ -1,60 +1,56 @@
 {
-  "audit_time": "2026-12-13 18:00:23",
+  "audit_time": "2026-12-13 18:15:36",
   "total_news_scanned": 100,
-  "relevant_events_found": 16,
-  "black_swan_count": 2,
-  "black_swan_alerts": [
-    {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "event": "退市警示",
-      "score": -0.95,
-      "news": "【A股整车板块异动拉升】征和工业触及涨停，长城汽车、阿尔特、江淮汽车、ST中路、爱玛科技、比亚迪跟涨。",
-      "time": "2026-12-14 09:33:00"
-    },
-    {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "event": "退市警示",
-      "score": -0.95,
-      "news": "【A股整车板块异动拉升】征和工业触及涨停，长城汽车、阿尔特、江淮汽车、ST中路、爱玛科技、比亚迪跟涨。",
-      "time": "2026-12-14 09:33:00"
-    }
-  ],
+  "relevant_events_found": 11,
+  "black_swan_count": 0,
+  "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
     "601633.SS": {
       "ticker": "601633.SS",
       "name": "长城汽车",
-      "avg_sentiment": -0.09,
-      "news_count": 6,
+      "avg_sentiment": 0.1,
+      "news_count": 4,
       "latest_events": [
-        "温和经营利好",
         "行业资讯/宏观动态",
-        "退市警示"
+        "温和经营利好"
       ]
     },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
-      "avg_sentiment": -0.19,
-      "news_count": 5,
-      "latest_events": [
-        "行业资讯/宏观动态",
-        "退市警示"
-      ]
-    },
-    "600519.SS": {
-      "ticker": "600519.SS",
-      "name": "贵州茅台",
       "avg_sentiment": 0.0,
-      "news_count": 1,
+      "news_count": 3,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-14 10:12:07",
+      "text": "【有研硅：2027年计划提高区熔等高附加值产品营收占比】有研硅在2026年第三季度业绩说明会上表示，从三季度在手订单结构来看，各类产品需求变化不大，车规和存储类产品需求保持稳定，白色家电、工控用器件需求略有下降。三季度新送样主要为车规和存储类产品。公司持续开展产品结构优化，加大高附加值产品的投入和产出，2027年，红磷超低阻、MCZ、区熔等高附加值产品的营收占比目标同比有所提高。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 10:11:01",
+      "text": "【博通联手日本TOPPAN明年试产半导体玻璃基板 预计月产量约1.5万片】据业内人士13日透露，博通与TOPPAN的合资企业Advanced Substrate Technologies（AST）已确认，计划在其新加坡生产基地建设一条半导体玻璃基板试点生产线，预计月产量约为1.5万片。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-14 09:55:50",
       "text": "【富安娜：电商业务保持较好增长】富安娜在互动平台表示，公司高度重视渠道创新，加大内容营销探索，优化直播及流量运营方式，电商业务保持较好增长。",
@@ -144,12 +140,12 @@
       "text": "【汽车整车板块走高，长城汽车涨停】汽车整车板块走高，长城汽车涨停，江铃汽车、江淮汽车、长安汽车、比亚迪、北汽蓝谷等纷纷走高。相关ETF方面，智能汽车ETF富国（515250）涨2.54%，成交额139.32万元，汽车零部件ETF华夏（562700）涨2.96%，成交额95.7万元。",
       "analysis": {
         "matched_tickers": [
-          "002594.SZ",
-          "601633.SS"
+          "601633.SS",
+          "002594.SZ"
         ],
         "matched_names": [
-          "长城汽车",
-          "比亚迪"
+          "比亚迪",
+          "长城汽车"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -176,92 +172,6 @@
     {
       "timestamp": "2026-12-14 09:34:02",
       "text": "【多只港股通汽车ETF涨超4%】港股通汽车ETF易方达、港股通汽车ETF汇添富、港股通汽车ETF国泰等多只港股通汽车ETF涨超4%，长城汽车涨超14%，吉利汽车涨超6%。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS"
-        ],
-        "matched_names": [
-          "长城汽车"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:33:00",
-      "text": "【A股整车板块异动拉升】征和工业触及涨停，长城汽车、阿尔特、江淮汽车、ST中路、爱玛科技、比亚迪跟涨。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ",
-          "601633.SS"
-        ],
-        "matched_names": [
-          "长城汽车",
-          "比亚迪"
-        ],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:32:45",
-      "text": "【国家统计局：12月上旬液化石油气为6561.4元/吨，环比增长6.4%】据国家统计局，12月上旬流通领域重要生产资料市场价格中液化石油气为6561.4元/吨，环比增长6.4%；液化天然气为6538.0元/吨，环比下降4.5%；生猪（外三元）为9.7元/千克，环比下降3.0%；电解铜为99512.5元/吨，环比增长3.0%；复合肥为3319.0元/吨，环比下降1.2%；螺纹钢为3129.5元/吨，环比下降0.2%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:31:18",
-      "text": "【中航新大洲参与国产长江系列发动机零部件开发，是否属实？新大洲A回应】有投资者向新大洲A（000571.SZ）提问，公司的主业增收不增利，公司有没有想办法进行调整来回报股东，另外参股公司中航新大洲；其可供应LEAP发动机零部件（配套C919进口发动机），同时参与国产长江系列发动机零部件开发，这个是否真实信息，未来是否可以成为公司的第二大增长点。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:28:36",
-      "text": "【林清源：AI端侧2027年不是放量年而是验证年】展望2027年，平安基金经理林清源日前在策略会上给出三条主线的验证路径：电力紧缺环节，订单能见度延伸到2030年代、单价上涨50%；AI端侧2027年不是放量年而是验证年，关注“定点、备货、激活量”三步，单一爆款能否跨过千万级门槛决定端侧是产业还是主题；AI制药已将找分子时间压缩七成以上，但成药价值仍需临床验证，2029年临床III期读数才是分水岭。配置上，各家机构组合交集集中于国产算力、机器人、创新药与红利底仓四大方向，共识背后需警惕拥挤；风险上，美联储加息超预期、AI融资与信用收紧、出口管制升级、存储涨价反噬与盈利下修五大变量，是2027年行情节奏的主要扰动。（每经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:25:00",
-      "text": "【贵州茅台退出摩根大盘成长主动ETF（581000）前十大重仓股】根据2026年12月14日申赎清单，贵州茅台退出摩根大盘成长主动ETF（581000）前十大重仓股，此前根据2026年12月11日申赎清单，贵州茅台位居摩根大盘成长主动ETF（581000）第四大重仓股，持仓占比为6.23%。",
-      "analysis": {
-        "matched_tickers": [
-          "600519.SS"
-        ],
-        "matched_names": [
-          "贵州茅台"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 09:23:43",
-      "text": "港股汽车股多股高开，长城汽车(02333.HK)开涨9.42%，吉利汽车(00175.HK)开涨3.48%，蔚来-SW(09866.HK)、理想汽车(02015.HK)等跟涨。",
       "analysis": {
         "matched_tickers": [
           "601633.SS"
