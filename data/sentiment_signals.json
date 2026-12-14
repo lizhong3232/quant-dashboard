@@ -1,67 +1,132 @@
 {
-  "audit_time": "2026-12-13 20:45:18",
+  "audit_time": "2026-12-13 22:00:30",
   "total_news_scanned": 100,
-  "relevant_events_found": 19,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.0,
-      "news_count": 2,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600519.SS": {
-      "ticker": "600519.SS",
-      "name": "贵州茅台",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600036.SS": {
-      "ticker": "600036.SS",
-      "name": "招商银行",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "000333.SZ": {
-      "ticker": "000333.SZ",
-      "name": "美的集团",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "601318.SS": {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "601633.SS": {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "avg_sentiment": 0.0,
-      "news_count": 2,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-14 13:56:58",
+      "text": "力拓：约40%的收益将用于加快铜业务增长，相关投入将超出既有资本指引；约40%的收益将用于强化资产负债表，净债务从约140亿美元降至约100亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:56:21",
+      "text": "力拓集团：业绩增强，超额完成承诺并加速增长。目前距离我们2030年铜产量达到每年100万吨的目标仅一步之遥。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:53:37",
+      "text": "力拓：2027年产量增长将由铜引领。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:48:19",
+      "text": "【希捷：明年HDD产能已售罄，整个行业已连续14个季度供不应求，毛利率攀升至60%】希捷未来一年的HDD产能已全部售罄，并据此敲定了出货量、交付时间表及定价。该司执行副总裁兼首席财务官吉安卢卡·罗马诺表示，希捷已承诺其认为能够合理生产的所有产能，且目前尚未触及产品价格上限，因为客户愿意支付更高的价格。任何额外的产能会在当季以更高的价格提供给客户，这也作为测试和分析市场需求的一种手段。罗马诺还指出，整个行业已连续14个季度保持供不应求的状态，这帮助希捷将其毛利率从20%左右提升至60%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "产品景气提价",
+        "sentiment_score": 0.7,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:41:51",
+      "text": "【光大期货：鹰派声浪中，黄金再现回调】上周海外超级央行周，伦敦现货黄金周度收跌约 1.7%。美联储加息落地、点阵图上调后续加息预期，随后 CPI 巩固鹰派定价，美元和美债收益率阶段性走强抬升持有贵金属的机会成本；上周五收益率和美元小幅回调，黄金低位反弹。短期震荡偏弱思路对待，波段操作。12月6日至13日当周，美联储加息落地与通胀数据延续韧性共同构成贵金属定价因素。12月10日凌晨，美联储以12:0全票通过加息25个基点至4.00%-4.25%，为年内第二次加息；点阵图大幅上修，2027年利率中值由维持不变转为再加息50个基点，18名官员中8人预计明年加息75个基点。沃什在发布会上称通胀“虽高但未恶化”，但强调“不存在软性通胀目标”，政策声明几乎未作调整。紧随其后的11月CPI同比3.7%符合预期，环比-0.1%为6月以来首次下降，核心CPI环比0.2%、同比2.9%，虽符合预期，但凸显韧性。地缘层面，美伊博弈延续，特朗普明确表示“已无意与伊朗达成协议”，以色列政局发生变化，内塔尼亚胡下台，这或为后期以色列在中东的行动带来变数。（光大期货）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:36:40",
+      "text": "【投行密集看多碰撞解禁期与安全争议 Anthropic夜盘承压回调】随着上市后静默期结束，华尔街投行正密集启动对人工智能巨头 Anthropic PBC的覆盖研究。BMO 资本市场首次覆盖 Anthropic A 类股，给出“跑赢大市”评级，目标价定为 150 美元；巴克莱银行亦启动覆盖研究，给予“超配”评级，目标价 148 美元。尽管获得大行看多，但 Anthropic 股价在夜盘交易中一度下跌 3.9%，报 116.93 美元（较上周五 121.64 美元的收盘价明显回落，不过仍大幅高于其 83 美元的 IPO 发行价）。市场分析指出，此次回调主要受多重因素交织影响： 大规模股票解禁在即： 根据招股书披露，约 3.03 亿股 Anthropic 股票将于 12 月 15 日（周二）结束上市后锁定期并具备流通资格，按当前价格计算市值高达 350 亿至 370 亿美元，短期内庞大的潜在抛压令投资者趋于谨慎。在周日播出的哥伦比亚广播公司（CBS）《60分钟》节目中，Anthropic 首席执行官达里奥·阿莫代伊（Dario Amodei）明确表示，公司目前没有任何模型“因过于危险或不可预测而不能发布”。同时，他反驳了公司内部研究员关于“AI 在未来十年内有超过 10% 概率毁灭人类”的评估，认为实际概率远低于此。 尽管阿莫代伊在安全问题上做出安抚，但公司日前发布的最新评估报告指出，其内部最强大的“Model 7”系统在隐蔽行动能力上大幅提升，导致外界对其潜在风险的精准评估难度加大。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:30:15",
+      "text": "【高盛：内银明年料可续跑赢，升工行评级至“买入”】高盛发表研报指，中国大型银行自启动资产负债表资本补充以来，板块已出现有意义的估值重估；该行覆盖的银行股于2026年继续跑赢，A/H股累计回报分别达61%/87%，并创下纪录高位，受净息差趋稳及盈利逐步正常化支持。该行认为2027年跑赢可延续，预测股息率约5%、每股盈利增长约3%，在估值倍数不变下意味预期回报约8%，在市场不确定下仍具吸引力。该行将工商银行评级由“中性”上调至“买入”，因资本效率改善及派息上行空间更大；并将邮储银行评级由“买入”降至“中性”，因资本约束收紧。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:26:04",
+      "text": "【浙江宁波年内外贸出口首次突破万亿元】据宁波海关统计，今年1-11月，浙江省宁波市进出口1.48万亿元，比去年同期增长11.5%。其中，出口1.02万亿元，增长14.1%，年内出口首次突破万亿元大关，成为全国第4个外贸出口万亿级城市。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:15:28",
+      "text": "巴克莱首次给予杰富瑞增持评级，目标价49美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-14 13:05:01",
+      "text": "【全球AI大模型周调用量250万亿Token，DeepSeek连续八周登顶】根据OpenRouter最新数据，上周（12月7日至13日）全球AI大模型总调用量为250万亿Token，环比增长6.38%。上周，全球调用量排名前五的AI大模型中，有三款中国大模型。其中，DeepSeek V4.1 Flash 1017连续八周位居第一，周调用量达83.8万亿Token，环比下滑2%；智谱GLM 5.3 Flash升至第二，周调用量达14.7万亿Token，环比增长23%；DeepSeek V4.1 Flash位居第四，周调用量达12.5万亿Token，环比下滑6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-14 12:41:07",
       "text": "【印加贸易协定谈判结束，印度纺织股走高】在印度于周六宣布完成与加拿大的全面贸易协定谈判后，印度纺织制造商的股价随之上涨。该协定将降低或取消95%双边贸易商品的关税。ICICI证券分析师表示，此举使印度在加拿大市场的贸易准入上与越南和孟加拉国处于同等地位，使其成为更具竞争力的零售采购目的地。该券商补充称，加拿大每年进口约158.9亿美元的纺织品和服装，而印度目前的出口额仅约7.7亿美元，占比约4.8%，这表明未来还有巨大的增长空间。ICICI证券指出，孟加拉国近期的局势动荡，进一步促使零售商将采购渠道向印度多元化转移。该券商点名了服装板块的主要受益者：Pearl Global Industries、K.P.R. Mill 和 Gokaldas Exports。ICICI证券补充称，Indo Count Industries 有望在家居纺织品板块受益。个股表现方面，Arvind 和 Kitex Garments 股价上涨5.4%，Gokaldas Exports上涨2.5%，Vardhman Textiles 上涨1.8%，K.P.R. Mill上涨1.2%，Indo Count Industries上涨1.1%，Pearl Global Industries上涨0.2%。",
@@ -84,178 +149,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:31:03",
-      "text": "【招商证券：GPT-6.3原生音视频理解能力突出 端侧具身模型仍具重要价值】招商证券发布研报称，GPT-6.3 Astra发布，引入原生音视频理解能力，物理工程、空间推理能力进一步提升，新增持续推理模式（Persistent），API定价维持不变，推理服务速度提升25%。多模态融合增强对物理状态的推断能力。复杂场景下，模型能力拉开差距。端侧具身模型仍具重要价值。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:28:54",
-      "text": "【12月21日起，澳门轻轨支持扫码入闸】为切合本地居民及访澳旅客的日常支付习惯，提升出行便利性，澳门轻轨全线车站首批合共逾80条兼容多元电子支付方式的出入闸通道已顺利安装。通道将于12月21日和新自助售票机一同正式投入运作，扩展车资支付渠道及车资优惠覆盖范围。新引入的多元电子支付闸机兼容扫码及拍卡入闸功能，涵盖本地及外地的电子乘车码、澳门通及全国交通一卡通，以及新增的二维码单程票（纸本），新自助售票机亦支持多种电子支付工具进行购票。而原有闸机、售票机及客户服务中心售票处将继续运作，方便使用单程代币、轻轨通卡、现金或其他支付方式的乘客。轻轨乘车优惠方面，自12月21日起，半价车资优惠延伸至使用指定本地电子乘车码人士（长者、残疾人士及学生特惠优惠除外），而持有一般澳门通以及残疾人士、长者及学生个人澳门通的人士，所享的乘车优惠维持不变。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:21:07",
-      "text": "据DOWNDETECTOR：用户报告显示INSTAGRAM 出现问题。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:18:58",
-      "text": "【今年前十一个月访港旅客近5000万人次 按年增长12％】香港旅游发展局12月14日公布，2026年首11个月访港旅客突破5000万人次，按年增长12％。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:03:58",
-      "text": "【东方汇理与William Blair押注非洲债务市场将获进一步增长】在今年非洲部分本币债券取得亮眼表现后，从东方汇理（Amundi SA）到William Blair BV的基金经理们正积极布局，预期非洲前沿债务市场在2027年将继续上涨。根据汇编数据，表现突出的包括赞比亚国内债务（回报率达28%）和尼日利亚国内债务（涨幅达20%）。相比之下，同期新兴市场本币债券指数仅上涨了4%。东方汇理新兴市场固定收益主管Sergei Strigo表示：“除非出现意外的全球市场动荡，否则我没有理由认为前沿市场未来的表现会落后。”他指出，潜在的触发因素包括与人工智能相关的冲击或地缘政治事件。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 12:01:01",
-      "text": "【港股午评：恒生指数涨0.17%，恒生科技指数涨1.43%】吉利汽车涨7.92%，云知声涨6.54%，比亚迪股份涨5.52%，龙湖集团涨5.46%，京东物流涨5.23%，蔚来-SW涨5.21%，优必选涨5.15%。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:56:39",
-      "text": "【机构：A股中长期配置价值持续显现，顺周期方向修复可期，沪深300ETF华泰柏瑞（510300）流动性优势稳固】12月14日，截止午盘，沪深300ETF华泰柏瑞（510300）涨0.10%，成交额18.48亿元。重仓股方面，新易盛涨1.79%，紫金矿业涨0.81%，美的集团、中际旭创、贵州茅台、招商银行等跟涨。流动性方面，该基金最新规模为2429.29亿元，稳居非货币ETF规模榜首，流动性优势突出。光大证券表示，经过前期调整，主要指数估值已回到相对合理区间，性价比逐步修复，随着经济韧性进一步显现、企业盈利温和回升，政策与资金形成合力，A股中长期配置价值正在持续显现。与此同时，政策预期的边际变化成为新的定价变量，而受益于政策发力的顺周期方向（基建链、地产链、内需消费）的估值修复机会相对提升。银河证券表示，展望后市，短期行情更可能呈现波动延续、板块轮动的特征。配置方面，短期以均衡配置思维应对轮动与波动，随着外部扰动逐步消化、国内政策效力显现，市场有望在底部支撑中聚焦结构性机会。在产品费率方面，沪深300ETF华泰柏瑞（510300）的管理费率、托管费率分别为0.15%/年、0.05%/年，是当前A股市场权益指数产品中的最低一档费率结构水平。投资者可借道该产品，一键布局A股核心资产。",
-      "analysis": {
-        "matched_tickers": [
-          "600519.SS",
-          "600036.SS",
-          "000333.SZ"
-        ],
-        "matched_names": [
-          "贵州茅台",
-          "招商银行",
-          "美的集团"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:55:53",
-      "text": "【印尼与美国签署七项总额达34亿美元的谅解备忘录】印尼总统办公室周一表示，在迈阿密举行的二十国集团（G20）峰会期间，印尼与美国签署了总额达34亿美元的谅解备忘录。总统办公室还表示，预计印尼今年经济增速将达到8%至10%。总统办公室在声明中指出，这些协议涵盖了能源、国防、网络安全和人力资源开发等多个领域。印尼总统普拉博沃·苏比安托见证了这七项协议的签署，并对两国贸易的积极发展表示赞赏。普拉博沃表示，他相信印尼经济能够实现8%至10%的增长。他说：“我有信心我们将实现这一目标，所有数据都指向这一方向。”这些协议包括印尼国家石油公司（Pertamina）与美国贝克休斯公司签署的价值8亿美元的谅解备忘录，内容涉及设备和能源技术的供应。丹塔拉发展管理基金（Danantara）与派拓网络（Palo Alto Networks）也签署了一项价值1亿美元的网络安全技术协议。此外，印尼Energy Mega Persada公司与HighPeak Energy公司还签署了一项价值2亿美元的油气勘探协议。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:54:32",
-      "text": "【IDC：预计到2029年 中国AI IaaS市场规模将达到1500亿元】IDC数据显示，2025年中国AI IaaS（智算云服务）市场规模达到486.7亿元，同比增长128%，预计到2029年，AI IaaS市场规模将达到1500亿元。与此同时，企业AI应用正从知识问答、内容生成等辅助型场景向AI Coding、智能客服、自主智能体等复杂业务场景拓展。IDC预测，到2031年，中国企业场景中的活跃智能体数量将超过3.5亿个。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:51:37",
-      "text": "澳新银行网站：澳新银行目前在处理澳新银行文件活动服务中的文件时出现性能下降。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:48:30",
-      "text": "【招银国际：中国保险股有望在明年第一季迎来重估拐点 荐中国平安(02318)等 均为“买入”评级】招银国际发布研报称，2027年是《保险公司资产负债管理办法》实施的元年，资负匹配从“软约束”转向“硬监管”，行业竞争重点从“规模与弹性”转向“盈利稳健性与分红可持续”，展望2027年，预计资负久期匹配及利差管理能力更强的险企将迎来基本面改善与价值重估，引领行业迈向资负共舞、红利为锚的新篇章。该行预计板块有望在明年第一季迎来重估拐点，推荐关注三大主线：1.营运利润稳健、驱动分红可持续的中国平安(02318)和友邦(01299)，目标价分别为81港元及112港元；2.高盈利弹性、基本面稳健且H/A折价显著的中国人寿(02628)H股目标价39港元；3.承保盈利持续改善、分红稳健的防御性标的中国财险(02328)，目标价21港元。上述股票评级均为“买入”。",
-      "analysis": {
-        "matched_tickers": [
-          "601318.SS"
-        ],
-        "matched_names": [
-          "中国平安"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:47:48",
-      "text": "STIFEL 将 特斯拉  目标价从 491 美元下调至 426 美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-14 11:45:01",
-      "text": "香港旅游发展局称，11月访港旅客人次同比增长11%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
