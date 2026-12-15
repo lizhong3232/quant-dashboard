@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-14 19:30:16",
+  "audit_time": "2026-12-14 19:45:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-15 11:43:42",
+      "text": "【国信证券：把握高端女装景气分化与分红重估机会 】国信证券发布研报称，把握高端女装景气分化与分红重估机会。高端女装行业大盘虽增长较缓，仍存在结构性机会，2025年以来线上渠道增长提速、渠道迁移带来份额再分配，叠加头部公司品牌资产及会员资产优势、历史包袱出清或亏损收窄、与分红率抬升，板块迎来结构性景气与股东回报提升的共振。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:38:01",
+      "text": "【上海银行首批参与上海清算所外汇中央对手货币对拓展业务】12月14日，上海银行作为首批参与机构，落地上海清算所外汇中央对手清算货币对拓展业务，顺利完成美元对新加坡元（USDSGD）、新西兰元对美元（NZDUSD）净额清算首日交易。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-15 11:20:04",
       "text": "【国家统计局：前11月在线教育、远程医疗等新服务模式加速发展 即时配送平台交易额同比增长17.1%】12月15日，国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖在国新办新闻发布会上表示，随着居民消费的多样化、便利化、品质化发展趋势不断显现，生活服务供给逐步优化，服务场景的创新，线下线上线下的融合，不断适应人民群众多层次的服务需求。前11个月，服务零售额同比增长4.9%。在线教育、远程医疗等新服务模式加速发展，即时零售的服务效能也在不断提升。前11月，即时配送平台交易额增长17.1%。",
@@ -188,18 +212,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 10:32:07",
-      "text": "【国家统计局：装备制造业成为11月规模以上工业增长的主要贡献者】12月15日，国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖在国新办新闻发布会上表示，11月份当月，规模以上工业增加值同比增长4.6%，其中装备制造业对整个工业增长的贡献比较突出。11月份当月，装备制造业增加值增长10.2%，成为规模以上工业增长的主要贡献者。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
