@@ -2,123 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-19 10:15:15 CST",
-    "time_str": "10:15",
-    "date_str": "2026-11-19",
-    "portfolio_value": 75803.24,
-    "cash": 20506.24,
-    "stock_market_value": 55297.0,
-    "cash_ratio_pct": 27.05,
-    "stock_ratio_pct": 72.95,
-    "account_nav": 0.758,
-    "bench_nav": 0.8711,
-    "bench_change_pct": -0.91,
-    "alpha_pct": -11.31,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [
-      {
-        "ticker": "688981.SS",
-        "name": "中芯国际",
-        "shares": 100,
-        "avg_cost": 113.76,
-        "last_price": 119.29,
-        "market_value": 11929.0,
-        "change_pct": 3.64,
-        "pnl": 553.0,
-        "pnl_pct": 4.86,
-        "ofi": 0.095,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 15.74
-      },
-      {
-        "ticker": "301236.SZ",
-        "name": "软通动力",
-        "shares": 1300,
-        "avg_cost": 33.43,
-        "last_price": 33.36,
-        "market_value": 43368.0,
-        "change_pct": -4.58,
-        "pnl": -91.0,
-        "pnl_pct": -0.21,
-        "ofi": -0.171,
-        "flow_status": "主动砸盘出货",
-        "weight_pct": 57.21
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 75803.24,
-      "cash": 20506.24,
-      "stock_market_value": 55297.0,
-      "cash_ratio_pct": 27.05,
-      "stock_ratio_pct": 72.95,
-      "account_nav": 0.758,
-      "bench_nav": 0.8711,
-      "alpha_pct": -11.31,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": [
-        {
-          "ticker": "688981.SS",
-          "name": "中芯国际",
-          "shares": 100,
-          "avg_cost": 113.76,
-          "last_price": 119.29,
-          "market_value": 11929.0,
-          "change_pct": 3.64,
-          "pnl": 553.0,
-          "pnl_pct": 4.86,
-          "ofi": 0.095,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 15.74
-        },
-        {
-          "ticker": "301236.SZ",
-          "name": "软通动力",
-          "shares": 1300,
-          "avg_cost": 33.43,
-          "last_price": 33.36,
-          "market_value": 43368.0,
-          "change_pct": -4.58,
-          "pnl": -91.0,
-          "pnl_pct": -0.21,
-          "ofi": -0.171,
-          "flow_status": "主动砸盘出货",
-          "weight_pct": 57.21
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，中芯国际、软通动力高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 中芯国际 (688981.SS) | 软通动力 (301236.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [
-        {
-          "ticker": "688981.SS",
-          "name": "中芯国际",
-          "time": "09:35:45",
-          "title": "【半导体概念港股走强 华虹宏力一度涨超6%】半导体概念港股逆市走高。截至发稿，华虹宏力（01347.HK）涨4.84%，...",
-          "source": "7x24 财经直播 / 财联社",
-          "sentiment": "中性资讯",
-          "score": 0.0,
-          "summary": "【半导体概念港股走强 华虹宏力一度涨超6%】半导体概念港股逆市走高。截至发稿，华虹宏力（01347.HK）涨4.84%，中芯国际（00981.HK）涨3.66%，爱芯元智（00600.HK）涨3.10%，壁仞科技（06082.HK）涨2.68%，云英谷科技（03310.HK）涨2.04%。"
-        }
-      ],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (中芯国际 (688981.SS) | 软通动力 (301236.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-19 10:30:16 CST",
     "time_str": "10:30",
     "date_str": "2026-11-19",
@@ -32274,6 +32157,112 @@
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-12-15 12:30:13 CST",
     "time_str": "12:30",
+    "date_str": "2026-12-15",
+    "portfolio_value": 80242.12,
+    "cash": 10915.12,
+    "stock_market_value": 69327.0,
+    "cash_ratio_pct": 13.6,
+    "stock_ratio_pct": 86.4,
+    "account_nav": 0.8024,
+    "bench_nav": 0.8791,
+    "bench_change_pct": -0.29,
+    "alpha_pct": -7.67,
+    "warnings_count": 0,
+    "warnings": [],
+    "positions": [
+      {
+        "ticker": "300124.SZ",
+        "name": "汇川技术",
+        "shares": 700,
+        "avg_cost": 57.42,
+        "last_price": 57.06,
+        "market_value": 39942.0,
+        "change_pct": -0.07,
+        "pnl": -252.0,
+        "pnl_pct": -0.63,
+        "ofi": -0.071,
+        "flow_status": "主动砸盘出货",
+        "weight_pct": 49.78
+      },
+      {
+        "ticker": "688036.SS",
+        "name": "传音控股",
+        "shares": 500,
+        "avg_cost": 58.92,
+        "last_price": 58.77,
+        "market_value": 29385.0,
+        "change_pct": 3.05,
+        "pnl": -75.0,
+        "pnl_pct": -0.25,
+        "ofi": 0.209,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 36.62
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 80242.12,
+      "cash": 10915.12,
+      "stock_market_value": 69327.0,
+      "cash_ratio_pct": 13.6,
+      "stock_ratio_pct": 86.4,
+      "account_nav": 0.8024,
+      "bench_nav": 0.8791,
+      "alpha_pct": -7.67,
+      "warnings_count": 0,
+      "warnings": [],
+      "positions": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "shares": 700,
+          "avg_cost": 57.42,
+          "last_price": 57.06,
+          "market_value": 39942.0,
+          "change_pct": -0.07,
+          "pnl": -252.0,
+          "pnl_pct": -0.63,
+          "ofi": -0.071,
+          "flow_status": "主动砸盘出货",
+          "weight_pct": 49.78
+        },
+        {
+          "ticker": "688036.SS",
+          "name": "传音控股",
+          "shares": 500,
+          "avg_cost": 58.92,
+          "last_price": 58.77,
+          "market_value": 29385.0,
+          "change_pct": 3.05,
+          "pnl": -75.0,
+          "pnl_pct": -0.25,
+          "ofi": 0.209,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 36.62
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、传音控股高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 传音控股 (688036.SS) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 传音控股 (688036.SS)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-15 12:45:12 CST",
+    "time_str": "12:45",
     "date_str": "2026-12-15",
     "portfolio_value": 80242.12,
     "cash": 10915.12,
