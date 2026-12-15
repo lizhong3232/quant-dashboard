@@ -1,12 +1,90 @@
 {
-  "audit_time": "2026-12-14 20:00:16",
+  "audit_time": "2026-12-14 20:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 18,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-15 12:04:06",
+      "text": "【宁德时代等成立芯智思科技公司，含AI相关业务】企查查APP显示，近日，深圳芯智思科技有限公司成立，经营范围包含：新兴软件和新型信息技术服务；人工智能基础软件开发；人工智能应用软件开发；工业设计服务等。企查查股权穿透显示，该公司由宁德时代全资子公司宁波梅山保税港区问鼎投资有限公司等共同持股。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 12:01:02",
+      "text": "【港股午评：恒生指数跌1.24%，恒生科技指数跌1.56%】银河娱乐跌3.99%，宁德时代跌4.02%，中国人寿跌4.63%，天数智芯跌5.11%，信达生物跌5.66%，创科实业跌6.15%，壁仞科技跌6.46%。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 12:00:48",
+      "text": "新加坡金融管理局调查显示，经济学家将新加坡2026年GDP增长预期从5.0%上调至6.0%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 12:00:29",
+      "text": "新加坡金融管理局调查显示，经济学家将新加坡2027年国内生产总值增长预期从3.1%上调至3.8%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 12:00:23",
+      "text": "新加坡金融管理局调查显示，经济学家将新加坡2026年非石油国内出口增长预期从17.0%上调至34.8%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-15 11:55:28",
       "text": "【野村证券：受美联储政策及市场情绪影响，美国收益率曲线关键部分面临再次倒挂风险】野村证券表示，目前没有任何因素能阻止美国2年期与10年期国债收益率曲线再次出现倒挂。野村驻悉尼的策略师安德鲁·蒂斯赫斯特（Andrew Ticehurst）表示：“在短端方面，美联储上周再次上调了联邦基金利率，而市场正在定价未来六个月内还将有50个基点的加息空间。”“在长端方面，市场避险情绪的波动，以及中期选举后市场认为与人工智能相关的债券发行量可能会减少、数据中心扩张遭遇阻力等预期，都对长端收益率形成了支撑。”“美国10年期盈亏平衡通胀率（BEIs）也一直在下降，这表明市场确信美联储会采取必要措施（包括加息）来控制通胀，”他指的是盈亏平衡通胀率。“在过去几十年中，每当美联储加息周期接近尾声时，美国收益率曲线都曾出现过几次倒挂，目前确实没有任何实质性因素能阻止倒挂再次发生。”“美国目前仍存在巨额的财政赤字和经常账户赤字，且极易受到全球市场情绪变化的影响。不过，投资者目前似乎对这些基本面因素感到安心，并选择暂时将其抛在脑后。”本周一，美国2年期国债与10年期国债的收益率利差一度收窄至约13个基点，随后在周二扩大了1个基点。",
@@ -125,54 +203,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 11:00:21",
-      "text": "韩国10月经调整后的M2货币供应量环比增长0.1%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 10:58:49",
-      "text": "【高盛：首予Anthropic目标价164美元，2030年自由现金流有望达360亿美元】高盛在最新研报中首次覆盖Anthropic，给出“买入”评级和164美元的12个月目标价，并预计这家AI公司在经历数年的现金消耗后，将于2030年实现全年自由现金流转正，规模约360亿美元。该行认为，Anthropic的商业模式存在一个自我强化的循环即“算力飞轮”：算力效率提升压低单价，更低的价格刺激用量扩张，收入随之继续增长。包括Eric Sheridan在内的分析师团队同时给出了68美元的悲观情景和212美元的乐观情景。该行同时披露，其与Anthropic存在投资银行业务关系并持有超过0.5%的股份，投资者应将此视为潜在利益冲突。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 10:57:05",
-      "text": "【国家统计局：前11个月限额以上单位可穿戴智能设备零售额同比增长超过60%】12月15日，国家统计局新闻发言人、总经济师、国民经济综合统计司司长付凌晖在国新办新闻发布会上表示，智能化、绿色化的消费新产品不断迭代升级，日益受到广大消费者欢迎。前11个月，限额以上单位可穿戴智能设备零售额同比增长超过60%，高能效等级家电零售额增长超过20%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 10:42:34",
-      "text": "【国家统计局：改善型消费需求持续释放】12月15日，国家统计局新闻发言人、国民经济综合统计司副司长王冠华在国新办新闻发布会上表示，在商品消费中，改善型消费需求持续释放，特别是在以旧换新政策带动下，人们愿意为了更高能效、更加智能、更有品质的产品买单。前11个月，限额以上单位通讯器材类商品零售额同比增长15.1%，高能效等级家电零售额增长超过20%。11月份，新能源乘用车零售渗透率首次突破70%，通俗地讲，就是每卖出10辆乘用车就有7辆多是新能源汽车。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
