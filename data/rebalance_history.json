@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_trades_1m": 19,
-    "total_trades_100k": 86,
+    "total_trades_100k": 88,
     "avg_saved_slippage_bps": 1.89,
     "stop_loss_execution_rate": "100.0%",
     "last_rebalance_time_1m": "2026-09-08 09:30:00 CST (实施进攻期增仓与负Alpha大扫除, 权益升至82.5%)",
-    "last_rebalance_time_100k": "2026-12-13 18:18:17"
+    "last_rebalance_time_100k": "2026-12-14 18:11:20"
   },
   "trades_1m": [
     {
@@ -1674,6 +1674,38 @@
       "price": 57.42,
       "amount": 40194.0,
       "fee": 8.04,
+      "saved_bps": 2.1,
+      "reason": "HYSTERESIS_ENTRY"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-14 18:11:20",
+      "contract_id": "WT-20261214-0107",
+      "action": "SELL",
+      "ticker": "688017.SS",
+      "name": "绿的谐波",
+      "shares": 100,
+      "price": 291.0,
+      "amount": 29100.0,
+      "fee": 20.37,
+      "saved_bps": 1.9,
+      "pnl": 326.0,
+      "pnl_pct": 1.13,
+      "reason": "HYSTERESIS_REPLACE"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-14 18:11:20",
+      "contract_id": "WT-20261214-0108",
+      "action": "BUY",
+      "ticker": "688036.SS",
+      "name": "传音控股",
+      "shares": 500,
+      "price": 58.92,
+      "amount": 29460.0,
+      "fee": 5.89,
       "saved_bps": 2.1,
       "reason": "HYSTERESIS_ENTRY"
     }
