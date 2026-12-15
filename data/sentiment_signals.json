@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-14 19:00:17",
+  "audit_time": "2026-12-14 19:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,78 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-15 11:13:46",
+      "text": "【罗马仕所持1159万元股权被冻结】12月15日，国家企业信用信息公示系统网站显示，深圳市优选师科技有限公司新增一则股权冻结信息，被执行人为深圳罗马仕科技有限公司，冻结股权数额1159万人民币，执行法院为深圳市南山区人民法院，冻结期限自2026年12月2日至2029年12月1日。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:08:06",
+      "text": "【国家统计局：前11个月知识产权产品投资同比增长9.4%】国务院新闻办今天举行新闻发布会，国家统计局发布数据显示，前11个月，我国知识产权产品投资快速增长。国家统计局新闻发言人付凌晖在会上介绍，1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%；扣除房地产开发的固定资产投资下降6.0%。其中，知识产权产品投资同比增长9.4%。高技术产业投资同比增长3.6%，其中信息服务业，航空、航天器及设备制造业，电子及通信设备制造业投资分别增长19.9%、6.6%、6.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:07:15",
+      "text": "【欧盟机构：2026年全球森林火灾碳排放量创24年来新低】当地时间12月15日，欧盟气候监测机构哥白尼气候变化服务局发布年度报告称，截至12月12日，2026年全球森林火灾碳排放量约为13.2亿吨碳，创该机构24年来监测数据最低纪录。报告指出，尽管欧洲、北美和亚洲部分地区发生多起强烈火灾，但非洲季节性火灾减少，推动全球火灾排放总量下降。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:04:07",
+      "text": "【国家统计局：1—11月份烟酒类零售总额同比增长11.2%】12月15日，国家统计局公布2026年11月份社会消费品零售总额主要数据，1—11月份，烟酒类零售总额6030亿元，同比增长11.2%；11月份，烟酒类零售总额497亿元，同比增长6.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:03:25",
+      "text": "隔夜SHIBOR报1.2520%，下降0.10个基点。7天SHIBOR报1.2880%，下降0.07个基点。3个月SHIBOR报1.3799%，上涨0.09个基点。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-15 11:00:21",
+      "text": "韩国10月经调整后的M2货币供应量环比增长0.1%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-15 10:58:49",
       "text": "【高盛：首予Anthropic目标价164美元，2030年自由现金流有望达360亿美元】高盛在最新研报中首次覆盖Anthropic，给出“买入”评级和164美元的12个月目标价，并预计这家AI公司在经历数年的现金消耗后，将于2030年实现全年自由现金流转正，规模约360亿美元。该行认为，Anthropic的商业模式存在一个自我强化的循环即“算力飞轮”：算力效率提升压低单价，更低的价格刺激用量扩张，收入随之继续增长。包括Eric Sheridan在内的分析师团队同时给出了68美元的悲观情景和212美元的乐观情景。该行同时披露，其与Anthropic存在投资银行业务关系并持有超过0.5%的股份，投资者应将此视为潜在利益冲突。",
@@ -128,18 +200,6 @@
         "sentiment_score": -0.35,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-15 10:16:21",
-      "text": "【深圳新增一所科技高中！计划明年正式开学】12月14日，深圳技术大学科技高中发布2026年面向全球招聘优秀教师预公告，涵盖高中语文、数学、英语、物理、化学、生物等14个学科。深圳技术大学科技高中（暂定名）是深圳市教育局与深圳技术大学高起点创办的全日制公办普通高中，是市教育局直属高中，也是深圳市距离大学最近的附属高中（位于坪山区石井街道石井社区，与深圳技术大学直线距离不到2公里）。学校将全面依托大学资源，打造深圳STEM教育、“大中贯通”培养创新人才和人工智能时代智慧教育的样板学校，培养“善于发现问题、定义问题、解决问题”的未来创新人才。（深圳发布）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
