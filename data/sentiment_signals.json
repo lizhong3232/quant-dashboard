@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-15 22:00:18",
+  "audit_time": "2026-12-15 22:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 17,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [
@@ -15,6 +15,24 @@
     }
   ],
   "stock_sentiment_summary": {
+    "601633.SS": {
+      "ticker": "601633.SS",
+      "name": "长城汽车",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "688981.SS": {
+      "ticker": "688981.SS",
+      "name": "中芯国际",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "600030.SS": {
       "ticker": "600030.SS",
       "name": "中信证券",
@@ -27,15 +45,58 @@
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
-      "avg_sentiment": -0.17,
-      "news_count": 2,
+      "avg_sentiment": -0.35,
+      "news_count": 1,
       "latest_events": [
-        "行业资讯/宏观动态",
         "涉诉法律风险"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 14:12:31",
+      "text": "【长城汽车在深圳、广州成立汽车销售服务公司】企查查APP显示，近日，魏智选（深圳）汽车销售服务有限公司、全极智选（广州）汽车销售服务有限公司成立，法定代表人同为谭健，经营范围均包含：小微型客车租赁经营服务；汽车销售；插电式混合动力专用发动机销售等。企查查股权穿透显示，二者皆由长城汽车间接全资持股。",
+      "analysis": {
+        "matched_tickers": [
+          "601633.SS"
+        ],
+        "matched_names": [
+          "长城汽车"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:10:03",
+      "text": "【主力资金：政府控股板块净流出超95亿】截至目前，今日主力资金净流出18.68亿；净流入5G、光通信、CPO概念等板块，其中5G板块净流入96.37亿；净流出政府控股、国企改革、标普道琼斯中国等板块，其中政府控股板块净流出95.79亿。\n  \n个股方面，中际旭创净买入14.97亿元位居首位，天孚通信、新易盛、源杰科技主力资金净流入居前；寒武纪净卖出10.00亿元位居首位，常山北明、中芯国际、盛合晶微净流出额居前。",
+      "analysis": {
+        "matched_tickers": [
+          "688981.SS"
+        ],
+        "matched_names": [
+          "中芯国际"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:08:27",
+      "text": "【华星创业：公司目前主营业务为移动通信技术服务】有投资者在互动平台向华星创业（300025.SZ）提问，几年前贵司一直在寻找第二增长曲线，现在连续亏损4年了，股价暴跌投资者损失惨重，请问你们为何不考虑投资人工智能，AI，算力，芯片，存储等有前景的行业？12月16日，公司回答表示，公司目前主营业务为移动通信技术服务，公司经营计划相关内容请关注公司披露的定期报告。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-16 13:54:57",
       "text": "【长约到期迎涨价窗口 大摩：美光HBM售价明年有望翻倍】近日，摩根士丹利预计，在明年初美光与其长期客户合同重新谈判后，美光的HBM芯片价格或将接近翻倍。这意味着美光将可能会在出货量没有大幅增长的情况下大幅提升营收。摩根士丹利的判断核心在于时间节奏：2026 年，其他内存产品价格大幅上涨，但HBM报价却一直相对平稳，根源是美光在行情大涨前就和客户签下了多年长约。然而，这批合同即将迎来重谈——摩根士丹利预期，本轮合同重谈后的定价调整，将推动美光HBM价格上涨约100%。大摩同时预测，自2027年2月起，DRAM综合平均售价将环比上涨8%。",
@@ -186,42 +247,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 12:31:57",
-      "text": "【曝阿斯利康中国宣布三名高管晋升副总裁，涉及生物制药和肿瘤两大核心业务】近日有消息称，阿斯利康中国发布内部人事任命通告，宣布三名高管晋升为副总裁，涉及生物制药及肿瘤两大核心业务。具体变动为，王丽丽晋升为阿斯利康中国副总裁、心血管、肾脏及代谢（CVRM）事业部负责人；童沁杰晋升为阿斯利康中国副总裁、呼吸全病程管理事业部负责人；张荣建晋升为阿斯利康中国副总裁、肿瘤医学事务负责人。此次人事任命由阿斯利康中国总经理、阿斯利康中国生物制药业务总经理林骁，以及阿斯利康中国肿瘤业务总经理关冬梅共同宣布。此前，阿斯利康公开宣布，到2030年实现800亿美元总收入目标。该目标将通过其现有肿瘤、生物制药和罕见病产品组合的增长，以及在2030年前推出预计20款新药来实现。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 12:15:10",
-      "text": "【Fireworks AI 接近在 Atreides 和 Valor 领投的新一轮融资中达到 320 亿美元估值】据知情人士透露，帮助开发者运行和训练开源模型的初创公司 Fireworks AI 正在洽谈新一轮融资，包含新资金的估值约为 320 亿美元。该人士称，现有投资方 Atreides Management 和 Valor Equity Partners 正在洽谈领投该轮融资。这轮融资体现了投资者对这家初创公司的信心。该公司近期发展迅速，但最近遭遇了一系列黑客攻击，导致部分客户考虑更换服务商。这轮新融资的估值较 9 月份由 Atreides 领投的员工股票出售估值（175 亿美元）增长了约 80%，与今年 7 月份融资轮的估值持平。截至 7 月份，该公司的年化收入（即最近一个月的收入乘以 12）已达到 10 亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 12:13:17",
-      "text": "【上海迪士尼度假区第三家主题酒店正式开业】今天（2026年12月16日），上海迪士尼星愿酒店正式迎接首批宾客。12月15日晚，上海迪士尼度假区以星光仪式庆祝上海迪士尼星愿酒店开幕。（澎湃）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
       }
     }
   ]
