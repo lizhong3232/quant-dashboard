@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-15 19:00:17",
+  "audit_time": "2026-12-15 19:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -19,7 +19,7 @@
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": 0.0,
-      "news_count": 3,
+      "news_count": 2,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -140,8 +140,8 @@
           "688981.SS"
         ],
         "matched_names": [
-          "长江电力",
           "中国神华",
+          "长江电力",
           "中芯国际"
         ],
         "event_category": "行业资讯/宏观动态",
@@ -167,8 +167,8 @@
       "text": "【交银国际：消费税后移改善现金流 政策利好助力板块估值修复】交银国际发布研报称，截至12月11日，中证港股通汽车产业主题指数年内跌超38%，市盈率约15.4倍，处于近三年约15%分位，市场对内需放缓、补贴退坡及价格竞争的较低预期已得到较大程度反映。尽管此次改革对车企短期盈利的直接贡献有限，但在当前低估值背景下，正面的政策信号有望带动市场情绪改善及板块估值修复。个股方面，该行认为对燃油及混动车型规模较大的吉利汽车(00175)、长城汽车(02333)的现金流影响相对正面；比亚迪(01211)、小鹏汽车(09868)及蔚来(09866)的纯电业务则维持相对税负优势。",
       "analysis": {
         "matched_tickers": [
-          "601633.SS",
-          "002594.SZ"
+          "002594.SZ",
+          "601633.SS"
         ],
         "matched_names": [
           "比亚迪",
@@ -202,58 +202,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:05:04",
-      "text": "【机构：预计2027年全球智能机器人软件、硬件及服务总营收将达540亿美元】商业和技术研究机构Gartner近日预计，2027年全球企业级智能机器人软件、硬件及服务总营收将达到540亿美元，较2026年的420亿美元增长28.6%。Gartner首席分析师Ethan Cai表示，过去三年，单一功能机器人的市场份额不断被多功能机器人蚕食。人形机器人、四足机器人和协作机器人等预计将在不久后的将来，重塑几乎所有行业的运营方式。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:03:15",
-      "text": "【港股汽车股集体下挫，蔚来-SW跌超7%】港股汽车股集体下挫，蔚来-SW跌超7%，比亚迪股份、理想汽车-W跌超5%，小鹏集团-W、零跑汽车、小米集团-W跟跌。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:01:08",
-      "text": "2年期日本国债收益率<JP2YTN=JBTC>下降0.5个基点，至1.810%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:00:09",
-      "text": "【被列为失信被执行人，旭辉集团回应】12月15日，旭辉集团就被列为失信被执行人一事发公告回应称，2025年12月，中原信托起诉石狮昌拓房地产开发有限公司（以下简称“石狮昌拓”）、旭辉集团建设工程施工合同纠纷一案，经审理后，法院最终判决石狮昌拓应于判决发生法律效力之日起十日内支付中原信托应收账款1159980.25元并按日0.05%的标准自2024年10月1日起至实际清偿之日止的逾期付款违约金，旭辉集团对石狮昌拓的债务承担连带责任。判决生效后，款项尚未支付，执行标的1541033.76元。目前旭辉集团、债务人石狮昌拓正寻求执行和解方案以实现中原信托债权的执行终结。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "流动性与债务违约",
-        "sentiment_score": -0.9,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
