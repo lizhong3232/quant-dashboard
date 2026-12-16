@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-15 22:15:17",
+  "audit_time": "2026-12-15 22:30:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 15,
+  "relevant_events_found": 22,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [
@@ -53,6 +53,102 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 14:28:16",
+      "text": "【12月16日：“农产品批发价格200指数”比昨天上升0.51个点】据农业农村部监测，12月16日“农产品批发价格200指数”为117.41，比昨天上升0.51个点，“菜篮子”产品批发价格指数为118.04，比昨天上升0.60个点。截至今日14:00时，全国农产品批发市场猪肉平均价格为15.39元/公斤，比昨天下降0.1%；牛肉75.89元/公斤，比昨天下降0.1%；羊肉68.17元/公斤，比昨天上升0.1%；鸡蛋9.12元/公斤，比昨天上升0.4%；白条鸡17.17元/公斤，比昨天下降0.2%。重点监测的28种蔬菜平均价格为4.62元/公斤，比昨天上升2.0%；重点监测的6种水果平均价格为6.91元/公斤，比昨天上升1.2%。鲫鱼18.67元/公斤，比昨天上升0.1%；鲤鱼13.52元/公斤，比昨天下降0.7%；白鲢鱼10.49元/公斤，比昨天上升1.8%；大带鱼44.14元/公斤，比昨天上升2.1%。今日，国内鲜活农产品批发市场重点监测的46个品种中，与昨天相比价格升幅前五名的是西葫芦、平菇、油菜、黄瓜和茄子，幅度分别为5.1%、4.6%、4.1%、3.8%和3.6%；价格降幅前五名的是洋白菜、鸭梨、冬瓜、鲤鱼和花鲢鱼，幅度分别为1.6%、1.4%、1.1%、0.7%和0.3%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:21:35",
+      "text": "印度11月汽油出口量同比下降36.2%，至100万吨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:21:30",
+      "text": "印度11月柴油出口量同比下降1.9%，至230万吨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:21:20",
+      "text": "印度11月原油进口量同比下降7.5%，至1960万吨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:18:55",
+      "text": "【安联报告：去年中国家庭净金融资产增长15.3%，增速居全球首位】12月15日，安联在上海发布的《2026年安联全球财富报告》（下称《报告》）中文版显示，2025年，全球私人家庭金融资产总额同比增长8.6%至268.4万亿欧元，创历史新高。其中，中国家庭金融资产总额同比增长11.1%至39.6万亿欧元，净金融资产同比增长15.3%，增速居全球首位。《报告》显示，自2019年以来，中国实际金融资产增长70%。过去20年，中国人均实际财富年复合增速11.9%。（澎湃）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:16:17",
+      "text": "意法半导体（STMicroelectronics N.V.）已向亚马逊网络服务（AWS）发行认股权证，用于收购最多1360万股ST普通股。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:15:52",
+      "text": "意法半导体（STMicroelectronics）将为AI数据中心云光互连供应激光产品。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:15:45",
+      "text": "意法半导体（STMicroelectronics N.V.）：涵盖为数据中心运营设计的云光互连激光产品供应。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-16 14:12:31",
       "text": "【长城汽车在深圳、广州成立汽车销售服务公司】企查查APP显示，近日，魏智选（深圳）汽车销售服务有限公司、全极智选（广州）汽车销售服务有限公司成立，法定代表人同为谭健，经营范围均包含：小微型客车租赁经营服务；汽车销售；插电式混合动力专用发动机销售等。企查查股权穿透显示，二者皆由长城汽车间接全资持股。",
@@ -147,106 +243,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:25:20",
-      "text": "派珀·桑德勒将 百事可乐 评级从“增持”下调至“中性”；目标价从140美元下调至134美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:19:23",
-      "text": "【华为申请注册“OSTA星芒”商标】企查查APP显示，近日，华为技术有限公司申请注册多个“OSTA星芒”商标，国际分类包括设计研究、教育娱乐等，商标状态均为注册申请中。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:16:12",
-      "text": "【市场分析：亚洲交易员屏蔽英伟达噪音，重燃AI希望】在美国常规交易时段尾盘出现震荡的情况下，隔夜美股交易的价格走势显得更为平稳。随着监管风险逐渐被市场消化，且AI技术创新的步伐依然密集，亚洲交易员或许正以更乐观的视角看待市场。在投资者等待美光科技发布关键财报之际，这种重归平静的市场情绪有望进一步印证近期甲骨文和博通带来的积极基本面更新。此外，若英伟达的跌势能够暂停，将促使交易员重新将注意力集中在AI投资主线上一系列的技术进展上。最新的例子便是OpenAI发布的新模型，该模型已帮助提振了软银的股价。周三，韩国KOSPI指数和中国台湾加权股价指数双双走高，提振了区域市场情绪。分析师们基于他们看到的坚实基本面，继续对科技股投资保持看涨态度。即使看跌的论调有其合理性，目前的市场仓位依然极度拥挤。尽管出口增长强劲，韩国和中国台湾市场在本季度均遭遇了持续的外资抛售。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:15:04",
-      "text": "【四川1—11月新能源汽车产量增长72.5%】12月16日，四川省统计局官微消息，1—11月，全省规模以上工业增加值同比增长6.9%，规模以上工业企业产品销售率为95.4%。分行业看，计算机、通信和其他电子设备制造业增长14.6%，电气机械和器材制造业增长11.0%。分产品看，天然气产量同比下降0.8%，发电量增长3.3%，锂离子电池增长76.0%，新能源汽车增长72.5%，集成电路增长21.6%，多晶硅增长12.8%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:13:00",
-      "text": "【比亚迪在英国高等法院提起诉讼，寻求裁定捷豹路虎卫士设计权无效】据外媒报道，比亚迪已在英国高等法院提起诉讼，寻求法院裁定保护捷豹路虎卫士SUV的设计权无效。今年11月，荷兰海牙地区法院发布临时禁令，禁止比亚迪Ti7（方程豹钛7海外版）在欧盟27国进口、生产、销售和交付，并规定在案件了结前禁止其在匈牙利新工厂生产。法院初步认定，Ti7的多项外观特征组合落入捷豹路虎（JLR）为现款卫士注册的欧盟外观设计保护范围。当时比亚迪对外回应称，比亚迪对该判决持有强烈异议，并将依法提起上诉。Ti 7车型系比亚迪自主独立设计成果，未侵犯捷豹路虎的任何权利。比亚迪将通过相关法律途径，坚决维护自身合法权益。（新浪科技）",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "涉诉法律风险",
-        "sentiment_score": -0.35,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:12:17",
-      "text": "【硬件行业的苦日子还没结束：AI服务器越火 手机电脑越难卖】AI服务器卖得越火，PC、手机等硬件厂商的日子却可越不好过。 “明年PC还要继续涨价。”一位PC厂商高管对记者表示。经历了今年多轮产品调价后，消费电子厂商面临的成本压力并未消退。手机厂商也发出了类似的预警。今年以来，华为、小米、OPPO、vivo、荣耀等品牌先后调整部分产品售价，部分机型在售期间直接涨价。 过去，消费者购买电子产品时往往有一个经验：新产品上市后，等上几个月，价格可能更便宜。但今年，这一经验正在受到挑战。部分手机和电脑上市数月后不降反涨，一些在售机型甚至经历了多轮涨价。 价格上涨的同时，市场需求也在承压。（第一财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 13:10:16",
-      "text": "【高盛：预计霍尔木兹海峡中断将推动全球能源投资】高盛表示，霍尔木兹海峡航运中断预计将加速全球能源投资，因为各国正寻求实现能源供应多元化、扩建基础设施并加强能源安全。该券商预计，绕过霍尔木兹海峡的输油管道产能将在2027年和2028年 都增加近400万桶/日 ，到2028年底将达到战前海湾地区原油出口量的80%不过，高盛在一份报告中指出，尽管2026年大部分时间炼油利润率创下纪录，且2025年底市场状况紧张，但预计到2028年，全球炼油产能的净增长仍将较为温和。高盛还预计，液化天然气（LNG）价格上涨以及对供应安全日益加剧的担忧将加速投资，预计到2031年全球液化天然气出口供应量将增长60%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 12:39:56",
-      "text": "【印尼称美国在修订版贸易协议中将关税降至18%】印尼经济统筹部发言人哈里约·利曼塞托（Haryo Limanseto）周三通过手机短信表示，印尼与美国对双方的互惠贸易协定进行了修订，将基准关税从2月份签署的19%下调至18%。在修订后的协议中，双方还保留了对印尼关键出口产品（如毛棕榈油、天然橡胶、咖啡和可可）的关税豁免。他表示：“这项修正案为印尼政府与美国政府共同推进‘301条款’调查程序提供了更坚实的基础。”他指出，美国贸易代表办公室（USTR）在“301条款”下的最终裁定程序仍在进行中，预计将于2027年3月完成。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
