@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-14 18:11:17.991759",
+  "timestamp": "2026-12-15 18:11:03.931562",
   "model": "LightGBM GBDT Regressor (16 Microstructure Factors)",
   "features": [
     "mom5",
@@ -54,35 +54,26 @@
       "ticker": "600276.SS",
       "name": "恒瑞医药",
       "industry": "医药生物",
-      "last_price": 48.87,
-      "pure_ai_alpha": 2.534799592233051,
+      "last_price": 47.77,
+      "pure_ai_alpha": 2.248031041027326,
       "opt_weight_pct": 12.0,
-      "shares": 2400
+      "shares": 2500
     },
     {
       "ticker": "601318.SS",
       "name": "中国平安",
       "industry": "非银金融",
-      "last_price": 54.29,
-      "pure_ai_alpha": 1.6036424901690365,
+      "last_price": 53.01,
+      "pure_ai_alpha": 1.6334173218624606,
       "opt_weight_pct": 12.0,
       "shares": 2200
-    },
-    {
-      "ticker": "600690.SS",
-      "name": "海尔智家",
-      "industry": "家用电器",
-      "last_price": 24.0,
-      "pure_ai_alpha": 1.287477053274659,
-      "opt_weight_pct": 12.0,
-      "shares": 5000
     },
     {
       "ticker": "002415.SZ",
       "name": "海康威视",
       "industry": "电子科技",
-      "last_price": 36.03,
-      "pure_ai_alpha": 1.1825186224575603,
+      "last_price": 35.93,
+      "pure_ai_alpha": 1.5099458970824031,
       "opt_weight_pct": 12.0,
       "shares": 3300
     },
@@ -90,64 +81,73 @@
       "ticker": "601166.SS",
       "name": "兴业银行",
       "industry": "银行金融",
-      "last_price": 19.3,
-      "pure_ai_alpha": 0.897590703822039,
+      "last_price": 19.21,
+      "pure_ai_alpha": 1.4090775754924225,
       "opt_weight_pct": 12.0,
       "shares": 6200
-    },
-    {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "industry": "汽车制造",
-      "last_price": 76.53,
-      "pure_ai_alpha": 0.7118521663232958,
-      "opt_weight_pct": 12.0,
-      "shares": 1500
     },
     {
       "ticker": "601225.SS",
       "name": "陕西煤业",
       "industry": "煤炭能源",
-      "last_price": 29.18,
-      "pure_ai_alpha": 0.6931278348545448,
+      "last_price": 29.07,
+      "pure_ai_alpha": 1.2703698324424095,
       "opt_weight_pct": 12.0,
       "shares": 4100
     },
     {
-      "ticker": "600519.SS",
-      "name": "贵州茅台",
-      "industry": "食品饮料",
-      "last_price": 1554.64,
-      "pure_ai_alpha": 0.6576124958236248,
-      "opt_weight_pct": 5.0,
-      "shares": 0
-    },
-    {
-      "ticker": "600031.SS",
-      "name": "三一重工",
+      "ticker": "601766.SS",
+      "name": "中国中车",
       "industry": "机械装备",
-      "last_price": 18.62,
-      "pure_ai_alpha": 0.506013557032868,
-      "opt_weight_pct": 2.0,
-      "shares": 1000
+      "last_price": 6.82,
+      "pure_ai_alpha": 0.6785138399000418,
+      "opt_weight_pct": 12.0,
+      "shares": 17500
     },
     {
       "ticker": "601138.SS",
       "name": "工业富联",
       "industry": "电子科技",
-      "last_price": 36.41,
-      "pure_ai_alpha": 0.13148025938148847,
-      "opt_weight_pct": 2.0,
-      "shares": 500
+      "last_price": 37.17,
+      "pure_ai_alpha": 0.29930058793453584,
+      "opt_weight_pct": 12.0,
+      "shares": 3200
     },
     {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "industry": "汽车制造",
-      "last_price": 12.8,
-      "pure_ai_alpha": 0.020743133961853236,
+      "ticker": "600028.SS",
+      "name": "中国石化",
+      "industry": "石油石化",
+      "last_price": 5.66,
+      "pure_ai_alpha": 0.15212401386502866,
+      "opt_weight_pct": 4.98,
+      "shares": 8700
+    },
+    {
+      "ticker": "600519.SS",
+      "name": "贵州茅台",
+      "industry": "食品饮料",
+      "last_price": 1509.01,
+      "pure_ai_alpha": 0.13748412217995937,
+      "opt_weight_pct": 2.02,
+      "shares": 0
+    },
+    {
+      "ticker": "002463.SZ",
+      "name": "沪电股份",
+      "industry": "电子科技",
+      "last_price": 77.43,
+      "pure_ai_alpha": 0.12203570496294354,
       "opt_weight_pct": 2.0,
-      "shares": 1500
+      "shares": 200
+    },
+    {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "industry": "汽车制造",
+      "last_price": 74.32,
+      "pure_ai_alpha": 0.06315368215706581,
+      "opt_weight_pct": 2.0,
+      "shares": 200
     }
   ]
 }

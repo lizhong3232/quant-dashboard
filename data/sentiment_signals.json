@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-15 18:00:19",
+  "audit_time": "2026-12-15 18:15:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 11,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "002594.SZ": {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "601088.SS": {
       "ticker": "601088.SS",
       "name": "中国神华",
@@ -23,18 +32,61 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.0,
-      "news_count": 2,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 10:11:53",
+      "text": "【美团医药健康会员卡付费用户超300万】截至今年11月底，美团医药健康体系内建立家庭健康档案的用户已突破8000万，同比增长20%，会员产品家庭健康卡付费用户突破300万；今年4月上线的AI健康助手小团健康管家，在未做任何推广情况下，用户月活数量突破1500万。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 10:05:04",
+      "text": "【机构：预计2027年全球智能机器人软件、硬件及服务总营收将达540亿美元】商业和技术研究机构Gartner近日预计，2027年全球企业级智能机器人软件、硬件及服务总营收将达到540亿美元，较2026年的420亿美元增长28.6%。Gartner首席分析师Ethan Cai表示，过去三年，单一功能机器人的市场份额不断被多功能机器人蚕食。人形机器人、四足机器人和协作机器人等预计将在不久后的将来，重塑几乎所有行业的运营方式。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 10:03:15",
+      "text": "【港股汽车股集体下挫，蔚来-SW跌超7%】港股汽车股集体下挫，蔚来-SW跌超7%，比亚迪股份、理想汽车-W跌超5%，小鹏集团-W、零跑汽车、小米集团-W跟跌。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 10:01:08",
+      "text": "2年期日本国债收益率<JP2YTN=JBTC>下降0.5个基点，至1.810%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-16 10:00:09",
       "text": "【被列为失信被执行人，旭辉集团回应】12月15日，旭辉集团就被列为失信被执行人一事发公告回应称，2025年12月，中原信托起诉石狮昌拓房地产开发有限公司（以下简称“石狮昌拓”）、旭辉集团建设工程施工合同纠纷一案，经审理后，法院最终判决石狮昌拓应于判决发生法律效力之日起十日内支付中原信托应收账款1159980.25元并按日0.05%的标准自2024年10月1日起至实际清偿之日止的逾期付款违约金，旭辉集团对石狮昌拓的债务承担连带责任。判决生效后，款项尚未支付，执行标的1541033.76元。目前旭辉集团、债务人石狮昌拓正寻求执行和解方案以实现中原信托债权的执行终结。",
@@ -80,8 +132,8 @@
       "text": "【港股汽车股走低 蔚来跌超6%】蔚来-SW(09866.HK)跌6.74%，吉利汽车(00175.HK)跌4.26%，长城汽车(02333.HK)跌3.80%，比亚迪股份(01211.HK)跌3.35%，理想汽车-W(02015.HK)跌3.25%。",
       "analysis": {
         "matched_tickers": [
-          "601633.SS",
-          "002594.SZ"
+          "002594.SZ",
+          "601633.SS"
         ],
         "matched_names": [
           "比亚迪",
@@ -115,70 +167,6 @@
         "sentiment_score": 0.8,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:21:01",
-      "text": "【港股开盘：恒生指数跌1.44%，恒生科技指数跌1.45%】汇丰控股跌3.04%，万国数据-SW跌3.06%，金沙中国有限公司跌3.08%，小鹏集团-W跌3.18%，比亚迪电子跌3.21%，潍柴动力跌3.64%，吉利汽车跌3.78%。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:15:38",
-      "text": "除了头版内容，今天《人民日报》涉及财经的主要内容还包括：\n1、中国与贸发会议联合发布报告回顾展望G20贸易投资\n2、十一月经济运行总体平稳，向新向优态势明显 实现全年预期目标任务有较好基础条件（权威发布）\n3、AI创作不能乱改经典（纵横）\n4、以创新赋能增长 以合作促进发展\n5、金融支持实体经济，要跳出“单一看贷款”（经济时评）\n6、一张AI账单，折射人工智能消费新趋势（新视窗）\n7、在产业结构变化中强信心（每周经济评论）\n8、截至9月底，我国智算规模达259万PFLOPS，位居世界第二 聚算成网 随取随用（产经视野·聚焦“六张网”）。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:15:20",
-      "text": "【Omdia：2026年第三季度美国PC出货量下滑13.6%，预计2027年将跌破6000万台】根据Omdia最新研究，不含平板电脑在内的美国PC出货量在2026年第三季度同比下降13.6%，至1530万台。尽管出货量下滑，但由于内存成本上涨推动价格走高，营收仍增长17.0%，达到190亿美元。Omdia预计，美国PC出货量2026年将下降9.9%，并在2027年进一步下降8.1%，使2027年全年出货量降至6000万台以下。市场预计将在2028年恢复增长。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:15:16",
-      "text": "【Omdia：2026年第三季度美国PC出货量下滑13.6%，预计2027年将跌破6000万台】根据Omdia最新研究，不含平板电脑在内的美国PC出货量在2026年第三季度同比下降13.6%，至1530万台。尽管出货量下滑，但由于内存成本上涨推动价格走高，营收仍增长17.0%，达到190亿美元。Omdia预计，美国PC出货量2026年将下降9.9%，并在2027年进一步下降8.1%，使2027年全年出货量降至6000万台以下。市场预计将在2028年恢复增长。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:03:54",
-      "text": "【ST海王在山东投资成立健康科技公司】企查查APP显示，近日，山东海王康达健康科技有限公司成立，经营范围包含：特殊医学用途配方食品销售；婴幼儿配方乳粉及其他婴幼儿配方食品销售等。企查查股权穿透显示，该公司由ST海王间接全资持股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
