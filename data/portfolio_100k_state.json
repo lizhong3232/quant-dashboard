@@ -3,16 +3,16 @@
   "account_name": "10万元小微基金·20%高弹性复利账户",
   "initial_capital": 100000.0,
   "cash": 10915.12,
-  "portfolio_value": 80023.12,
-  "account_nav": 0.8002,
+  "portfolio_value": 79339.12,
+  "account_nav": 0.7934,
   "bench_nav": 1.0017,
   "positions": {
     "300124.SZ": {
       "name": "汇川技术",
       "shares": 700,
       "avg_cost": 57.42,
-      "last_price": 56.64,
-      "market_value": 39648.0,
+      "last_price": 56.62,
+      "market_value": 39634.0,
       "pnl": -546.0,
       "pnl_pct": -1.36,
       "highest": 57.42
@@ -21,8 +21,8 @@
       "name": "传音控股",
       "shares": 500,
       "avg_cost": 58.92,
-      "last_price": 58.92,
-      "market_value": 29460.0,
+      "last_price": 57.58,
+      "market_value": 28790.0,
       "pnl": 0.0,
       "pnl_pct": 0.0,
       "highest": 58.92
@@ -35,10 +35,10 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-14 18:11:20",
+  "last_updated": "2026-12-15 00:05:23",
   "benchmark": {
-    "last_price": 4.07,
-    "nav": 0.8817
+    "last_price": 4.065,
+    "nav": 0.8806
   },
   "nav_history": [
     {
@@ -544,6 +544,15 @@
       "account_nav": 0.8005,
       "bench_nav": 0.8817,
       "alpha": -8.12
+    },
+    {
+      "timestamp": "2026-12-15 00:05:23",
+      "date": "2026-12-15",
+      "cash": 10915.12,
+      "portfolio_value": 79339.12,
+      "account_nav": 0.7934,
+      "bench_nav": 0.8806,
+      "alpha": -8.72
     }
   ]
 }
