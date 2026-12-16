@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-12-15 18:45:16",
+  "audit_time": "2026-12-15 19:00:17",
   "total_news_scanned": 100,
   "relevant_events_found": 14,
   "black_swan_count": 0,
@@ -24,11 +24,20 @@
         "行业资讯/宏观动态"
       ]
     },
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "601088.SS": {
       "ticker": "601088.SS",
       "name": "中国神华",
       "avg_sentiment": 0.0,
-      "news_count": 2,
+      "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -36,15 +45,6 @@
     "688981.SS": {
       "ticker": "688981.SS",
       "name": "中芯国际",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600900.SS": {
-      "ticker": "600900.SS",
-      "name": "长江电力",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
@@ -62,6 +62,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 10:54:07",
+      "text": "【港股协鑫科技跌超24%，实控人被证监会立案】港股协鑫科技跌超24%，根据公告，控股股东协鑫集团及实际控制人朱共山因涉嫌信息披露违法违规，被中国证监会立案。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 10:53:07",
+      "text": "【税务数据显示：1-11月我国职工医保费收入同比增长6.9%，缴费人数稳中有升】国家税务总局最新数据显示，今年1-11月，我国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-16 10:40:04",
       "text": "【主力资金：寒武纪净卖出超8亿】截至目前，今日主力资金净流出144.61亿；净流入半导体设备、半导体设备、谷歌概念等板块，其中半导体设备板块净流入11.27亿；净流出转融券标的、融资融券、政府控股等板块，其中转融券标的板块净流出124.85亿。\n  \n个股方面，源杰科技净买入4.90亿元位居首位，天孚通信、中际旭创、双环传动主力资金净流入居前；寒武纪净卖出8.85亿元位居首位，深南电路、巨轮智能、贵州茅台净流出额居前。",
@@ -111,14 +135,14 @@
       "text": "权重股护盘，力保A股各指数平稳运行。六大行、长鑫科技、中国神华、中芯国际、中际旭创、长江电力、北方华创、药明康德集体飘红。",
       "analysis": {
         "matched_tickers": [
+          "600900.SS",
           "601088.SS",
-          "688981.SS",
-          "600900.SS"
+          "688981.SS"
         ],
         "matched_names": [
-          "中芯国际",
           "长江电力",
-          "中国神华"
+          "中国神华",
+          "中芯国际"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -143,12 +167,12 @@
       "text": "【交银国际：消费税后移改善现金流 政策利好助力板块估值修复】交银国际发布研报称，截至12月11日，中证港股通汽车产业主题指数年内跌超38%，市盈率约15.4倍，处于近三年约15%分位，市场对内需放缓、补贴退坡及价格竞争的较低预期已得到较大程度反映。尽管此次改革对车企短期盈利的直接贡献有限，但在当前低估值背景下，正面的政策信号有望带动市场情绪改善及板块估值修复。个股方面，该行认为对燃油及混动车型规模较大的吉利汽车(00175)、长城汽车(02333)的现金流影响相对正面；比亚迪(01211)、小鹏汽车(09868)及蔚来(09866)的纯电业务则维持相对税负优势。",
       "analysis": {
         "matched_tickers": [
-          "002594.SZ",
-          "601633.SS"
+          "601633.SS",
+          "002594.SZ"
         ],
         "matched_names": [
-          "长城汽车",
-          "比亚迪"
+          "比亚迪",
+          "长城汽车"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -230,34 +254,6 @@
         "sentiment_score": -0.9,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:51:45",
-      "text": "【短剧板块震荡走弱，龙版传媒跌停】短剧板块震荡走弱，龙版传媒跌停，奥雅股份跌超14%，中科金财、桂林旅游、ST欢瑞、文投控股、冰川网络等跟跌。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 09:49:38",
-      "text": "【港股煤炭股走强 中国秦发涨超7%】中国秦发(00866.HK)涨7.14%，飞尚无烟煤(01738.HK)涨4.00%，弘海高新资源(00065.HK)涨2.33%，兖矿能源(01171.HK)涨1.86%，中国神华(01088.HK)涨1.29%。",
-      "analysis": {
-        "matched_tickers": [
-          "601088.SS"
-        ],
-        "matched_names": [
-          "中国神华"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
