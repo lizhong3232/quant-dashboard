@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-15 20:00:17",
+  "audit_time": "2026-12-15 20:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 7,
+  "relevant_events_found": 8,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [
@@ -15,6 +15,15 @@
     }
   ],
   "stock_sentiment_summary": {
+    "002594.SZ": {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "000333.SZ": {
       "ticker": "000333.SZ",
       "name": "美的集团",
@@ -26,6 +35,46 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 12:13:17",
+      "text": "【上海迪士尼度假区第三家主题酒店正式开业】今天（2026年12月16日），上海迪士尼星愿酒店正式迎接首批宾客。12月15日晚，上海迪士尼度假区以星光仪式庆祝上海迪士尼星愿酒店开幕。（澎湃）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 12:10:33",
+      "text": "【泰禾集团新增终本案件，未履行金额超19亿元】天眼查法律诉讼信息显示，近日，泰禾集团股份有限公司新增1条终本案件信息，案号为（2026）粤03执2516号，执行法院为广东省深圳市中级人民法院，执行标的约19.27亿元，未履行金额约19.29亿元，终本日期为12月12日。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "涉诉法律风险",
+        "sentiment_score": -0.35,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 12:01:02",
+      "text": "【港股午评：恒生指数跌0.83%，恒生科技指数跌1.05%】携程集团-S跌3.18%，百威亚太跌3.30%，蔚来-SW跌4.03%，吉利汽车跌4.06%，理想汽车-W跌4.19%，比亚迪股份跌4.64%，云知声跌4.90%。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
     {
       "timestamp": "2026-12-16 11:48:36",
       "text": "【美债市场出现1,600万美元期权买盘 押注10年期收益率将下探4.7%】交易员加大押注力度，认为美债年底将会上涨，并推动10年期收益率回落至今年夏季以来最低水平。随着通胀担忧加剧，10年期美债收益率此后曾一度飙升至5%以上。周一，美债市场出现一笔1,600万美元的期权押注，延续了过去几周期权买盘激增的势头。交易员押注10年期美债收益率将跌破4.7%，回落至8月份以来最低水平。期权市场的买盘活动押注美债市场将迎来更大涨势，投资者在对冲美联储抗击高于目标水平的通胀可能拖累经济增长的风险。如果经济增长受到抑制，美联储可能在一轮加息后不久便转向降息，从而推动债券收益率下行。美联储上周加息25个基点，并暗示明年至少还将加息两次。随着新资金涌入看涨期权，近期未平仓合约数量大幅增加。这些期权会在10年期美债收益率跌破4.7%时获利，该水平比当前收益率低约15个基点。期权买盘主要集中在明年1月、2月和3月到期的合约，其中行权价为108.00的合约最受欢迎。周一交易员斥资1600万美元买入这一行权价的期权合约，该合约将在美联储1月27日公布利率决议前的那个周五到期。另一笔交易似乎也押注收益率跌至相同水平，但相关合约将于今年年底到期。周二公布的未平仓合约数据显示，这两笔交易均为新建仓位，而非对现有仓位的调整。",
@@ -88,30 +137,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:54:07",
-      "text": "【港股协鑫科技跌超24%，实控人被证监会立案】港股协鑫科技跌超24%，根据公告，控股股东协鑫集团及实际控制人朱共山因涉嫌信息披露违法违规，被中国证监会立案。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "监管调查立案",
-        "sentiment_score": -1.0,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 10:53:07",
-      "text": "【税务数据显示：1-11月我国职工医保费收入同比增长6.9%，缴费人数稳中有升】国家税务总局最新数据显示，今年1-11月，我国职工基本医疗保险缴费收入2.22万亿元，同比增长6.9%；职工缴费人数达2.75亿人，同比增长1.6%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
