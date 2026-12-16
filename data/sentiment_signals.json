@@ -1,19 +1,10 @@
 {
-  "audit_time": "2026-12-15 22:45:17",
+  "audit_time": "2026-12-15 23:00:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 18,
+  "relevant_events_found": 21,
   "black_swan_count": 0,
   "black_swan_alerts": [],
-  "positive_catalysts": [
-    {
-      "ticker": "600030.SS",
-      "name": "中信证券",
-      "event": "重大业绩预增",
-      "score": 0.95,
-      "news": "【中信证券：纺织服装板块部分优质个股股息率相较传统红利资产仍具备吸引力】中信证券指出，纺服板块受需求与库存周期波动、市值与成交量因素相对较小等因素影响，长期受市场忽视，但近期板块涨幅表现亮眼。中信证券",
-      "time": "2026-12-16 13:50:12"
-    }
-  ],
+  "positive_catalysts": [],
   "stock_sentiment_summary": {
     "601633.SS": {
       "ticker": "601633.SS",
@@ -23,27 +14,93 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "688981.SS": {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600030.SS": {
-      "ticker": "600030.SS",
-      "name": "中信证券",
-      "avg_sentiment": 0.95,
-      "news_count": 1,
-      "latest_events": [
-        "重大业绩预增"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-16 14:59:34",
+      "text": "【小摩维持辉瑞“中性”评级：2027年业绩指引勉强过关 但2028年毛利率恐缩水200个基点】摩根大通在最新研报中指出，辉瑞周二给出的2027年业绩指引总体符合其预期(尽管略低于华尔街市场一致预期)，但公司对2028年专利到期及毛利率变化的评论意味着，市场一致预期存在下行空间。具体而言，辉瑞预计2028年毛利率将下降“几个百分点”，而市场一致预期反映的同比毛利率基本持平。因此，摩根大通目前预计辉瑞2028年和2029年的每股收益(EPS)将处于2美元出头的较低水平，而此前市场一致预期分别为2.43美元和2.24美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:58:51",
+      "text": "【华安基金许瀚天：2027年AI将进入较强的应用通胀周期】在2027年华安基金投资策略会上，华安基金基金经理许瀚天表示，2027年AI将进入较强的应用通胀周期，应用需求和推理调用量将在各行各业持续扩张，产业正处在从训练向推理切换的关键阶段。市场担心海外大模型ARR放缓，会影响行情的持续性，但一代模型对应一代应用，只要模型保持高速迭代，就会持续为更好的应用打下技术基础。头部模型的发布节奏、质量和推理调用量的持续增长，是检验这一前提最直接的信号。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:56:52",
+      "text": "【日本股市连续第二日下跌】尽管科技股反弹，但日本股市连续第二日收跌。美国通胀显现粘性的信号引发市场担忧，美联储进一步加息或拖累经济增长。东京时间收盘时，东证指数下跌1%，报3748.34点。日经指数下跌0.3%，报58033.11点。丰田汽车对东证指数下跌拖累最大，该股下跌3.2%。指数成分股共1667只，其中375只上涨，1255只下跌，37只持平。东洋证券策略师大冢隆太表示，受海外市场行情带动，日本股市出现回升，空头回补进一步助推上涨动能。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:55:30",
+      "text": "【铜价跌至一年来新低】今年9月，铜价一度逼近每吨15000美元，此后持续回落。在12月15日的盘中交易阶段，伦敦金属交易所期铜价格一度下跌1.4%，至每吨11490美元，创一年来新低。 推动铜价回落的因素，首先是市场对AI资本开支能否持续高增长的疑虑。比如，美国半导体研究机构SemiAnalysis在近期就连续下调了未来数年的AI算力需求和相关资本开支预测。美国货币政策也是铜价面临的另一重压力，因为铜以美元计价，美元走强会抬高非美买家的采购成本，也可能抑制市场需求。而在上周美联储如期加息25个基点后，市场仍有不少声音认为，当前利率水平不足以有效遏制通胀，预计明年还将加息两到三次。进一步加息的预期支撑美元走强，美元指数15日触及21个月高点，年内累计涨幅接近8%。 对于铜价的未来走势，分析师表示，短期来看，利率上行预期和美元走强可能继续给铜价带来压力；但在中长期阶段，电网升级、数据中心建设仍将支撑铜需求。（央视财经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:54:08",
+      "text": "【北大医药瑞舒伐他汀依折麦布片（I）获批上市】近日，北大医药收到国家药品监督管理局核准签发的瑞舒伐他汀依折麦布片（I）《药品注册证书》，标志着这款将两种经典降脂药合为一片的复方制剂正式获批上市。瑞舒伐他汀依折麦布片（I）是由瑞舒伐他汀钙和依折麦布组成的复方制剂，主要用于高胆固醇血症、纯合子型家族性高胆固醇血症（HoFH）的治疗。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:50:27",
+      "text": "【满洲里公路口岸出入境货运车辆突破31万辆 创近5年新高】据满洲里出入境边防检查站统计，截至12月15日，今年满洲里公路口岸出入境货运车辆累计突破31万辆，同比增长31.7%，通行数量创近5年新高。（央视新闻）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-16 14:49:06",
+      "text": "【IMO净零排放框架再度延后：船用清洁燃料需求承压 LNG受益】国际海事组织(IMO)再度推迟净零排放框架，削弱了低碳船用燃料（尤其是绿氨和甲醇）的需求前景。液化天然气(LNG)在短期内仍保持商业优势。全球标准的缺失给船东和清洁燃料生产商带来不确定性，可能导致投资延迟，并延长对化石燃料的依赖。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-16 14:37:39",
       "text": "【光大期货：PPI数据降低通胀预期，黄金低位拉锯】通胀预期降温，隔夜伦敦现货贵金属震荡走高，同时美元指数冲高回落。11月能源价格出现明显下滑，导致PPI环比同比数据均出现回落，通胀担忧阶段性缓解，另外剔除食品和能源后的核心PPI环比上涨0.4%，高于市场预期的0.2%，显示核心价格压力仍具韧性。纽约联储主席威廉姆斯表示，明年进一步适度收紧政策可能合适。美元与美债收益率高位运行，仍构成持有成本压制，但衰退担忧和股市回调仍是关注重心。短期震荡偏弱思路对待，后续关注美联储官员讲话和本周海外央行议息决议。宏观方面，美国11月生产者价格指数（PPI）同比增长5.7%，预估为5.9%，前值为6.5%。美国11月PPI环比下降0.1%，符合市场预期。剔除食品、能源和贸易服务后的核心PPI环比上涨0.4%，同比上涨4.9%。分项来看，最终需求商品价格环比下降1.4%，其中能源价格下降6.8%；最终需求服务价格上涨0.5%。本周欧央行和日本央行召开议息决议，市场预期其跟随美联储加息，市场主流预期两家央行本次加息25bp，重点看会后指引，是暗示本轮加息接近尾声，还是保留进一步加息空间，将影响欧元、日元、美债比价，间接传导金价走势。同时关注美国零售销售、周度初请失业金等数据，当前黄金处于通胀韧性与利率预期博弈窗口，盘面波动加剧。（光大期货）",
@@ -138,98 +195,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:21:20",
-      "text": "印度11月原油进口量同比下降7.5%，至1960万吨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:18:55",
-      "text": "【安联报告：去年中国家庭净金融资产增长15.3%，增速居全球首位】12月15日，安联在上海发布的《2026年安联全球财富报告》（下称《报告》）中文版显示，2025年，全球私人家庭金融资产总额同比增长8.6%至268.4万亿欧元，创历史新高。其中，中国家庭金融资产总额同比增长11.1%至39.6万亿欧元，净金融资产同比增长15.3%，增速居全球首位。《报告》显示，自2019年以来，中国实际金融资产增长70%。过去20年，中国人均实际财富年复合增速11.9%。（澎湃）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:16:17",
-      "text": "意法半导体（STMicroelectronics N.V.）已向亚马逊网络服务（AWS）发行认股权证，用于收购最多1360万股ST普通股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:15:52",
-      "text": "意法半导体（STMicroelectronics）将为AI数据中心云光互连供应激光产品。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:15:45",
-      "text": "意法半导体（STMicroelectronics N.V.）：涵盖为数据中心运营设计的云光互连激光产品供应。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:12:31",
-      "text": "【长城汽车在深圳、广州成立汽车销售服务公司】企查查APP显示，近日，魏智选（深圳）汽车销售服务有限公司、全极智选（广州）汽车销售服务有限公司成立，法定代表人同为谭健，经营范围均包含：小微型客车租赁经营服务；汽车销售；插电式混合动力专用发动机销售等。企查查股权穿透显示，二者皆由长城汽车间接全资持股。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS"
-        ],
-        "matched_names": [
-          "长城汽车"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-16 14:10:03",
-      "text": "【主力资金：政府控股板块净流出超95亿】截至目前，今日主力资金净流出18.68亿；净流入5G、光通信、CPO概念等板块，其中5G板块净流入96.37亿；净流出政府控股、国企改革、标普道琼斯中国等板块，其中政府控股板块净流出95.79亿。\n  \n个股方面，中际旭创净买入14.97亿元位居首位，天孚通信、新易盛、源杰科技主力资金净流入居前；寒武纪净卖出10.00亿元位居首位，常山北明、中芯国际、盛合晶微净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "688981.SS"
-        ],
-        "matched_names": [
-          "中芯国际"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
