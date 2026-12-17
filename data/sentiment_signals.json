@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-16 20:15:18",
+  "audit_time": "2026-12-16 20:30:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,54 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 12:27:04",
+      "text": "澳新银行将马来西亚2027年GDP增长预期上调至5.1%，理由是科技繁荣。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 12:18:00",
+      "text": "【澳新银行：因AI热潮将韩国2027年GDP增长预测上调至4%】澳新银行（ANZ）东南亚及印度首席经济学家桑杰·马图尔（Sanjay Mathur）在周四的一份报告中写道，随着持续的半导体需求支撑投资以及家庭消费走强，韩国经济扩张预计在2027年将进一步扩大。经济增长：将2026年GDP增长预测上调至3.9%，2027年增长预测上调至4%。消费前景：预计家庭消费将走强，主要受低失业率、工资上涨、半导体行业工人奖金增加，以及潜在福利支付增加的支撑。货币政策：预计韩国央行将在2027年第一季度再加息25个基点，将政策利率上调至3.5%。鉴于2028年之前经济增长都将高于潜在水平，降息空间十分有限。通胀预期：预计2027年整体通胀率和核心通胀率平均为2.4%，高于韩国央行2%的目标。经常账户：预计2027年经常账户盈余将占GDP的13.6%，较2026年预估的20.4%有所收窄，但仍远高于其历史平均水平。汇率走势：预计2027年韩元表现将优于其他亚洲货币，年底汇率有望达到1美元兑1280韩元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 12:15:58",
+      "text": "澳新银行：预计韩国央行将在2027年第一季度再加息25个基点，将政策利率上调至3.5%。鉴于2028年之前经济增长都将高于潜在水平，宽松空间有限。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 12:15:19",
+      "text": "澳新银行：因AI热潮将韩国2027年GDP增长预期上调至4%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-17 12:14:10",
       "text": "【Omdia：2026年全球半导体收入预计将达1.9万亿美元】根据Omdia的最新研究，2026年全球半导体收入预计将达到1.9万亿美元。2026年第三季度，市场创下另一个历史新高，环比增长近19%，达到5212亿美元。",
@@ -112,30 +160,6 @@
     {
       "timestamp": "2026-12-17 10:55:34",
       "text": "【国家铁路局：1-11月全国铁路完成旅客发送量44.97亿人，同比增长5.1%】国家铁路局12月17日消息，1-11月份，全国铁路完成旅客发送量44.97亿人，同比增长5.1%；完成旅客周转量15716.10亿人公里，同比增长2.2%。11月份，全国铁路完成旅客发送量3.62亿人，同比增长9.3%；完成旅客周转量1150.50亿人公里，同比增长9.5%。1-11月份，全国铁路完成货物发送量48.71亿吨，同比增长0.9%；完成货物周转量35436.30亿吨公里，同比增长5.3%。11月份，全国铁路完成货物发送量4.60亿吨，同比基本持平；完成货物周转量3451.49亿吨公里，同比增长1.8%。1-11月份，全国铁路固定资产投资完成7550亿元，同比增长0.2%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:47:31",
-      "text": "【前思科CEO警告：未来五年内恐将有半数AI企业倒下】前思科 CEO 约翰 · 钱伯斯近日在《Sozzi Unleashed》节目中警告，并非所有企业都能借着 AI 热潮水涨船高。未来五年，投身 AI 的企业中，可能有多达一半会失败。钱伯斯认为，从初创公司到美股“七巨头”，整个行业都难免遭受重创。这一轮 AI 热潮的发展速度约为当年互联网热潮的 5 倍，留给企业犯错的余地极小。钱伯斯提出，AI 热潮降温后的后果值得担心。“如果 AI 不再增长，经济增速会比人们预想的更快回落。”",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:41:19",
-      "text": "【预计陕西电网最大负荷同比增长超6.09% 迎峰度冬期间陕西电力供需平衡】据陕西日报，12月15日，据国网陕西电力消息：受厄尔尼诺影响，预计今冬陕西整体气温偏高，冷暖起伏大，降水北多南少。预计陕西电网全网最大负荷4300万千瓦，同比增长6.09%。若出现大范围极端寒潮天气，取暖负荷可能推高尖峰负荷至4350万千瓦。综合研判分析，迎峰度冬期间陕西电力供需平衡。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
