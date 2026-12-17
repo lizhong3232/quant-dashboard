@@ -1,23 +1,23 @@
 {
-  "audit_time": "2026-12-16 19:00:17",
+  "audit_time": "2026-12-16 19:15:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 7,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
-    "600900.SS": {
-      "ticker": "600900.SS",
-      "name": "长江电力",
+    "601138.SS": {
+      "ticker": "601138.SS",
+      "name": "工业富联",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     },
-    "601138.SS": {
-      "ticker": "601138.SS",
-      "name": "工业富联",
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
@@ -85,8 +85,8 @@
       "text": "【主力资金：瑞芯微净买入超12亿】截至目前，今日主力资金净流入45.52亿；净流入TMT、5G、IDC概念（数据中心）等板块，其中TMT板块净流入91.94亿；净流出大盘均衡、破净股、陆股通活跃等板块，其中大盘均衡板块净流出26.97亿。\n  \n个股方面，瑞芯微净买入12.90亿元位居首位，东山精密、中际旭创、工业富联主力资金净流入居前；工商银行净卖出4.44亿元位居首位，农业银行、中芯国际、长江电力净流出额居前。",
       "analysis": {
         "matched_tickers": [
-          "600900.SS",
           "601138.SS",
+          "600900.SS",
           "688981.SS"
         ],
         "matched_names": [
@@ -138,30 +138,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:09:25",
-      "text": "【美国ITC正式对手持三维绘图设备启动337调查】12月15日，美国国际贸易委员会（ITC）投票决定对特定手持三维（“3D”）绘图设备启动337调查。2026年11月6日，美国WobbleWorks, Inc. of New York, New York向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款，请求美国ITC发布有限排除令、禁止令。中国广东广州杰迩电子科技有限公司、美国myFirst USA Inc., City of Industry, California、新加坡myFirst Tech Asia Pte. Ltd., Singapore为列名被告。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "监管调查立案",
-        "sentiment_score": -1.0,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:05:09",
-      "text": "【海南自贸港封关一周年 三项核心政策推动产业消费双升温】海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。截至今年11月，“零关税”、加工增值免关税、离岛免税三大政策协同发力。一边为实体企业减负强链，推动产业链集群培育，一边持续激活国际旅游消费动能。据海口海关统计，海南自贸港封关一年来，截至今年11月，“零关税”政策覆盖企业不断扩容。全岛“零关税”政策实际享惠企业127家，同比增长38.04%，进口货值50亿元，免税约8.55亿元，有效降低企业成本，促进实体产业发展。从“零关税”货物结构上看，封关后以“零关税”原料、辅料类货物进口增长明显，说明“零关税”政策逐渐融入海南产业链，形成可持续释放红利的态势。（央视新闻）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
