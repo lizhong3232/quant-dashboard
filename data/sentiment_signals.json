@@ -1,22 +1,110 @@
 {
-  "audit_time": "2026-12-16 20:45:18",
+  "audit_time": "2026-12-16 22:00:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
-    "300750.SZ": {
-      "ticker": "300750.SZ",
-      "name": "宁德时代",
-      "avg_sentiment": 0.0,
-      "news_count": 2,
+    "600690.SS": {
+      "ticker": "600690.SS",
+      "name": "海尔智家",
+      "avg_sentiment": 0.4,
+      "news_count": 1,
       "latest_events": [
-        "行业资讯/宏观动态"
+        "温和经营利好"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 13:56:23",
+      "text": "【印尼2026年1-10月天然橡胶出口到中国同比下降55%】2026年前10个月，印尼出口天然橡胶（不含复合橡胶）合计为109万吨，同比降20%。其中，标胶合计出口106.4万吨，同比降20%；烟片胶出口2.5万吨，同比降14%；乳胶出口0.04万吨，同比持平。1-10月，出口到中国天然橡胶合计为12.1万吨，同比降55%；混合胶出口到中国合计为6.3万吨，同比降7%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 13:22:02",
+      "text": "【质量策略工具迎资金布局，质量主动ETF华夏（581030）获净申购】12月17日，质量主动ETF华夏（581030）交投活跃，截至发稿成交额1亿元，流动性位居主动ETF第一名。昨日获614万元净申购，受到资金持续关注。产品策略上，该基金以改造后的PB-ROE框架为核心，叠加资本周期视角筛选标的，甄别可持续、无水分的盈利质量，锚定具备内生价值创造能力的企业，业绩比较基准为中证800质量指数，在风险可控前提下力争获取超额收益。特色优势方面，它融合主动选股与ETF交易优势，兼顾基金经理深度基本面研判和场内高效交易、申赎便利的特点，填补被动指数与普通主动基金之间的配置空白，适配长线资金布局质量风格的需求经济参考报。市场基本面看，国内经济保持韧性，优质上市公司盈利、现金流修复态势延续，质量类标的业绩兑现能力凸显。政策层面，资本市场稳增长、提质增效相关举措持续落地，引导资金重视企业长期盈利质量。消息面上，机构配置思路逐步向盈利确定性倾斜，质量赛道关注度抬升。估值维度，当前A股优质企业整体估值处于偏低区间，估值修复空间可期。机构观点认为，在市场波动环境中，高质量标的防御属性更强，质量主动ETF华夏（581030）为投资者提供一键布局优质个股的高效工具，适合作为底仓配置品种。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 13:11:58",
+      "text": "【大摩：下调海尔智家收入及盈利预测，维持“与大市同步”评级】摩根士丹利发表报告指，因应需求疲弱及原材料成本逆风，将海尔智家2026年收入预测下调5%、盈利预测下调8%。该行预计2026年第四季收入同比增长5%，建基于较低比较基数及美国市场份额提升，因此预计2026年销售同比跌3%。毛利率压力持续，但业务单位整合后的营运效率有助部分抵销。该行将2027年及2028年收入预测各下调7%，纯利分别下调12%及11%，主要因2026年预测基数下调。该行维持海尔智家A股目标价23元及“与大市同步”评级。",
+      "analysis": {
+        "matched_tickers": [
+          "600690.SS"
+        ],
+        "matched_names": [
+          "海尔智家"
+        ],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 13:07:34",
+      "text": "韩国SK海力士：推出新一代高带宽内存(HBM) STCO平台，实现器件层面与AI系统的衔接。集成STCO平台将设备级物理特性与16层堆叠高带宽内存（HBM）及大语言模型（LLM）服务系统相连接。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 13:04:33",
+      "text": "SK海力士：集成STCO平台将设备级物理特性与16层堆叠高带宽内存（HBM）及大语言模型（LLM）服务系统相连接。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 13:03:55",
+      "text": "SK海力士：推出下一代高带宽存储（HBM）STCO平台，将设备与人工智能系统连接起来。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 12:52:25",
+      "text": "【三星：2030年AI推理KV Cache需求或将超越全球DRAM与NAND总产量】12月16日，三星电子存储事业部商品企划团队负责人崔长锡（常务）于AISFC 2026上表示，随着AI处理长文档和长对话的能力不断增强，用于存储历史计算结果的空间需求正呈现指数级增长，AI推理所必需的“键值缓存（KV Cache）的容量需求将以每年2.5倍的速度激增。三星电子预测，到2030年，KV Cache容量需求可能会超过当前全球DRAM和NAND闪存的总产量。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-17 12:39:42",
       "text": "【固态电池迎突破 年复合增速超46% 高成长潜力股出炉】固态电池产业近期迎来密集催化。12月10日，固态锂电池和电池组安全技术规范国家标准启动会在北京召开，围绕工信部归口的《固态锂离子电池和电池组安全技术规范》征求意见稿的大致框架展开讨论完善。同日，《聚合物基固态电池电化学性能测试方法》三稿发布征求意见。财信证券指出，全固态电池处于中试到预量产突破的阶段，2027年有望小批量装车。固态电池在新能源汽车、航空飞行器、消费电子等领域均有很大的应用潜力，全固态电池处于中试到预量产突破的阶段，2027年有望看到全固态电池小批量装车。建议重点关注硫化物固态电解质、卤化物固态电解质、固态电池前段设备、硅基负极、高镍正极环节。固态电池将进入快速增长期。中商产业研究院数据显示，2026年、2027年、2028年固态电池出货量分别达到14GWh、18GWh、30GWh，年复合增速超46%。据证券时报·数据宝统计，有23只固态电池概念股机构一致预测2027年、2028年净利润增速均超20%，德福科技、容百科技、诺德股份等未来两年净利润增速预期均超30%。",
@@ -44,134 +132,6 @@
     {
       "timestamp": "2026-12-17 12:27:04",
       "text": "澳新银行将马来西亚2027年GDP增长预期上调至5.1%，理由是科技繁荣。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 12:18:00",
-      "text": "【澳新银行：因AI热潮将韩国2027年GDP增长预测上调至4%】澳新银行（ANZ）东南亚及印度首席经济学家桑杰·马图尔（Sanjay Mathur）在周四的一份报告中写道，随着持续的半导体需求支撑投资以及家庭消费走强，韩国经济扩张预计在2027年将进一步扩大。经济增长：将2026年GDP增长预测上调至3.9%，2027年增长预测上调至4%。消费前景：预计家庭消费将走强，主要受低失业率、工资上涨、半导体行业工人奖金增加，以及潜在福利支付增加的支撑。货币政策：预计韩国央行将在2027年第一季度再加息25个基点，将政策利率上调至3.5%。鉴于2028年之前经济增长都将高于潜在水平，降息空间十分有限。通胀预期：预计2027年整体通胀率和核心通胀率平均为2.4%，高于韩国央行2%的目标。经常账户：预计2027年经常账户盈余将占GDP的13.6%，较2026年预估的20.4%有所收窄，但仍远高于其历史平均水平。汇率走势：预计2027年韩元表现将优于其他亚洲货币，年底汇率有望达到1美元兑1280韩元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 12:15:58",
-      "text": "澳新银行：预计韩国央行将在2027年第一季度再加息25个基点，将政策利率上调至3.5%。鉴于2028年之前经济增长都将高于潜在水平，宽松空间有限。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 12:15:19",
-      "text": "澳新银行：因AI热潮将韩国2027年GDP增长预期上调至4%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 12:14:10",
-      "text": "【Omdia：2026年全球半导体收入预计将达1.9万亿美元】根据Omdia的最新研究，2026年全球半导体收入预计将达到1.9万亿美元。2026年第三季度，市场创下另一个历史新高，环比增长近19%，达到5212亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 12:01:48",
-      "text": "【调查：韩国上调2028年GDP增长预期】根据媒体调查，韩国经济预计在 2026 年增长 3.7%，高于上个月的 3.6%。2027年第一季度GDP同比增长预期从3%上调至3.3%。2027年第二季度GDP同比增长预期从3.2%上调至3.5%。2027年GDP增长预测从2.7%上调至2.9%（同比）。2028年GDP增长预测从2.2%上调至2.4%（同比）。2027年CPI同比增速预期从2.2%上调至2.3%；2028年CPI同比增速预期维持在2%不变。预计韩国央行下季度将政策利率上调25个基点至3.5%。该调查于12月9日至12月16日进行。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 11:50:42",
-      "text": "星展集团研究：将宁德时代A股目标价从438.00元下调至282.00元。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 11:50:20",
-      "text": "星展集团研究：将宁德时代H股目标价从695.00港元下调至395.00港元。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 11:40:09",
-      "text": "【小鹏汽车成被执行人，执行标的超565万元】企查查APP显示，近日，小鹏汽车关联的广州橙行智动汽车科技有限公司及其全资子公司小鹏汽车华中（武汉）有限公司名下新增被执行人信息，执行标的565万余元，执行法院为湖北省武汉市武汉经济技术开发区人民法院。广州橙行智动汽车科技有限公司成立于2015年1月，法定代表人何小鹏，注册资本约32.67亿元，经营范围包含汽车销售、车零配件批发、汽车零配件零售、普通机械设备安装服务等，由广东小鹏汽车科技集团有限公司、广东小鹏汽车产业控股有限公司共同持股。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "流动性与债务违约",
-        "sentiment_score": -0.9,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 11:26:08",
-      "text": "【日本2026财年税收收入预计将首次超过90万亿日元】据消息人士称，预计日本政府2026财年的税收收入将超过90万亿日元。根据即将出台的第二份补充预算的估算，税收收入将首次突破90万亿日元，主要得益于企业税收入的增长以及其他因素。此前的最高纪录是2025财年的约84万亿日元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 11:22:41",
-      "text": "【封关一年来海南跨境收支规模超1200亿美元】中国人民银行海南省分行副行长郭凯在17日举行的“海南自由贸易港封关一年”专场新闻发布会上介绍，封关一年来，海南省跨境收支规模超过1200亿美元、同比增长超过20%；海南全省多功能自由贸易账户（EF账户）发生业务量超7000亿元人民币；海南累计发生跨境贸易投资高水平开放试点业务195.8亿美元，有力地促进了贸易投资自由化便利化。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
