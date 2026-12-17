@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-16 20:00:19",
+  "audit_time": "2026-12-16 20:15:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -14,36 +14,33 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "600900.SS": {
-      "ticker": "600900.SS",
-      "name": "长江电力",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "688981.SS": {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "601138.SS": {
-      "ticker": "601138.SS",
-      "name": "工业富联",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 12:14:10",
+      "text": "【Omdia：2026年全球半导体收入预计将达1.9万亿美元】根据Omdia的最新研究，2026年全球半导体收入预计将达到1.9万亿美元。2026年第三季度，市场创下另一个历史新高，环比增长近19%，达到5212亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 12:01:48",
+      "text": "【调查：韩国上调2028年GDP增长预期】根据媒体调查，韩国经济预计在 2026 年增长 3.7%，高于上个月的 3.6%。2027年第一季度GDP同比增长预期从3%上调至3.3%。2027年第二季度GDP同比增长预期从3.2%上调至3.5%。2027年GDP增长预测从2.7%上调至2.9%（同比）。2028年GDP增长预测从2.2%上调至2.4%（同比）。2027年CPI同比增速预期从2.2%上调至2.3%；2028年CPI同比增速预期维持在2%不变。预计韩国央行下季度将政策利率上调25个基点至3.5%。该调查于12月9日至12月16日进行。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-17 11:50:42",
       "text": "星展集团研究：将宁德时代A股目标价从438.00元下调至282.00元。",
@@ -146,26 +143,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:40:03",
-      "text": "【主力资金：瑞芯微净买入超12亿】截至目前，今日主力资金净流入45.52亿；净流入TMT、5G、IDC概念（数据中心）等板块，其中TMT板块净流入91.94亿；净流出大盘均衡、破净股、陆股通活跃等板块，其中大盘均衡板块净流出26.97亿。\n  \n个股方面，瑞芯微净买入12.90亿元位居首位，东山精密、中际旭创、工业富联主力资金净流入居前；工商银行净卖出4.44亿元位居首位，农业银行、中芯国际、长江电力净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "600900.SS",
-          "688981.SS",
-          "601138.SS"
-        ],
-        "matched_names": [
-          "中芯国际",
-          "工业富联",
-          "长江电力"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
