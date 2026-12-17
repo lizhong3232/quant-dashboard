@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-12-16 19:30:18",
+  "audit_time": "2026-12-16 19:45:18",
   "total_news_scanned": 100,
   "relevant_events_found": 8,
   "black_swan_count": 0,
@@ -15,15 +15,6 @@
         "行业资讯/宏观动态"
       ]
     },
-    "600900.SS": {
-      "ticker": "600900.SS",
-      "name": "长江电力",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
     "601138.SS": {
       "ticker": "601138.SS",
       "name": "工业富联",
@@ -33,9 +24,9 @@
         "行业资讯/宏观动态"
       ]
     },
-    "300750.SZ": {
-      "ticker": "300750.SZ",
-      "name": "宁德时代",
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
@@ -44,6 +35,18 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 11:40:09",
+      "text": "【小鹏汽车成被执行人，执行标的超565万元】企查查APP显示，近日，小鹏汽车关联的广州橙行智动汽车科技有限公司及其全资子公司小鹏汽车华中（武汉）有限公司名下新增被执行人信息，执行标的565万余元，执行法院为湖北省武汉市武汉经济技术开发区人民法院。广州橙行智动汽车科技有限公司成立于2015年1月，法定代表人何小鹏，注册资本约32.67亿元，经营范围包含汽车销售、车零配件批发、汽车零配件零售、普通机械设备安装服务等，由广东小鹏汽车科技集团有限公司、广东小鹏汽车产业控股有限公司共同持股。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-17 11:26:08",
       "text": "【日本2026财年税收收入预计将首次超过90万亿日元】据消息人士称，预计日本政府2026财年的税收收入将超过90万亿日元。根据即将出台的第二份补充预算的估算，税收收入将首次突破90万亿日元，主要得益于企业税收入的增长以及其他因素。此前的最高纪录是2025财年的约84万亿日元。",
@@ -110,13 +113,13 @@
       "analysis": {
         "matched_tickers": [
           "688981.SS",
-          "600900.SS",
-          "601138.SS"
+          "601138.SS",
+          "600900.SS"
         ],
         "matched_names": [
-          "中芯国际",
           "工业富联",
-          "长江电力"
+          "长江电力",
+          "中芯国际"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -134,22 +137,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:26:40",
-      "text": "【钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目】据钠创新能源消息，近日，钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
