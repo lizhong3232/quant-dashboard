@@ -1,11 +1,29 @@
 {
-  "audit_time": "2026-12-16 19:45:18",
+  "audit_time": "2026-12-16 20:00:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 8,
+  "relevant_events_found": 9,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "688981.SS": {
       "ticker": "688981.SS",
       "name": "中芯国际",
@@ -23,18 +41,41 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "600900.SS": {
-      "ticker": "600900.SS",
-      "name": "长江电力",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 11:50:42",
+      "text": "星展集团研究：将宁德时代A股目标价从438.00元下调至282.00元。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 11:50:20",
+      "text": "星展集团研究：将宁德时代H股目标价从695.00港元下调至395.00港元。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
     {
       "timestamp": "2026-12-17 11:40:09",
       "text": "【小鹏汽车成被执行人，执行标的超565万元】企查查APP显示，近日，小鹏汽车关联的广州橙行智动汽车科技有限公司及其全资子公司小鹏汽车华中（武汉）有限公司名下新增被执行人信息，执行标的565万余元，执行法院为湖北省武汉市武汉经济技术开发区人民法院。广州橙行智动汽车科技有限公司成立于2015年1月，法定代表人何小鹏，注册资本约32.67亿元，经营范围包含汽车销售、车零配件批发、汽车零配件零售、普通机械设备安装服务等，由广东小鹏汽车科技集团有限公司、广东小鹏汽车产业控股有限公司共同持股。",
@@ -112,31 +153,19 @@
       "text": "【主力资金：瑞芯微净买入超12亿】截至目前，今日主力资金净流入45.52亿；净流入TMT、5G、IDC概念（数据中心）等板块，其中TMT板块净流入91.94亿；净流出大盘均衡、破净股、陆股通活跃等板块，其中大盘均衡板块净流出26.97亿。\n  \n个股方面，瑞芯微净买入12.90亿元位居首位，东山精密、中际旭创、工业富联主力资金净流入居前；工商银行净卖出4.44亿元位居首位，农业银行、中芯国际、长江电力净流出额居前。",
       "analysis": {
         "matched_tickers": [
+          "600900.SS",
           "688981.SS",
-          "601138.SS",
-          "600900.SS"
+          "601138.SS"
         ],
         "matched_names": [
+          "中芯国际",
           "工业富联",
-          "长江电力",
-          "中芯国际"
+          "长江电力"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 10:32:23",
-      "text": "【海南自贸港发布封关一年“成绩单”】从17日举行的“海南自由贸易港封关一年”专场新闻发布会上获悉，海南自贸港自2025年12月18日全岛封关运作一年来，政策扎实落地，改革红利持续释放。封关以来截至11月30日，“零关税”综合享惠货值为386.4亿元、同比增长34.2%；“零关税”综合受惠面达到78.9%；加工增值免关税政策多产业格局初步形成，内销货值10.3亿元、减免关税6136.4万元，涵盖食品加工、医疗药械、珠宝加工等多个领域；海南进出境旅客总计272.2万人次、同比增长19.8%；海南新增企业、新增外资企业同比分别增长46.4%、22.3%。（新华社）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
