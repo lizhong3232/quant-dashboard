@@ -1,11 +1,38 @@
 {
-  "audit_time": "2026-12-16 18:30:19",
+  "audit_time": "2026-12-16 18:45:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 10,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "688981.SS": {
+      "ticker": "688981.SS",
+      "name": "中芯国际",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "601138.SS": {
+      "ticker": "601138.SS",
+      "name": "工业富联",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "300750.SZ": {
       "ticker": "300750.SZ",
       "name": "宁德时代",
@@ -23,18 +50,53 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "002463.SZ": {
-      "ticker": "002463.SZ",
-      "name": "沪电股份",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 10:41:19",
+      "text": "【预计陕西电网最大负荷同比增长超6.09% 迎峰度冬期间陕西电力供需平衡】据陕西日报，12月15日，据国网陕西电力消息：受厄尔尼诺影响，预计今冬陕西整体气温偏高，冷暖起伏大，降水北多南少。预计陕西电网全网最大负荷4300万千瓦，同比增长6.09%。若出现大范围极端寒潮天气，取暖负荷可能推高尖峰负荷至4350万千瓦。综合研判分析，迎峰度冬期间陕西电力供需平衡。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 10:40:03",
+      "text": "【主力资金：瑞芯微净买入超12亿】截至目前，今日主力资金净流入45.52亿；净流入TMT、5G、IDC概念（数据中心）等板块，其中TMT板块净流入91.94亿；净流出大盘均衡、破净股、陆股通活跃等板块，其中大盘均衡板块净流出26.97亿。\n  \n个股方面，瑞芯微净买入12.90亿元位居首位，东山精密、中际旭创、工业富联主力资金净流入居前；工商银行净卖出4.44亿元位居首位，农业银行、中芯国际、长江电力净流出额居前。",
+      "analysis": {
+        "matched_tickers": [
+          "688981.SS",
+          "601138.SS",
+          "600900.SS"
+        ],
+        "matched_names": [
+          "长江电力",
+          "工业富联",
+          "中芯国际"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 10:32:23",
+      "text": "【海南自贸港发布封关一年“成绩单”】从17日举行的“海南自由贸易港封关一年”专场新闻发布会上获悉，海南自贸港自2025年12月18日全岛封关运作一年来，政策扎实落地，改革红利持续释放。封关以来截至11月30日，“零关税”综合享惠货值为386.4亿元、同比增长34.2%；“零关税”综合受惠面达到78.9%；加工增值免关税政策多产业格局初步形成，内销货值10.3亿元、减免关税6136.4万元，涵盖食品加工、医疗药械、珠宝加工等多个领域；海南进出境旅客总计272.2万人次、同比增长19.8%；海南新增企业、新增外资企业同比分别增长46.4%、22.3%。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-17 10:26:40",
       "text": "【钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目】据钠创新能源消息，近日，钠创新能源联合宁德时代中标100MW/200MWh电网侧新型储能项目。",
@@ -125,34 +187,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 09:36:54",
-      "text": "PCB概念股集体拉升，生益电子涨超10%，南亚新材、协和电子、沪电股份、德福科技、广合科技涨超5%。",
-      "analysis": {
-        "matched_tickers": [
-          "002463.SZ"
-        ],
-        "matched_names": [
-          "沪电股份"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 09:35:28",
-      "text": "【OpenAI最新一轮融资遇冷，投资者转而看好Anthropic】据报道，OpenAI寻求以1.25万亿美元估值融资最多200亿美元，但最新一轮融资尚未完成。据投资者透露，公司11月初已完成约110亿美元融资，剩余资金仍在募集，投资者对其高估值日益谨慎。OpenAI第四季度营收表现不及预期、现金消耗较高，以及部分客户对新模型反响不佳，均影响融资进展。相比之下，已上市的Anthropic凭借企业客户业务和收入增长更受投资者青睐。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
