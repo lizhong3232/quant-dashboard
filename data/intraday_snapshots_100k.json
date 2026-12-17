@@ -2,167 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-24 15:15:13 CST",
-    "time_str": "15:15",
-    "date_str": "2026-11-24",
-    "portfolio_value": 72611.96,
-    "cash": 5488.96,
-    "stock_market_value": 67123.0,
-    "cash_ratio_pct": 7.56,
-    "stock_ratio_pct": 92.44,
-    "account_nav": 0.7261,
-    "bench_nav": 0.8737,
-    "bench_change_pct": 0.25,
-    "alpha_pct": -14.76,
-    "warnings_count": 2,
-    "warnings": [
-      "[🚨硬性止损预警] 天孚通信 (300394.SZ) 浮亏 -5.29% 跌破 -2.8% 止损保护红线！",
-      "[🚨硬性止损预警] 新易盛 (300502.SZ) 浮亏 -5.34% 跌破 -2.8% 止损保护红线！"
-    ],
-    "positions": [
-      {
-        "ticker": "688981.SS",
-        "name": "中芯国际",
-        "shares": 100,
-        "avg_cost": 113.76,
-        "last_price": 126.51,
-        "market_value": 12651.0,
-        "change_pct": 4.04,
-        "pnl": 1275.0,
-        "pnl_pct": 11.21,
-        "ofi": 0.046,
-        "flow_status": "买卖力量均衡",
-        "weight_pct": 17.42
-      },
-      {
-        "ticker": "300394.SZ",
-        "name": "天孚通信",
-        "shares": 300,
-        "avg_cost": 128.36,
-        "last_price": 121.57,
-        "market_value": 36471.0,
-        "change_pct": 4.53,
-        "pnl": -2037.0,
-        "pnl_pct": -5.29,
-        "ofi": 0.023,
-        "flow_status": "买卖力量均衡",
-        "weight_pct": 50.23
-      },
-      {
-        "ticker": "300502.SZ",
-        "name": "新易盛",
-        "shares": 100,
-        "avg_cost": 190.17,
-        "last_price": 180.01,
-        "market_value": 18001.0,
-        "change_pct": -0.74,
-        "pnl": -1016.0,
-        "pnl_pct": -5.34,
-        "ofi": -0.07,
-        "flow_status": "主动砸盘出货",
-        "weight_pct": 24.79
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 72611.96,
-      "cash": 5488.96,
-      "stock_market_value": 67123.0,
-      "cash_ratio_pct": 7.56,
-      "stock_ratio_pct": 92.44,
-      "account_nav": 0.7261,
-      "bench_nav": 0.8737,
-      "alpha_pct": -14.76,
-      "warnings_count": 2,
-      "warnings": [
-        "[🚨硬性止损预警] 天孚通信 (300394.SZ) 浮亏 -5.29% 跌破 -2.8% 止损保护红线！",
-        "[🚨硬性止损预警] 新易盛 (300502.SZ) 浮亏 -5.34% 跌破 -2.8% 止损保护红线！"
-      ],
-      "positions": [
-        {
-          "ticker": "688981.SS",
-          "name": "中芯国际",
-          "shares": 100,
-          "avg_cost": 113.76,
-          "last_price": 126.51,
-          "market_value": 12651.0,
-          "change_pct": 4.04,
-          "pnl": 1275.0,
-          "pnl_pct": 11.21,
-          "ofi": 0.046,
-          "flow_status": "买卖力量均衡",
-          "weight_pct": 17.42
-        },
-        {
-          "ticker": "300394.SZ",
-          "name": "天孚通信",
-          "shares": 300,
-          "avg_cost": 128.36,
-          "last_price": 121.57,
-          "market_value": 36471.0,
-          "change_pct": 4.53,
-          "pnl": -2037.0,
-          "pnl_pct": -5.29,
-          "ofi": 0.023,
-          "flow_status": "买卖力量均衡",
-          "weight_pct": 50.23
-        },
-        {
-          "ticker": "300502.SZ",
-          "name": "新易盛",
-          "shares": 100,
-          "avg_cost": 190.17,
-          "last_price": 180.01,
-          "market_value": 18001.0,
-          "change_pct": -0.74,
-          "pnl": -1016.0,
-          "pnl_pct": -5.34,
-          "ofi": -0.07,
-          "flow_status": "主动砸盘出货",
-          "weight_pct": 24.79
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，中芯国际、天孚通信、新易盛高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 中芯国际 (688981.SS) | 天孚通信 (300394.SZ) | 新易盛 (300502.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [
-        {
-          "ticker": "688981.SS",
-          "name": "中芯国际",
-          "time": "今日研判",
-          "title": "先进制程与自主可控扩产预期升温，盘中多空博弈主力资金分化",
-          "source": "财联社 / 盘中异动分析",
-          "sentiment": "中性分化",
-          "score": -0.1,
-          "summary": "中芯国际产能利用率保持高位，先进封装与自主算力芯片代工需求旺盛，但短期受宏观流动性扰动出现局部订单流获利抛压。"
-        },
-        {
-          "ticker": "300502.SZ",
-          "name": "新易盛",
-          "time": "今日研判",
-          "title": "海外头部云厂商全面提速 800G/1.6T 光模块采购，LPO 与 CPO 方案商业化提速",
-          "source": "中信建投 / 光通信快报",
-          "sentiment": "强劲看多",
-          "score": 0.72,
-          "summary": "新易盛作为全球头部光模块出海先锋，高毛利 800G 光模块良率持续攀升，1.6T 样品送样认证进展顺利，海外营收占比稳步提升。"
-        }
-      ],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (中芯国际 (688981.SS) | 天孚通信 (300394.SZ) | 新易盛 (300502.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-24 15:30:14 CST",
     "time_str": "15:30",
     "date_str": "2026-11-24",
@@ -31534,6 +31373,123 @@
       "macro_score": 0.58,
       "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 天孚通信 (300394.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
       "holding_news": [],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 天孚通信 (300394.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-17 14:45:15 CST",
+    "time_str": "14:45",
+    "date_str": "2026-12-17",
+    "portfolio_value": 79880.45,
+    "cash": 9188.45,
+    "stock_market_value": 70692.0,
+    "cash_ratio_pct": 11.5,
+    "stock_ratio_pct": 88.5,
+    "account_nav": 0.7988,
+    "bench_nav": 0.8813,
+    "bench_change_pct": -0.07,
+    "alpha_pct": -8.25,
+    "warnings_count": 0,
+    "warnings": [],
+    "positions": [
+      {
+        "ticker": "300124.SZ",
+        "name": "汇川技术",
+        "shares": 700,
+        "avg_cost": 57.42,
+        "last_price": 57.04,
+        "market_value": 39928.0,
+        "change_pct": -1.45,
+        "pnl": -266.0,
+        "pnl_pct": -0.66,
+        "ofi": -0.084,
+        "flow_status": "主动砸盘出货",
+        "weight_pct": 49.98
+      },
+      {
+        "ticker": "300394.SZ",
+        "name": "天孚通信",
+        "shares": 200,
+        "avg_cost": 156.5,
+        "last_price": 153.82,
+        "market_value": 30764.0,
+        "change_pct": 0.63,
+        "pnl": -536.0,
+        "pnl_pct": -1.71,
+        "ofi": -0.011,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 38.51
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 79880.45,
+      "cash": 9188.45,
+      "stock_market_value": 70692.0,
+      "cash_ratio_pct": 11.5,
+      "stock_ratio_pct": 88.5,
+      "account_nav": 0.7988,
+      "bench_nav": 0.8813,
+      "alpha_pct": -8.25,
+      "warnings_count": 0,
+      "warnings": [],
+      "positions": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "shares": 700,
+          "avg_cost": 57.42,
+          "last_price": 57.04,
+          "market_value": 39928.0,
+          "change_pct": -1.45,
+          "pnl": -266.0,
+          "pnl_pct": -0.66,
+          "ofi": -0.084,
+          "flow_status": "主动砸盘出货",
+          "weight_pct": 49.98
+        },
+        {
+          "ticker": "300394.SZ",
+          "name": "天孚通信",
+          "shares": 200,
+          "avg_cost": 156.5,
+          "last_price": 153.82,
+          "market_value": 30764.0,
+          "change_pct": 0.63,
+          "pnl": -536.0,
+          "pnl_pct": -1.71,
+          "ofi": -0.011,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 38.51
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、天孚通信高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 天孚通信 (300394.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "time": "14:42:12",
+          "title": "【高盛调研中国具身智能：2027年全球人形机器人出货量有望翻倍至20万台】12月14日，高盛分析师Jacqueline ...",
+          "source": "7x24 财经直播 / 财联社",
+          "sentiment": "积极偏多",
+          "score": 0.4,
+          "summary": "【高盛调研中国具身智能：2027年全球人形机器人出货量有望翻倍至20万台】12月14日，高盛分析师Jacqueline Du发布题为《中国AI机器人：2027年需求将翻倍，数据需求激增》（CHINA AI ROBOTICS: Doubling demand into 2027 with surging data imperatives）的研报。受访行业专家预计，2027年全球人形机器人出货量有望同比翻倍至20万台，高于高盛此前15万台的预测，增长将主要由工业应用驱动，其中3C电子、苹果供应链、代工厂及半导体制造商有望成为率先实现规模化应用的客户。\n数据方面，智元机器人预计，全球具身智能预训练数据需求将达到数千万小时，长期或突破1亿小时，其中力觉及触觉数据仍是关键瓶颈。\n个股方面，高盛更青睐估值具有吸引力、主营业务基本面稳健且能够受益于机器人产业发展的供应链企业，给予汇川技术、双环传动及三花智控（A+H股）买入评级。"
+        }
+      ],
       "nlp_score": 0.62,
       "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
     },
