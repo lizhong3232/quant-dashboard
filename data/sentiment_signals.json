@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-16 18:00:24",
+  "audit_time": "2026-12-16 18:15:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 6,
+  "relevant_events_found": 8,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-17 10:09:25",
+      "text": "【美国ITC正式对手持三维绘图设备启动337调查】12月15日，美国国际贸易委员会（ITC）投票决定对特定手持三维（“3D”）绘图设备启动337调查。2026年11月6日，美国WobbleWorks, Inc. of New York, New York向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款，请求美国ITC发布有限排除令、禁止令。中国广东广州杰迩电子科技有限公司、美国myFirst USA Inc., City of Industry, California、新加坡myFirst Tech Asia Pte. Ltd., Singapore为列名被告。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "监管调查立案",
+        "sentiment_score": -1.0,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 10:05:09",
+      "text": "【海南自贸港封关一周年 三项核心政策推动产业消费双升温】海南全岛封关运作迎来一周年，一系列自贸港核心政策从制度设计稳步转化为发展实效。截至今年11月，“零关税”、加工增值免关税、离岛免税三大政策协同发力。一边为实体企业减负强链，推动产业链集群培育，一边持续激活国际旅游消费动能。据海口海关统计，海南自贸港封关一年来，截至今年11月，“零关税”政策覆盖企业不断扩容。全岛“零关税”政策实际享惠企业127家，同比增长38.04%，进口货值50亿元，免税约8.55亿元，有效降低企业成本，促进实体产业发展。从“零关税”货物结构上看，封关后以“零关税”原料、辅料类货物进口增长明显，说明“零关税”政策逐渐融入海南产业链，形成可持续释放红利的态势。（央视新闻）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-17 10:01:03",
+      "text": "【东南亚股市势将迈入熊市】东南亚股市势将迈入熊市，美元走强以及美国芯片限制措施的不确定性令地区经济前景蒙上阴影。MSCI东南亚指数周四一度下跌1%，较9月高点的跌幅扩大至20%以上。那些受益于地区数据中心投资增长的股票，在这波跌势中尤为显著，例如台达电子（泰国）、马来西亚的杨忠礼国际电力以及新加坡的大型银行等。这波跌势凸显了该地区市场面临的压力加剧，美国货币政策收紧前景和地缘政治风险刺激了资金外流。美国芯片出口的严格审查也威胁到该地区数据中心发展热潮，令人工智能供应链上的企业盈利前景黯淡。数据显示，今年以来，外国投资者已从东南亚（不包括新加坡）股市净撤资超过140亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-17 09:56:52",
       "text": "【大摩：美光HBM售价明年或翻倍】摩根士丹利在近期的一份报告中指出，美光可能会在2027年初，即长期客户合同续约之际，将HBM价格上调100%。大摩预计，从2027年2月起，DRAM的综合平均售价可能较上一季度上涨8%。该机构预计，明年存储需求将持续增长，从而推高HBM和DRAM的价格。",
@@ -92,18 +128,6 @@
         "sentiment_score": -1.0,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-17 09:16:07",
-      "text": "【国仪公司：行业成本呈下降趋势 大规模商业化时间尚难预测】量子精密测量距离大规模商业化还有多远？国仪公司在12月16日最新披露的投资者关系活动记录表中表示，行业成本已呈持续下降趋势，但具体降本节点及大规模商业化时间尚难预测；若要在真实工业场景中大规模放量，还需跨越真实需求、工程化产品化能力和标准形成三道关口。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
