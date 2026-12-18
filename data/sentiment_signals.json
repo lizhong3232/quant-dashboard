@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-17 18:30:17",
+  "audit_time": "2026-12-17 18:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-18 10:38:46",
+      "text": "【量化巨头Two Sigma创始人酝酿股权出售，寻求远超200亿美元公司估值】据报道，量化交易公司Two Sigma Investments两位创始人正推进一项股权出售交易，对公司的估值远超200亿美元。知情人士透露，John Overdeck和David Siegel于2024年收到一家中东买家的报价，后者有意收购该公司一半的股权，这笔交易对这家对冲基金的估值将超过200亿美元。该公司当时的资产管理规模为600亿美元，此后已增长约40%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:35:17",
+      "text": "【力芯微推出高性能音频开关ET32123】力芯微推出专门为高性能音频和便携式设备而设计的，高线性度和低失真的高性能模拟音频开关。ET32123是一款单路SPST的高性能音频开关，可以传输负压信号（-5V 至 +20V），高持续带载能力（±1500mA），以及极低的导通内阻（85mΩ），确保信号完整性和超低失真度。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-18 10:29:31",
       "text": "【未成年人游戏娱乐时长、消费占比均不足两成】今日，中国音数协游戏工委在2026中国游戏产业年会上发布《2026中国游戏产业未成年人保护进展报告》。数据显示，未成年人网络娱乐用时中，刷视频占26.5%，位居首位；玩游戏的比重较去年下降2.1%至17.6%，排第二；听音乐占12.2%，排第三；第四位是看短剧占8.5%，成未成年人网络娱乐新选择。消费方面，游戏消费占未成年人网络消费的18.8%，不足两成。",
@@ -176,18 +200,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-18 09:36:44",
-      "text": "*ST华西盘中涨停，上演“地天板”，现报0.98元，成交额6115.31万元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
