@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-17 18:45:17",
+  "audit_time": "2026-12-17 19:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -10,22 +10,81 @@
       "ticker": "000858.SZ",
       "name": "五粮液",
       "avg_sentiment": 0.0,
-      "news_count": 4,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "688981.SS": {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
+      "news_count": 5,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-18 10:59:54",
+      "text": "【五粮液董事长邓敏披露产品布局：坚持第八代五粮液核心定位，加力培育一见倾心】12月18日，五粮液第三十届12·18共识共建共享大会举行。五粮液集团(股份)公司党委书记、董事长邓敏首次在经销商大会公开亮相。谈及未来的产品布局策略，邓敏表示:“目前，我们已经基本形成了五粮液品牌、浓香酒品牌、仙林生态品牌相互补充、协调发展的品牌矩阵。五粮液品牌侧重在高度和精度上下功夫，坚持第八代五粮液的核心定位，发挥1618协同互补的产品属性，加快提升39度的市场份额。”邓敏还表示:“以经典五粮液、紫气东来拉升品牌价值，同时加力培育五粮液·一见倾心。浓香酒品牌侧重在广度和深度上下功夫，重点打造五粮春和尖庄两个全国性战略品牌，配齐建强一线营销队伍，实施网格化市场深耕，全力推动市场下沉。仙林生态品牌侧重向新突破，锚定轻饮、轻养两条主线，聚焦果酒、露酒两个赛道，加快拓展新酒饮市场。”（新浪科技）",
+      "analysis": {
+        "matched_tickers": [
+          "000858.SZ"
+        ],
+        "matched_names": [
+          "五粮液"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:55:01",
+      "text": "【五粮液新任董事长邓敏首次亮相经销商大会】12月18日，五粮液第三十届12·18共识共建共享大会举行。 五粮液集团（股份）公司党委书记、董事长邓敏首次在经销商大会公开亮相。 （新浪科技）",
+      "analysis": {
+        "matched_tickers": [
+          "000858.SZ"
+        ],
+        "matched_names": [
+          "五粮液"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:53:44",
+      "text": "日本央行：日本经济可能继续温和增长。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:46:38",
+      "text": "【首次！横琴口岸澳门单牌车年通行量突破300万辆次】从珠海边检总站横琴边检站获悉，今年以来截至12月17日，经横琴口岸出入境的澳门单牌车已超过300万辆次，同比增长36.4%。这是横琴口岸开通以来，澳门单牌车在自然年内通行量首次突破300万辆次。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:45:57",
+      "text": "【Baillie Gifford增持Anthropic股份 仍看好英伟达前景】Anthropic上市后，其早期投资者Baillie Gifford又增持了这家AI公司的股份，认为企业对人工智能的采用尚处于起步阶段，算力基础设施的资本支出热潮还将持续下去。这家总部位于爱丁堡的资产管理公司管理着1900亿英镑（约合2420亿美元）的资产。该公司合伙人兼机构销售主管Stuart Dunbar表示，黄仁勋相关丑闻暴露出英伟达继任规划方面的弱点后，Baillie Gifford已将其股份减持，但仍然看好英伟达的前景。Dunbar表示，英伟达在GPU制造领域的领先地位短期内不太可能面临严峻挑战。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-18 10:38:46",
       "text": "【量化巨头Two Sigma创始人酝酿股权出售，寻求远超200亿美元公司估值】据报道，量化交易公司Two Sigma Investments两位创始人正推进一项股权出售交易，对公司的估值远超200亿美元。知情人士透露，John Overdeck和David Siegel于2024年收到一家中东买家的报价，后者有意收购该公司一半的股权，这笔交易对这家对冲基金的估值将超过200亿美元。该公司当时的资产管理规模为600亿美元，此后已增长约40%。",
@@ -156,50 +215,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-18 09:56:36",
-      "text": "【飞天茅台精品茅台齐涨 青花郎四连长阳 五粮液普五八代强力反弹 白酒总价创28天新高】新浪财经“酒价内参”过去24小时收集的数据显示，12月18日中国白酒业12大单品的终端零售均价八涨三跌一平，上涨酒品显著占优，累计涨幅也远超下跌端，整体价盘加速上行。上涨端，飞天茅台的零售均价上涨3元至1758元，两连涨累计攀升4元，技术上算上前天平盘已四连阳；精品茅台小涨1元至2382元，连续两天小幅回升，与i茅台2359元的放量供应定价差距扩大至23元；五粮液普五八代大涨6元至778元，收复昨日失地，为今日数值涨幅最高单品；洋河梦之蓝M6+上涨5元至602元，两连阳悉数收复前期失地，重返600元大关之上；古井贡古20上涨2元至509元，结束此前两连阴走势；习酒君品上涨2元至628元，三连阳累计走高9元；青花郎大涨5元至687元，连续第四天强势攀升，四连长阳累计涨幅达27元；水晶剑南春上涨2元至405元，收复昨日全部失地。下跌端，茅台1935下跌2元至678元，回吐前一日反弹涨幅的一半；五粮液1618下跌2元至817元，前期两连阳涨幅回吐大半；青花汾20小跌1元至378元，二连阴小幅回落。持平方面，国窖1573零售均价维持在864元，连续两天下跌后转入平盘整理。\n\n今日白酒业12大单品的终端零售总价加速攀升，青花郎延续强劲涨势，五粮液普五八代强力反弹，洋河梦之蓝M6+重返600元上方，飞天茅台及精品茅台亦双双走高，合力推动整体价盘创下28天以来新高。如果12大单品各取一瓶整体打包售卖，今日总售价为10486元，较昨日上涨21元，两连阳累计攀升29元。",
-      "analysis": {
-        "matched_tickers": [
-          "000858.SZ"
-        ],
-        "matched_names": [
-          "五粮液"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-18 09:55:40",
-      "text": "【美国ITC正式对具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查】12月17日，美国国际贸易委员会（ITC）投票决定对特定具有焦点补偿技术的乳腺X光摄影系统及其组件启动337调查（调查编码：337-TA-1533）。2026年11月16日，美国Hologic, Inc. of Marlborough, Massachusetts向美国ITC提出337立案调查申请，主张对美出口、在美进口和在美销售的该产品违反了美国337条款（侵权美国注册专利号8,457,282、8,515,005、8,767,911、9,502,148、9,895,115），请求美国ITC发布有限排除令、禁止令。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "监管调查立案",
-        "sentiment_score": -1.0,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-18 09:44:18",
-      "text": "【港股半导体板块走高 傅里叶涨15%】港股半导体板块早盘走强。截至发稿，除上市首日的晶存科技涨31%，傅里叶涨15%，华虹宏力(01347.HK)涨3%，中芯国际(00981.HK)涨2%。",
-      "analysis": {
-        "matched_tickers": [
-          "688981.SS"
-        ],
-        "matched_names": [
-          "中芯国际"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
