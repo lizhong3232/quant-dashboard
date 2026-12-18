@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-17 18:15:18",
+  "audit_time": "2026-12-17 18:30:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -23,18 +23,45 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "601138.SS": {
-      "ticker": "601138.SS",
-      "name": "工业富联",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-18 10:29:31",
+      "text": "【未成年人游戏娱乐时长、消费占比均不足两成】今日，中国音数协游戏工委在2026中国游戏产业年会上发布《2026中国游戏产业未成年人保护进展报告》。数据显示，未成年人网络娱乐用时中，刷视频占26.5%，位居首位；玩游戏的比重较去年下降2.1%至17.6%，排第二；听音乐占12.2%，排第三；第四位是看短剧占8.5%，成未成年人网络娱乐新选择。消费方面，游戏消费占未成年人网络消费的18.8%，不足两成。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:18:32",
+      "text": "【外媒：AI用电逼美能源企业“先气后核”】美国电力需求激增，正在催生一种新的能源项目建设模式。据路透社15日报道，为满足人工智能（AI）数据中心日益增长的用电需求，美国一些核电项目开发商开始采取“先气后核”的策略，即先建设天然气发电设施，通过售电获得现金流，为后续核电项目建设筹措部分资金。待核电站投入运营后，天然气发电设施再转为备用。不过，有业内人士担忧，原本作为过渡的天然气发电设施可能比预期使用更长时间。 过去两年，美国已有多个此类项目公布。路透社报道称，今年5月，美国蓝色能源公司与通用电气维尔诺瓦日立核能公司宣布，计划在得克萨斯州维多利亚港建设一座总装机容量约为2.5吉瓦的电站，为美国云计算企业克鲁索旗下的AI数据中心供电。按照规划，该电站将首先利用两台燃气轮机发电，随后引入最多5座小型模块化核反应堆，利用此前建成的部分配套设施发电。蓝色能源公司9日披露，该项目预计到2030年实现燃气发电，到2032年实现首次核能发电。 美国能源新闻网站“E&E新闻”称，能源行业越来越怀疑，核反应堆的建设速度能否赶上AI行业大型数据中心的用电需求。（环球时报）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-18 10:18:19",
+      "text": "【泡泡玛特迈向逾六周最大上涨 央视羊年春晚与其合作推出吉祥物】泡泡玛特在香港的股价一度上涨逾5.2%，迈向逾六周最大涨幅。此前，央视羊年春晚与泡泡玛特合作推出星星人吉祥物。此外，花旗分析师Lydia Ling等在报告中指出，泡泡玛特多元IP变现、产品创新，以及向更广泛领域的拓展，有助于公司在2027年重燃增长。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-18 10:06:13",
       "text": "【王一博成为五粮液一见倾心全球代言人】12月18日，五粮液微博官方账号宣布，演员王一博为五粮液一见倾心全球代言人。此前，邓紫棋也曾担任该产品全球代言人。",
@@ -161,22 +188,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-18 09:27:23",
-      "text": "【消费电子板块高开，国光电器3连板】消费电子板块高开，国光电器3连板，茂硕电源、杰美特、统联精密、惠威科技、工业富联跟涨。",
-      "analysis": {
-        "matched_tickers": [
-          "601138.SS"
-        ],
-        "matched_names": [
-          "工业富联"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
