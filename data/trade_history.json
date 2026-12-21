@@ -884,5 +884,104 @@
     "amount": 71812.0,
     "fee": 14.36,
     "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132128",
+    "action": "SELL",
+    "ticker": "601166.SS",
+    "name": "兴业银行",
+    "shares": 3400,
+    "price": 19.41,
+    "amount": 65994.0,
+    "fee": 46.2,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132174",
+    "action": "SELL",
+    "ticker": "601225.SS",
+    "name": "陕西煤业",
+    "shares": 1100,
+    "price": 29.4,
+    "amount": 32340.0,
+    "fee": 22.64,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132190",
+    "action": "SELL",
+    "ticker": "002415.SZ",
+    "name": "海康威视",
+    "shares": 600,
+    "price": 35.74,
+    "amount": 21444.0,
+    "fee": 15.01,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132201",
+    "action": "SELL",
+    "ticker": "600028.SS",
+    "name": "中国石化",
+    "shares": 10300,
+    "price": 5.73,
+    "amount": 59019.00000000001,
+    "fee": 41.31,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132211",
+    "action": "SELL",
+    "ticker": "600276.SS",
+    "name": "恒瑞医药",
+    "shares": 1500,
+    "price": 45.44,
+    "amount": 68160.0,
+    "fee": 47.71,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132224",
+    "action": "BUY",
+    "ticker": "600690.SS",
+    "name": "海尔智家",
+    "shares": 700,
+    "price": 23.19,
+    "amount": 16233.0,
+    "fee": 3.25,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132236",
+    "action": "BUY",
+    "ticker": "601318.SS",
+    "name": "中国平安",
+    "shares": 300,
+    "price": 53.97,
+    "amount": 16191.0,
+    "fee": 3.24,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132249",
+    "action": "BUY",
+    "ticker": "601985.SS",
+    "name": "中国核电",
+    "shares": 8700,
+    "price": 9.44,
+    "amount": 82128.0,
+    "fee": 16.43,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-20 18:15:03.132259",
+    "action": "BUY",
+    "ticker": "600584.SS",
+    "name": "长电科技",
+    "shares": 1100,
+    "price": 54.58,
+    "amount": 60038.0,
+    "fee": 12.01,
+    "reason": "LightGBM V2 调仓优化"
   }
 ]

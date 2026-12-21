@@ -2,7 +2,7 @@
   "regime_status": "MODERATE_DRIFT",
   "regime_desc": "市场发生中度风格轮动与量能变化，建议引入敏捷在线自适应",
   "drift_score": 0.6,
-  "avg_psi": 0.23043344877270153,
+  "avg_psi": 0.22144674925622604,
   "drift_ratio": 0.7272727272727273,
   "drift_count": 16,
   "total_features": 22,
@@ -11,182 +11,182 @@
   "feature_audit": [
     {
       "feature": "vol60",
-      "ks_stat": 0.1814814814814815,
-      "ks_pvalue": 8.760318208922756e-14,
-      "psi": 0.8683822737295106,
+      "ks_stat": 0.18734567901234567,
+      "ks_pvalue": 1.1491298137309516e-14,
+      "psi": 0.8523692171436865,
       "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "gp_alpha_1",
-      "ks_stat": 0.26265432098765434,
-      "ks_pvalue": 1.379087955228066e-28,
-      "psi": 0.5202866907914427,
+      "ks_stat": 0.2854938271604938,
+      "ks_pvalue": 8.873786809064519e-34,
+      "psi": 0.486941283708426,
       "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "gp_alpha_3",
-      "ks_stat": 0.2719135802469136,
-      "ks_pvalue": 1.2311385051331718e-30,
-      "psi": 0.4718866211551151,
+      "ks_stat": 0.2743827160493827,
+      "ks_pvalue": 3.397129456654042e-31,
+      "psi": 0.4525045957206499,
       "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "mom120",
-      "ks_stat": 0.23487654320987655,
-      "ks_pvalue": 6.910646519681048e-23,
-      "psi": 0.3486821420687065,
-      "psi_rating": "🔴 重度漂移 (Severe)",
-      "is_drifted": true
-    },
-    {
-      "feature": "residual_mom",
-      "ks_stat": 0.23981481481481481,
-      "ks_pvalue": 7.498431506759447e-24,
-      "psi": 0.34423230988773906,
+      "ks_stat": 0.23796296296296296,
+      "ks_pvalue": 1.7343435354654088e-23,
+      "psi": 0.42496971482184054,
       "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "ma60_bias",
-      "ks_stat": 0.19537037037037036,
-      "ks_pvalue": 6.404638868918936e-16,
-      "psi": 0.28807027883614317,
-      "psi_rating": "🔴 重度漂移 (Severe)",
-      "is_drifted": true
-    },
-    {
-      "feature": "tail_kurtosis",
-      "ks_stat": 0.11049382716049383,
-      "ks_pvalue": 2.2935429173321013e-05,
-      "psi": 0.2532702318802242,
+      "ks_stat": 0.20277777777777778,
+      "ks_pvalue": 3.9901905970916525e-17,
+      "psi": 0.3448175082648345,
       "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "mom60",
-      "ks_stat": 0.13240740740740742,
-      "ks_pvalue": 1.6015302807332837e-07,
-      "psi": 0.23486888004490053,
-      "psi_rating": "🟡 轻度漂移 (Moderate)",
+      "ks_stat": 0.16666666666666666,
+      "ks_pvalue": 1.1046752488806276e-11,
+      "psi": 0.32436512097963127,
+      "psi_rating": "🔴 重度漂移 (Severe)",
+      "is_drifted": true
+    },
+    {
+      "feature": "tail_kurtosis",
+      "ks_stat": 0.12037037037037036,
+      "ks_pvalue": 2.737845783977233e-06,
+      "psi": 0.28449890602174116,
+      "psi_rating": "🔴 重度漂移 (Severe)",
       "is_drifted": true
     },
     {
       "feature": "vol20",
-      "ks_stat": 0.08765432098765433,
-      "ks_pvalue": 0.0015519498447737982,
-      "psi": 0.21492179782079618,
-      "psi_rating": "🟡 轻度漂移 (Moderate)",
-      "is_drifted": true
-    },
-    {
-      "feature": "amihud_illiq",
-      "ks_stat": 0.13024691358024693,
-      "ks_pvalue": 2.7199539998359063e-07,
-      "psi": 0.20950360016941294,
+      "ks_stat": 0.09506172839506173,
+      "ks_pvalue": 0.0004402500236984002,
+      "psi": 0.23072933500266565,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
       "feature": "mom20",
-      "ks_stat": 0.18765432098765433,
-      "ks_pvalue": 1.0307240288662703e-14,
-      "psi": 0.20325348027457948,
+      "ks_stat": 0.19382716049382717,
+      "ks_pvalue": 1.1267439253788764e-15,
+      "psi": 0.22560798187273862,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
-      "feature": "skewness",
-      "ks_stat": 0.11975308641975309,
-      "ks_pvalue": 3.143667986030689e-06,
-      "psi": 0.20196307184077741,
-      "psi_rating": "🟡 轻度漂移 (Moderate)",
-      "is_drifted": true
-    },
-    {
-      "feature": "vwap_div",
-      "ks_stat": 0.1617283950617284,
-      "ks_pvalue": 5.045482306057233e-11,
-      "psi": 0.18130862863574257,
+      "feature": "residual_mom",
+      "ks_stat": 0.2074074074074074,
+      "ks_pvalue": 6.6686967309016146e-18,
+      "psi": 0.2232605209954237,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
       "feature": "downside_vol",
-      "ks_stat": 0.12407407407407407,
-      "ks_pvalue": 1.1767902829045075e-06,
-      "psi": 0.17232065036352956,
+      "ks_stat": 0.11728395061728394,
+      "ks_pvalue": 5.425420172296233e-06,
+      "psi": 0.16023867224454802,
+      "psi_rating": "🟡 轻度漂移 (Moderate)",
+      "is_drifted": true
+    },
+    {
+      "feature": "skewness",
+      "ks_stat": 0.11481481481481481,
+      "ks_pvalue": 9.256571995416807e-06,
+      "psi": 0.13372020753349673,
+      "psi_rating": "🟡 轻度漂移 (Moderate)",
+      "is_drifted": true
+    },
+    {
+      "feature": "volume_surge",
+      "ks_stat": 0.08858024691358024,
+      "ks_pvalue": 0.0013332613350356209,
+      "psi": 0.1316422510323263,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
       "feature": "turnover_stability",
-      "ks_stat": 0.125,
-      "ks_pvalue": 9.49003707446657e-07,
-      "psi": 0.14659181319729642,
+      "ks_stat": 0.1169753086419753,
+      "ks_pvalue": 5.803737301620364e-06,
+      "psi": 0.13104320859958113,
+      "psi_rating": "🟡 轻度漂移 (Moderate)",
+      "is_drifted": true
+    },
+    {
+      "feature": "amihud_illiq",
+      "ks_stat": 0.09660493827160493,
+      "ks_pvalue": 0.0003342693345915847,
+      "psi": 0.12246566934588467,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
       "feature": "vpt_mom",
-      "ks_stat": 0.12222222222222222,
-      "ks_pvalue": 1.8007631598258066e-06,
-      "psi": 0.12239586178845155,
+      "ks_stat": 0.1154320987654321,
+      "ks_pvalue": 8.107979849685487e-06,
+      "psi": 0.10162873329161187,
       "psi_rating": "🟡 轻度漂移 (Moderate)",
       "is_drifted": true
     },
     {
-      "feature": "graph_catchup_potential",
-      "ks_stat": 0.08179012345679013,
-      "ks_pvalue": 0.003912903484311434,
-      "psi": 0.09135297405885319,
+      "feature": "vwap_div",
+      "ks_stat": 0.12345679012345678,
+      "ks_pvalue": 1.3570526285867893e-06,
+      "psi": 0.0941018061407518,
       "psi_rating": "🟢 稳定 (Stable)",
       "is_drifted": false
     },
     {
-      "feature": "volume_surge",
-      "ks_stat": 0.07530864197530865,
-      "ks_pvalue": 0.01009228423408932,
-      "psi": 0.08860821454837224,
+      "feature": "graph_catchup_potential",
+      "ks_stat": 0.07654320987654321,
+      "ks_pvalue": 0.008476800384607994,
+      "psi": 0.064314119811475,
       "psi_rating": "🟢 稳定 (Stable)",
       "is_drifted": false
     },
     {
       "feature": "mom5",
-      "ks_stat": 0.05864197530864197,
-      "ks_pvalue": 0.08055675819844914,
-      "psi": 0.056163290321898526,
-      "psi_rating": "🟢 稳定 (Stable)",
-      "is_drifted": false
-    },
-    {
-      "feature": "gp_alpha_2",
-      "ks_stat": 0.07407407407407407,
-      "ks_pvalue": 0.011981573764613488,
-      "psi": 0.04355373510521567,
+      "ks_stat": 0.06234567901234568,
+      "ks_pvalue": 0.05309286972191625,
+      "psi": 0.04913133096208368,
       "psi_rating": "🟢 稳定 (Stable)",
       "is_drifted": false
     },
     {
       "feature": "graph_peer_lead",
-      "ks_stat": 0.02345679012345679,
-      "ks_pvalue": 0.9572358447960596,
-      "psi": 0.006404656075419761,
+      "ks_stat": 0.03425925925925926,
+      "ks_pvalue": 0.6399229542920521,
+      "psi": 0.01924910163158143,
+      "psi_rating": "🟢 稳定 (Stable)",
+      "is_drifted": false
+    },
+    {
+      "feature": "gp_alpha_2",
+      "ks_stat": 0.061419753086419754,
+      "ks_pvalue": 0.059066689715575264,
+      "psi": 0.012071498858752557,
       "psi_rating": "🟢 稳定 (Stable)",
       "is_drifted": false
     },
     {
       "feature": "graph_upstream_shock",
-      "ks_stat": 0.016975308641975308,
-      "ks_pvalue": 0.99915864631969,
-      "psi": 0.001514670405306699,
+      "ks_stat": 0.012962962962962963,
+      "ks_pvalue": 0.9999979982062733,
+      "psi": 0.00215769965324177,
       "psi_rating": "🟢 稳定 (Stable)",
       "is_drifted": false
     }
   ],
   "w_fast": 0.5,
   "w_long": 0.5,
-  "updated_at": "2026-12-17 18:10:35"
+  "updated_at": "2026-12-20 18:10:26"
 }

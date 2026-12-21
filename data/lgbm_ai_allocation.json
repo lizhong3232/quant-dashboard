@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-17 18:11:28.580542",
+  "timestamp": "2026-12-20 18:15:00.268499",
   "model": "LightGBM GBDT Regressor (16 Microstructure Factors)",
   "features": [
     "mom5",
@@ -26,137 +26,137 @@
     "graph_catchup_potential"
   ],
   "feature_importance": {
-    "amihud_illiq": 132,
-    "mom120": 114,
-    "skewness": 103,
-    "vol60": 82,
-    "tail_kurtosis": 82,
-    "turnover_stability": 80,
-    "downside_vol": 78,
-    "gp_alpha_3": 75,
+    "amihud_illiq": 133,
+    "skewness": 120,
+    "gp_alpha_3": 90,
+    "mom120": 90,
+    "downside_vol": 85,
+    "tail_kurtosis": 83,
+    "residual_mom": 76,
     "gp_alpha_1": 75,
-    "vol20": 69,
-    "residual_mom": 66,
-    "mom20": 63,
-    "ma60_bias": 60,
-    "vwap_div": 52,
-    "vpt_mom": 48,
-    "mom60": 46,
-    "graph_peer_lead": 42,
-    "gp_alpha_2": 40,
-    "volume_surge": 40,
-    "mom5": 36,
-    "graph_catchup_potential": 18,
-    "graph_upstream_shock": 14
+    "vol60": 74,
+    "vol20": 71,
+    "turnover_stability": 59,
+    "vwap_div": 56,
+    "graph_peer_lead": 56,
+    "ma60_bias": 55,
+    "gp_alpha_2": 49,
+    "mom20": 47,
+    "vpt_mom": 45,
+    "mom60": 39,
+    "volume_surge": 39,
+    "graph_catchup_potential": 34,
+    "mom5": 13,
+    "graph_upstream_shock": 11
   },
   "portfolio": [
     {
-      "ticker": "601766.SS",
-      "name": "中国中车",
-      "industry": "机械装备",
-      "last_price": 6.79,
-      "pure_ai_alpha": 1.931483263791667,
+      "ticker": "601318.SS",
+      "name": "中国平安",
+      "industry": "非银金融",
+      "last_price": 53.96,
+      "pure_ai_alpha": 2.102629318915263,
       "opt_weight_pct": 12.0,
-      "shares": 17600
+      "shares": 2200
+    },
+    {
+      "ticker": "600519.SS",
+      "name": "贵州茅台",
+      "industry": "食品饮料",
+      "last_price": 1513.82,
+      "pure_ai_alpha": 1.3783354080607244,
+      "opt_weight_pct": 12.0,
+      "shares": 100
     },
     {
       "ticker": "002415.SZ",
       "name": "海康威视",
       "industry": "电子科技",
-      "last_price": 35.6,
-      "pure_ai_alpha": 1.5677117181964588,
+      "last_price": 35.74,
+      "pure_ai_alpha": 1.2216785930627818,
       "opt_weight_pct": 12.0,
       "shares": 3300
     },
     {
-      "ticker": "600276.SS",
-      "name": "恒瑞医药",
-      "industry": "医药生物",
-      "last_price": 45.8,
-      "pure_ai_alpha": 1.5672679412721562,
+      "ticker": "601985.SS",
+      "name": "中国核电",
+      "industry": "公用事业",
+      "last_price": 9.44,
+      "pure_ai_alpha": 1.1018542191941971,
       "opt_weight_pct": 12.0,
-      "shares": 2600
+      "shares": 12700
     },
     {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "industry": "非银金融",
-      "last_price": 53.74,
-      "pure_ai_alpha": 1.469525329504549,
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "industry": "汽车制造",
+      "last_price": 75.44,
+      "pure_ai_alpha": 1.031100917607488,
       "opt_weight_pct": 12.0,
-      "shares": 2200
+      "shares": 1500
     },
     {
-      "ticker": "601225.SS",
-      "name": "陕西煤业",
-      "industry": "煤炭能源",
-      "last_price": 29.08,
-      "pure_ai_alpha": 1.226270407678006,
-      "opt_weight_pct": 12.0,
-      "shares": 4100
-    },
-    {
-      "ticker": "601166.SS",
-      "name": "兴业银行",
-      "industry": "银行金融",
-      "last_price": 19.23,
-      "pure_ai_alpha": 1.0810433866980207,
-      "opt_weight_pct": 12.0,
-      "shares": 6200
-    },
-    {
-      "ticker": "600028.SS",
-      "name": "中国石化",
-      "industry": "石油石化",
-      "last_price": 5.65,
-      "pure_ai_alpha": 0.4021867207964485,
-      "opt_weight_pct": 10.32,
-      "shares": 18200
-    },
-    {
-      "ticker": "002463.SZ",
-      "name": "沪电股份",
-      "industry": "电子科技",
-      "last_price": 84.08,
-      "pure_ai_alpha": 0.35350010358589534,
-      "opt_weight_pct": 4.68,
-      "shares": 500
-    },
-    {
-      "ticker": "601138.SS",
-      "name": "工业富联",
-      "industry": "电子科技",
-      "last_price": 38.96,
-      "pure_ai_alpha": 0.3435701706975877,
-      "opt_weight_pct": 2.0,
-      "shares": 500
-    },
-    {
-      "ticker": "300760.SZ",
-      "name": "迈瑞医疗",
-      "industry": "医药生物",
-      "last_price": 181.69,
-      "pure_ai_alpha": 0.17703703821426553,
-      "opt_weight_pct": 2.0,
-      "shares": 100
-    },
-    {
-      "ticker": "000333.SZ",
-      "name": "美的集团",
+      "ticker": "600690.SS",
+      "name": "海尔智家",
       "industry": "家用电器",
-      "last_price": 92.45,
-      "pure_ai_alpha": 0.1395675060146797,
-      "opt_weight_pct": 2.0,
-      "shares": 200
+      "last_price": 23.17,
+      "pure_ai_alpha": 0.8156316061172375,
+      "opt_weight_pct": 12.0,
+      "shares": 5100
     },
     {
       "ticker": "600584.SS",
       "name": "长电科技",
       "industry": "电子科技",
-      "last_price": 55.61,
-      "pure_ai_alpha": 0.07171451589745145,
+      "last_price": 54.58,
+      "pure_ai_alpha": 0.7952425256439338,
+      "opt_weight_pct": 9.76,
+      "shares": 1700
+    },
+    {
+      "ticker": "601225.SS",
+      "name": "陕西煤业",
+      "industry": "煤炭能源",
+      "last_price": 29.4,
+      "pure_ai_alpha": 0.7698528655988971,
+      "opt_weight_pct": 5.24,
+      "shares": 1700
+    },
+    {
+      "ticker": "601166.SS",
+      "name": "兴业银行",
+      "industry": "银行金融",
+      "last_price": 19.42,
+      "pure_ai_alpha": 0.6542222800036537,
       "opt_weight_pct": 2.0,
-      "shares": 300
+      "shares": 1000
+    },
+    {
+      "ticker": "300760.SZ",
+      "name": "迈瑞医疗",
+      "industry": "医药生物",
+      "last_price": 181.83,
+      "pure_ai_alpha": 0.6472457754529527,
+      "opt_weight_pct": 2.0,
+      "shares": 100
+    },
+    {
+      "ticker": "600028.SS",
+      "name": "中国石化",
+      "industry": "石油石化",
+      "last_price": 5.74,
+      "pure_ai_alpha": 0.18687210760727005,
+      "opt_weight_pct": 2.0,
+      "shares": 3400
+    },
+    {
+      "ticker": "600276.SS",
+      "name": "恒瑞医药",
+      "industry": "医药生物",
+      "last_price": 45.45,
+      "pure_ai_alpha": 0.14027035064581858,
+      "opt_weight_pct": 2.0,
+      "shares": 400
     }
   ]
 }

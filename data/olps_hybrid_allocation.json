@@ -1,79 +1,79 @@
 {
-  "timestamp": "2026-12-13 18:18:18",
+  "timestamp": "2026-12-20 18:15:02",
   "strategy": "Hybrid_LightGBM_OLPS_Adaptive",
   "barra_risk_profile": {
-    "total_equity_ratio": 0.85,
-    "annualized_volatility_pct": 14.44,
-    "factor_risk_vol_pct": 11.58,
-    "specific_risk_vol_pct": 8.63,
-    "factor_risk_ratio_pct": 64.3,
-    "specific_risk_ratio_pct": 35.7,
+    "total_equity_ratio": 0.75,
+    "annualized_volatility_pct": 10.89,
+    "factor_risk_vol_pct": 7.16,
+    "specific_risk_vol_pct": 8.21,
+    "factor_risk_ratio_pct": 43.2,
+    "specific_risk_ratio_pct": 56.8,
     "active_tracking_error_pct": null,
     "style_exposures": {
-      "Size": 0.252,
-      "Beta": -0.468,
-      "Momentum": 0.41,
-      "Volatility": -0.455,
-      "Value": -0.103,
-      "Liquidity": -0.181
+      "Size": -0.016,
+      "Beta": -0.258,
+      "Momentum": 0.497,
+      "Volatility": -0.292,
+      "Value": -0.312,
+      "Liquidity": -0.215
     }
   },
   "allocation": [
     {
-      "ticker": "601225.SS",
-      "target_weight": 0.15,
-      "lgbm_weight": 0.12,
-      "olps_weight": 0.2768,
-      "prev_weight": 0.119
-    },
-    {
       "ticker": "002415.SZ",
-      "target_weight": 0.1405,
+      "target_weight": 0.12,
       "lgbm_weight": 0.12,
-      "olps_weight": 0.1604,
-      "prev_weight": 0.1001
-    },
-    {
-      "ticker": "601166.SS",
-      "target_weight": 0.138,
-      "lgbm_weight": 0.12,
-      "olps_weight": 0.154,
-      "prev_weight": 0.1158
+      "olps_weight": 0.213,
+      "prev_weight": 0.14
     },
     {
       "ticker": "600690.SS",
-      "target_weight": 0.1049,
+      "target_weight": 0.12,
       "lgbm_weight": 0.12,
-      "olps_weight": 0.0713,
+      "olps_weight": 0.1892,
+      "prev_weight": 0.1015
+    },
+    {
+      "ticker": "601225.SS",
+      "target_weight": 0.12,
+      "lgbm_weight": 0.0524,
+      "olps_weight": 0.2275,
+      "prev_weight": 0.1526
+    },
+    {
+      "ticker": "601318.SS",
+      "target_weight": 0.0923,
+      "lgbm_weight": 0.12,
+      "olps_weight": 0.0508,
+      "prev_weight": 0.0739
+    },
+    {
+      "ticker": "601985.SS",
+      "target_weight": 0.0877,
+      "lgbm_weight": 0.12,
+      "olps_weight": 0.0395,
       "prev_weight": 0.0
     },
     {
       "ticker": "600519.SS",
-      "target_weight": 0.0929,
+      "target_weight": 0.0753,
       "lgbm_weight": 0.12,
-      "olps_weight": 0.0414,
+      "olps_weight": 0.0083,
       "prev_weight": 0.0
     },
     {
-      "ticker": "600276.SS",
-      "target_weight": 0.0818,
-      "lgbm_weight": 0.12,
-      "olps_weight": 0.0135,
-      "prev_weight": 0.0
-    },
-    {
-      "ticker": "601318.SS",
-      "target_weight": 0.0805,
-      "lgbm_weight": 0.12,
-      "olps_weight": 0.0104,
-      "prev_weight": 0.0
-    },
-    {
-      "ticker": "600028.SS",
-      "target_weight": 0.0614,
+      "ticker": "601166.SS",
+      "target_weight": 0.0696,
       "lgbm_weight": 0.02,
-      "olps_weight": 0.1027,
-      "prev_weight": 0.0942
+      "olps_weight": 0.1341,
+      "prev_weight": 0.137
+    },
+    {
+      "ticker": "600584.SS",
+      "target_weight": 0.0651,
+      "lgbm_weight": 0.0976,
+      "olps_weight": 0.0165,
+      "prev_weight": 0.0
     }
   ]
 }

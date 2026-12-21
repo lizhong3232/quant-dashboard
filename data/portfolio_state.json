@@ -1,56 +1,56 @@
 {
   "initial_capital": 1000000.0,
-  "cash": 246506.58,
-  "portfolio_value": 945019.58,
+  "cash": 318665.79,
+  "portfolio_value": 944852.79,
   "positions": {
     "601166.SS": {
       "name": "兴业银行",
-      "shares": 6700,
+      "shares": 3300,
       "avg_cost": 19.671,
-      "last_price": 19.32,
-      "market_value": 129444.0
+      "last_price": 19.41,
+      "market_value": 64053.0
     },
     "601225.SS": {
       "name": "陕西煤业",
-      "shares": 4900,
+      "shares": 3800,
       "avg_cost": 27.714,
-      "last_price": 29.44,
-      "market_value": 144256.0
+      "last_price": 29.4,
+      "market_value": 111720.0
     },
     "002415.SZ": {
       "name": "海康威视",
-      "shares": 3700,
+      "shares": 3100,
       "avg_cost": 34.096,
-      "last_price": 35.75,
-      "market_value": 132275.0
-    },
-    "600028.SS": {
-      "name": "中国石化",
-      "shares": 10300,
-      "avg_cost": 5.651,
-      "last_price": 5.67,
-      "market_value": 58401.0
+      "last_price": 35.74,
+      "market_value": 110794.0
     },
     "600690.SS": {
       "name": "海尔智家",
-      "shares": 4100,
-      "avg_cost": 23.825,
-      "last_price": 23.4,
-      "market_value": 95940.0
-    },
-    "600276.SS": {
-      "name": "恒瑞医药",
-      "shares": 1500,
-      "avg_cost": 49.5,
-      "last_price": 45.6,
-      "market_value": 68400.0
+      "shares": 4800,
+      "avg_cost": 23.733,
+      "last_price": 23.19,
+      "market_value": 111312.0
     },
     "601318.SS": {
       "name": "中国平安",
-      "shares": 1300,
-      "avg_cost": 55.251,
-      "last_price": 53.69,
-      "market_value": 69797.0
+      "shares": 1600,
+      "avg_cost": 55.013,
+      "last_price": 53.97,
+      "market_value": 86352.0
+    },
+    "601985.SS": {
+      "name": "中国核电",
+      "shares": 8700,
+      "avg_cost": 9.442,
+      "last_price": 9.44,
+      "market_value": 82128.0
+    },
+    "600584.SS": {
+      "name": "长电科技",
+      "shares": 1100,
+      "avg_cost": 54.591,
+      "last_price": 54.58,
+      "market_value": 60038.0
     }
   },
   "benchmark": {
@@ -60,7 +60,7 @@
     "last_price": 4.078,
     "nav": 0.8834
   },
-  "account_nav": 0.945,
+  "account_nav": 0.9449,
   "nav_history": [
     {
       "date": "2026-09-06",
