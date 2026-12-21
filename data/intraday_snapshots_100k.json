@@ -2,123 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-30 15:00:15 CST",
-    "time_str": "15:00",
-    "date_str": "2026-11-30",
-    "portfolio_value": 87965.71,
-    "cash": 6600.71,
-    "stock_market_value": 81365.0,
-    "cash_ratio_pct": 7.5,
-    "stock_ratio_pct": 92.5,
-    "account_nav": 0.8797,
-    "bench_nav": 0.9062,
-    "bench_change_pct": 0.5,
-    "alpha_pct": -2.65,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [
-      {
-        "ticker": "300394.SZ",
-        "name": "天孚通信",
-        "shares": 300,
-        "avg_cost": 128.36,
-        "last_price": 163.27,
-        "market_value": 48981.0,
-        "change_pct": 1.71,
-        "pnl": 10473.0,
-        "pnl_pct": 27.2,
-        "ofi": -0.067,
-        "flow_status": "主动砸盘出货",
-        "weight_pct": 55.68
-      },
-      {
-        "ticker": "301236.SZ",
-        "name": "软通动力",
-        "shares": 800,
-        "avg_cost": 39.3,
-        "last_price": 40.48,
-        "market_value": 32384.0,
-        "change_pct": 12.88,
-        "pnl": 944.0,
-        "pnl_pct": 3.0,
-        "ofi": 0.15,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 36.81
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 87965.71,
-      "cash": 6600.71,
-      "stock_market_value": 81365.0,
-      "cash_ratio_pct": 7.5,
-      "stock_ratio_pct": 92.5,
-      "account_nav": 0.8797,
-      "bench_nav": 0.9062,
-      "alpha_pct": -2.65,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": [
-        {
-          "ticker": "300394.SZ",
-          "name": "天孚通信",
-          "shares": 300,
-          "avg_cost": 128.36,
-          "last_price": 163.27,
-          "market_value": 48981.0,
-          "change_pct": 1.71,
-          "pnl": 10473.0,
-          "pnl_pct": 27.2,
-          "ofi": -0.067,
-          "flow_status": "主动砸盘出货",
-          "weight_pct": 55.68
-        },
-        {
-          "ticker": "301236.SZ",
-          "name": "软通动力",
-          "shares": 800,
-          "avg_cost": 39.3,
-          "last_price": 40.48,
-          "market_value": 32384.0,
-          "change_pct": 12.88,
-          "pnl": 944.0,
-          "pnl_pct": 3.0,
-          "ofi": 0.15,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 36.81
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，天孚通信、软通动力高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 天孚通信 (300394.SZ) | 软通动力 (301236.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [
-        {
-          "ticker": "300394.SZ",
-          "name": "天孚通信",
-          "time": "14:10:03",
-          "title": "【主力资金：昨日高振幅板块净流入超278亿】截至目前，今日主力资金净流入252.63亿；净流入昨日高振幅、转融券标的、融...",
-          "source": "7x24 财经直播 / 财联社",
-          "sentiment": "中性资讯",
-          "score": 0.0,
-          "summary": "【主力资金：昨日高振幅板块净流入超278亿】截至目前，今日主力资金净流入252.63亿；净流入昨日高振幅、转融券标的、融资融券等板块，其中昨日高振幅板块净流入278.81亿；净流出超大盘、白马股、茅指数等板块，其中超大盘板块净流出42.62亿。\n  \n个股方面，兆易创新净买入8.79亿元位居首位，长电科技、瑞芯微、澜起科技主力资金净流入居前；新易盛净卖出14.84亿元位居首位，中际旭创、天孚通信、华虹宏力净流出额居前。"
-        }
-      ],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (天孚通信 (300394.SZ) | 软通动力 (301236.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-30 15:15:16 CST",
     "time_str": "15:15",
     "date_str": "2026-11-30",
@@ -30371,6 +30254,123 @@
           "ofi": -0.018,
           "flow_status": "买卖力量均衡",
           "weight_pct": 24.38
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、新易盛高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 新易盛 (300502.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [
+        {
+          "ticker": "300502.SZ",
+          "name": "新易盛",
+          "time": "14:02:26",
+          "title": "【AI端侧迎来密集催化，端侧算力、连接产业链加速发展，创业板人工智能ETF华宝（159363）涨超2%】12月21日，创...",
+          "source": "7x24 财经直播 / 财联社",
+          "sentiment": "积极偏多",
+          "score": 0.4,
+          "summary": "【AI端侧迎来密集催化，端侧算力、连接产业链加速发展，创业板人工智能ETF华宝（159363）涨超2%】12月21日，创业板人工智能ETF华宝（159363）交投活跃，截止发稿涨2.38％，成交额7.86亿元，流动性位居同类第一名。资金流向方面，上周五获4891万元净申购。最新规模51亿元。产品策略上，基金紧密跟踪创业板人工智能指数，主要采用完全复制法，按成分股及权重构建组合，以控制跟踪偏离度和跟踪误差。指数覆盖创业板AI核心企业，前十大权重股包括新易盛、中际旭创、天孚通信、协创数据、江波龙等，集中体现光通信、算力硬件、存储、软件应用等方向。市场基本面方面，全球AI算力需求持续扩张，1.6T光模块放量、CPO与高速互联技术推进，产业链订单与盈利预期仍在验证。政策端，中央经济工作会议提出深入推进“人工智能＋”行动，工信部等部门持续支持高端芯片、算法、智算中心及行业应用落地，资本市场也为科技企业提供更包容的融资环境。估值方面，截至12月18日，创业板人工智能指数PE-TTM约29.22倍，处于历史较低分位。国泰海通认为，随着模型能力的发展和对应用场景的挖掘，AI端侧产品持续保持快速的更新迭代，预计随着端侧算力和解决方案成熟度的提升，端侧产品的丰富度和销量将迎来快速增长。光大证券表示，光模块及上游2027年需求高增确定性较强，供给保障、平台型技术、产业链整合能力决定企业竞争优势。预计2027年可插拔光模块仍将占据市场主导地位，800G需求持续增长、1.6T加速渗透，NPO/CPO逐步进入商业化导入阶段。看好兼具技术壁垒、客户认证优势及持续产品升级能力的光连接企业。对投资者而言，创业板人工智能ETF华宝（159363）可作为一篮子布局创业板AI产业链的工具，其规模和成交活跃度为交易提供便利。"
+        }
+      ],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 新易盛 (300502.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-21 14:45:14 CST",
+    "time_str": "14:45",
+    "date_str": "2026-12-21",
+    "portfolio_value": 80378.86,
+    "cash": 20736.86,
+    "stock_market_value": 59642.0,
+    "cash_ratio_pct": 25.8,
+    "stock_ratio_pct": 74.2,
+    "account_nav": 0.8038,
+    "bench_nav": 0.8806,
+    "bench_change_pct": -0.32,
+    "alpha_pct": -7.68,
+    "warnings_count": 0,
+    "warnings": [],
+    "positions": [
+      {
+        "ticker": "300124.SZ",
+        "name": "汇川技术",
+        "shares": 700,
+        "avg_cost": 57.42,
+        "last_price": 57.31,
+        "market_value": 40117.0,
+        "change_pct": 1.22,
+        "pnl": -77.0,
+        "pnl_pct": -0.19,
+        "ofi": 0.057,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 49.91
+      },
+      {
+        "ticker": "300502.SZ",
+        "name": "新易盛",
+        "shares": 100,
+        "avg_cost": 197.35,
+        "last_price": 195.25,
+        "market_value": 19525.0,
+        "change_pct": -1.13,
+        "pnl": -210.0,
+        "pnl_pct": -1.06,
+        "ofi": -0.031,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 24.29
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 80378.86,
+      "cash": 20736.86,
+      "stock_market_value": 59642.0,
+      "cash_ratio_pct": 25.8,
+      "stock_ratio_pct": 74.2,
+      "account_nav": 0.8038,
+      "bench_nav": 0.8806,
+      "alpha_pct": -7.68,
+      "warnings_count": 0,
+      "warnings": [],
+      "positions": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "shares": 700,
+          "avg_cost": 57.42,
+          "last_price": 57.31,
+          "market_value": 40117.0,
+          "change_pct": 1.22,
+          "pnl": -77.0,
+          "pnl_pct": -0.19,
+          "ofi": 0.057,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 49.91
+        },
+        {
+          "ticker": "300502.SZ",
+          "name": "新易盛",
+          "shares": 100,
+          "avg_cost": 197.35,
+          "last_price": 195.25,
+          "market_value": 19525.0,
+          "change_pct": -1.13,
+          "pnl": -210.0,
+          "pnl_pct": -1.06,
+          "ofi": -0.031,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 24.29
         }
       ]
     },
