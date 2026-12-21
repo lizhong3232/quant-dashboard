@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-20 19:45:16",
+  "audit_time": "2026-12-20 20:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 14,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-21 11:49:31",
+      "text": "KEYSTONE REALTORS与丸红签署不具约束力的谅解备忘录，KEYSTONE和丸红将探讨在印度房地产领域的合作。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 11:48:53",
+      "text": "【IDC：第三季度全球智能眼镜出货408.5万台，同比下滑7.9%】国际数据公司（IDC）最新《全球智能眼镜市场季度跟踪报告》显示，2026年第三季度，全球智能眼镜出货408.5万台，同比下滑7.9%；中国市场出货48.3万台，同比下滑22.4%。表面看是短期缺口，但IDC认为：这轮下滑的本质是品类结构的加速调整——音频眼镜主力机型进入生命周期末期，头显继续收缩，而音频拍摄眼镜与AR/ER眼镜的增量尚不足以完全对冲其他品类的下滑。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 11:45:14",
+      "text": "【温氏股份：披露投资者关系活动相关情况】温氏股份公告称，2026年12月16日-18日，公司前往西安、上海参加多场券商策略会及路演活动，合计35家机构共59位投资者参与。公司出海首站选越南，2027年为建设年，以养鸡先行，同步扫描东南亚市场机会。蛋鸡业务方面，国内蛋鸡产业总产值超5800亿元，公司正培育新增长极。温氏转债2027年3月到期，未转股余额约77亿元，公司正推动转股，同时已备足兑付资金。2027年资本开支初步计划30-50亿元，将视行情动态调整。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-21 11:42:03",
       "text": "【好想你：2026年前三季度营收10.25亿元 净利同比大幅增长】好想你公告称，2026年前三季度公司实现营业收入10.25亿元，归属于上市公司股东的净利润11.70亿元，同比大幅增长。公司围绕“四个坚持不动摇”“十大经营战略”开展工作，推进红枣产业新旧动能转换，聚焦产品结构升级、品类迭代创新，重点布局新质红枣系列产品。产品销售收入9.60亿元，增幅约7%；其中糯香枣项目实现销售收入1.30亿元，同比增长0.47亿元，增幅约56%。",
@@ -155,18 +191,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 10:41:26",
-      "text": "【三星电子明年HBM出货量份额有望反超SK海力士】市场研究机构Counterpoint Research于21日预计，三星电子明年HBM出货量市场份额将达到40%，超过SK海力士的37%，升至第一位。今年，SK海力士预计将以46%的市场份额位居第一，三星电子则以31%的份额排名第二。这意味着，三星电子的市场份额预计将在一年内上升9个百分点，而SK海力士将下降9个百分点，双方排名随之互换。美光科技的市场份额预计将从今年的22%小幅升至明年的23%。与此同时，HBM4市场竞争预计将进一步加剧。Counterpoint Research预计，今年第三季度，SK海力士、三星电子和美光科技三家公司均已开始实现HBM4的大规模营收。从明年起，HBM4在各家公司营收中的占比预计都将达到两位数。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
