@@ -2,112 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-11-30 14:00:15 CST",
-    "time_str": "14:00",
-    "date_str": "2026-11-30",
-    "portfolio_value": 87360.71,
-    "cash": 6600.71,
-    "stock_market_value": 80760.0,
-    "cash_ratio_pct": 7.56,
-    "stock_ratio_pct": 92.44,
-    "account_nav": 0.8736,
-    "bench_nav": 0.9008,
-    "bench_change_pct": -0.1,
-    "alpha_pct": -2.72,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [
-      {
-        "ticker": "300394.SZ",
-        "name": "天孚通信",
-        "shares": 300,
-        "avg_cost": 128.36,
-        "last_price": 162.08,
-        "market_value": 48624.0,
-        "change_pct": 0.97,
-        "pnl": 10116.0,
-        "pnl_pct": 26.27,
-        "ofi": -0.084,
-        "flow_status": "主动砸盘出货",
-        "weight_pct": 55.66
-      },
-      {
-        "ticker": "301236.SZ",
-        "name": "软通动力",
-        "shares": 800,
-        "avg_cost": 39.3,
-        "last_price": 40.17,
-        "market_value": 32136.0,
-        "change_pct": 12.02,
-        "pnl": 696.0,
-        "pnl_pct": 2.21,
-        "ofi": 0.16,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 36.79
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 87360.71,
-      "cash": 6600.71,
-      "stock_market_value": 80760.0,
-      "cash_ratio_pct": 7.56,
-      "stock_ratio_pct": 92.44,
-      "account_nav": 0.8736,
-      "bench_nav": 0.9008,
-      "alpha_pct": -2.72,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": [
-        {
-          "ticker": "300394.SZ",
-          "name": "天孚通信",
-          "shares": 300,
-          "avg_cost": 128.36,
-          "last_price": 162.08,
-          "market_value": 48624.0,
-          "change_pct": 0.97,
-          "pnl": 10116.0,
-          "pnl_pct": 26.27,
-          "ofi": -0.084,
-          "flow_status": "主动砸盘出货",
-          "weight_pct": 55.66
-        },
-        {
-          "ticker": "301236.SZ",
-          "name": "软通动力",
-          "shares": 800,
-          "avg_cost": 39.3,
-          "last_price": 40.17,
-          "market_value": 32136.0,
-          "change_pct": 12.02,
-          "pnl": 696.0,
-          "pnl_pct": 2.21,
-          "ofi": 0.16,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 36.79
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，天孚通信、软通动力高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 天孚通信 (300394.SZ) | 软通动力 (301236.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (天孚通信 (300394.SZ) | 软通动力 (301236.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-11-30 14:15:13 CST",
     "time_str": "14:15",
     "date_str": "2026-11-30",
@@ -30279,6 +30173,123 @@
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-12-21 12:30:14 CST",
     "time_str": "12:30",
+    "date_str": "2026-12-21",
+    "portfolio_value": 81106.86,
+    "cash": 20736.86,
+    "stock_market_value": 60370.0,
+    "cash_ratio_pct": 25.57,
+    "stock_ratio_pct": 74.43,
+    "account_nav": 0.8111,
+    "bench_nav": 0.8832,
+    "bench_change_pct": -0.02,
+    "alpha_pct": -7.21,
+    "warnings_count": 0,
+    "warnings": [],
+    "positions": [
+      {
+        "ticker": "300124.SZ",
+        "name": "汇川技术",
+        "shares": 700,
+        "avg_cost": 57.42,
+        "last_price": 58.0,
+        "market_value": 40600.0,
+        "change_pct": 2.44,
+        "pnl": 406.0,
+        "pnl_pct": 1.01,
+        "ofi": 0.159,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 50.06
+      },
+      {
+        "ticker": "300502.SZ",
+        "name": "新易盛",
+        "shares": 100,
+        "avg_cost": 197.35,
+        "last_price": 197.7,
+        "market_value": 19770.0,
+        "change_pct": 0.11,
+        "pnl": 35.0,
+        "pnl_pct": 0.18,
+        "ofi": -0.005,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 24.38
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 81106.86,
+      "cash": 20736.86,
+      "stock_market_value": 60370.0,
+      "cash_ratio_pct": 25.57,
+      "stock_ratio_pct": 74.43,
+      "account_nav": 0.8111,
+      "bench_nav": 0.8832,
+      "alpha_pct": -7.21,
+      "warnings_count": 0,
+      "warnings": [],
+      "positions": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "shares": 700,
+          "avg_cost": 57.42,
+          "last_price": 58.0,
+          "market_value": 40600.0,
+          "change_pct": 2.44,
+          "pnl": 406.0,
+          "pnl_pct": 1.01,
+          "ofi": 0.159,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 50.06
+        },
+        {
+          "ticker": "300502.SZ",
+          "name": "新易盛",
+          "shares": 100,
+          "avg_cost": 197.35,
+          "last_price": 197.7,
+          "market_value": 19770.0,
+          "change_pct": 0.11,
+          "pnl": 35.0,
+          "pnl_pct": 0.18,
+          "ofi": -0.005,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 24.38
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、新易盛高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 新易盛 (300502.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [
+        {
+          "ticker": "300502.SZ",
+          "name": "新易盛",
+          "time": "今日研判",
+          "title": "海外头部云厂商全面提速 800G/1.6T 光模块采购，LPO 与 CPO 方案商业化提速",
+          "source": "中信建投 / 光通信快报",
+          "sentiment": "强劲看多",
+          "score": 0.72,
+          "summary": "新易盛作为全球头部光模块出海先锋，高毛利 800G 光模块良率持续攀升，1.6T 样品送样认证进展顺利，海外营收占比稳步提升。"
+        }
+      ],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 新易盛 (300502.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-21 12:45:13 CST",
+    "time_str": "12:45",
     "date_str": "2026-12-21",
     "portfolio_value": 81106.86,
     "cash": 20736.86,
