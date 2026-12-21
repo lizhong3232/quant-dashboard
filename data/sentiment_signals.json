@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-20 18:45:16",
+  "audit_time": "2026-12-20 19:00:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-21 10:50:56",
+      "text": "FNN民调显示，日本内阁支持率下降3.4个百分点至57.2%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 10:50:12",
+      "text": "【海辰储能总裁王鹏程：储能行业出现结构性分化 公司坚持“不领先、不扩产”】海辰储能联合创始人、总裁王鹏程在接受记者专访时表示，今年上半年部分中小厂商低端产能已经停工，产能利用率可能不足30%，而海辰储能1175Ah级4小时专用电芯及相关一体化系统订单饱满。他认为，未来三年是企业建立差异化竞争优势的关键窗口期，谁能率先建立面向长时储能的先进产能，并具备全链条一体化能力，谁就有望占据领先身位。“不领先、不扩产”是他给公司设定的扩产原则。在他看来，当产能达到百GWh量级后，单纯依靠规模扩张实现降本的边际效应正在收窄，未来降本将更多来自电芯设计优化以及系统集成效率提升。他判断，未来三到五年，全生命周期度电存储成本将成为储能企业竞争的重要分水岭。（第一财经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-21 10:41:26",
       "text": "【三星电子明年HBM出货量份额有望反超SK海力士】市场研究机构Counterpoint Research于21日预计，三星电子明年HBM出货量市场份额将达到40%，超过SK海力士的37%，升至第一位。今年，SK海力士预计将以46%的市场份额位居第一，三星电子则以31%的份额排名第二。这意味着，三星电子的市场份额预计将在一年内上升9个百分点，而SK海力士将下降9个百分点，双方排名随之互换。美光科技的市场份额预计将从今年的22%小幅升至明年的23%。与此同时，HBM4市场竞争预计将进一步加剧。Counterpoint Research预计，今年第三季度，SK海力士、三星电子和美光科技三家公司均已开始实现HBM4的大规模营收。从明年起，HBM4在各家公司营收中的占比预计都将达到两位数。",
@@ -137,42 +161,6 @@
         "matched_names": [],
         "event_category": "涉诉法律风险",
         "sentiment_score": -0.35,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 09:56:26",
-      "text": "【星环聚能完成股改】企查查APP显示，近日，上海星环聚能科技有限公司发生变更，企业名称变更为上海星环聚能科技股份有限公司，企业类型由其他有限责任公司变更为其他股份有限公司（非上市），同时主要人员发生变更。企查查信息显示，该公司成立于2021年10月，注册资本209.01万元，经营范围包含：新兴能源技术研发；新材料技术研发；发电技术服务等。公开信息显示，星环聚能是中国首批聚变能创业企业，采用重复重联球形托卡马克技术路线，目前已建成并成功运行SUNIST-2（与清华合作）。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 09:52:32",
-      "text": "【ST华谊盘中涨停】ST华谊盘中涨停，涨幅19.78%，成交额超9171万元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 09:52:26",
-      "text": "澳大利亚预计到2031年铁矿石出口额将下降25%，至500亿美元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
       }
