@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-20 20:00:17",
+  "audit_time": "2026-12-20 20:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 17,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,66 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-21 12:14:19",
+      "text": "OpenAI总裁Greg Brockman转发贴文，贴文称：ChatGPT 上的广告主数量在短短八个月内增长了 300 倍。3 月底，我们开始追踪 ChatGPT 上的广告时，仅发现了 602 家广告主。到 11 月 30 日，这一数字已超过 181,000 家。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 12:12:26",
+      "text": "【江苏无锡外贸前11个月突破万亿元】无锡海关发布数据，今年前11个月，无锡累计进出口突破万亿大关、达到1.02万亿元，同比增长35.3%，规模位居全国第9，迎来历史性跨越。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 12:10:45",
+      "text": "5年期日本国债收益率下降1.5个基点，至2.125%。20年期日本国债收益率上升1.5个基点至3.585%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 12:06:30",
+      "text": "【温氏股份：预计2027年养鸡业务销售量增长5%左右】就“公司养鸡业务2026年经营情况及2027年销量如何”的问题，温氏股份近日在路演活动中表示，得益于较好的生产成绩，公司2026年养鸡业务预计可实现合理盈利，对养猪板块的亏损起到有效对冲。2027年，公司将持续推动中华土鸡（黄羽肉鸡）业务向食材食品方向转型升级，开展中华土鸡文化推广，同时积极开拓市场，实施黄鸡北上和西拓战略，多措并举推动业务发展，预计2027年销售量增长5%左右。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-21 12:00:44",
+      "text": "【中信里昂：首予中国重汽“优于大市”评级 目标价43港元】中信里昂发布研报称，首予中国重汽(03808)“优于大市”评级，目标价43港元。该行指出，中国重汽投资憧憬在于出口业务，由于非洲及东南亚已成为中国重型卡车出口增长主要来源，需求建基于矿山增产、港口及交通走廊扩建，以及产生持续性货运需求的制造业投资。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-21 11:49:31",
       "text": "KEYSTONE REALTORS与丸红签署不具约束力的谅解备忘录，KEYSTONE和丸红将探讨在印度房地产领域的合作。",
@@ -143,54 +203,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 11:14:24",
-      "text": "【Pimco等巨头展望2027年新兴市场交易策略 将更加注重筛选投资标的】在新兴市场，美联储的降息和美元走弱曾经推动债券及货币汇率普遍上涨，投资者在全球追逐更高收益。到2025年末时，这种乐观共识已经根深蒂固，以至于美国银行策略师David Hauner当时曾感叹道：“新兴市场空头已经绝迹。”然而，又到一年岁末时，这一次市场情绪明显趋于谨慎。随着美联储重新转向加息，力图最终遏制疫情后的通胀飙升，美元持续走强，导致新兴市场货币贬值，进而导致该市场债券投资回报下降。因此，贝莱德和T. Rowe Price Group Inc.等一些大型投资公司短期内倾向于投资以美元计价的发展中国家债券，这既能避免汇率损失，又能在一定程度上抵御潜在的政治和经济冲击。而另一些投资者则变得更加挑剔，将目光投向收益率诱人或有望受益于经济改革的市场。“展望2027年，我们对新兴市场的投资将更加精挑细选，”摩根大通私人银行亚洲利率及外汇策略主管Yuxuan Tang表示。她说，美元走强和美国债券收益率高企正在造成“充满挑战的组合效应”。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 11:00:09",
-      "text": "【汇正财经杨首骏：AI应用正走向云端与终端协同分工】汇正财经2027年度策略会日前在上海举办。汇正财经首席策略师、中国首席经济学家论坛研究院高级研究员杨首骏在会上发表主题演讲。杨首骏认为，随着端侧芯片性能提升、模型轻量化和本地推理能力成熟，AI应用正从以云端调用为主，走向云端与终端协同分工，产业关注点也进一步向终端和应用环节延伸。他表示，模型厂商入局正重塑终端产业分工，AI PC、AI手机、智能穿戴与AR/VR终端、车载AI终端与家用机器人等赛道虽已形成，但市场增量仍不及预期。未来一至两年，端云混合推理有望成为主流架构，原生AI终端新品类加速落地，存储价格回落及垂直场景付费闭环将推动产业规模化发展。杨首骏表示，AI终端产业链价值正从传统结构硬件向模型、系统软件及端侧芯片转移，在芯片配套与模型工具链领域，需求能够随端侧算力与模型调用量同步增长、且已进入头部客户量产清单的相关企业，有望迎来新的发展空间。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 10:50:56",
-      "text": "FNN民调显示，日本内阁支持率下降3.4个百分点至57.2%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-21 10:50:12",
-      "text": "【海辰储能总裁王鹏程：储能行业出现结构性分化 公司坚持“不领先、不扩产”】海辰储能联合创始人、总裁王鹏程在接受记者专访时表示，今年上半年部分中小厂商低端产能已经停工，产能利用率可能不足30%，而海辰储能1175Ah级4小时专用电芯及相关一体化系统订单饱满。他认为，未来三年是企业建立差异化竞争优势的关键窗口期，谁能率先建立面向长时储能的先进产能，并具备全链条一体化能力，谁就有望占据领先身位。“不领先、不扩产”是他给公司设定的扩产原则。在他看来，当产能达到百GWh量级后，单纯依靠规模扩张实现降本的边际效应正在收窄，未来降本将更多来自电芯设计优化以及系统集成效率提升。他判断，未来三到五年，全生命周期度电存储成本将成为储能企业竞争的重要分水岭。（第一财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
