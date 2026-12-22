@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_trades_1m": 19,
-    "total_trades_100k": 96,
+    "total_trades_100k": 99,
     "avg_saved_slippage_bps": 1.89,
     "stop_loss_execution_rate": "100.0%",
     "last_rebalance_time_1m": "2026-09-08 09:30:00 CST (实施进攻期增仓与负Alpha大扫除, 权益升至82.5%)",
-    "last_rebalance_time_100k": "2026-12-20 18:15:02"
+    "last_rebalance_time_100k": "2026-12-21 18:11:06"
   },
   "trades_1m": [
     {
@@ -1834,6 +1834,53 @@
       "price": 197.35,
       "amount": 19735.0,
       "fee": 3.95,
+      "saved_bps": 2.1,
+      "reason": "HYSTERESIS_ENTRY"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-21 18:11:06",
+      "contract_id": "WT-20261221-0117",
+      "action": "SELL",
+      "ticker": "300502.SZ",
+      "name": "新易盛",
+      "shares": 100,
+      "price": 193.86,
+      "amount": 19386.0,
+      "fee": 13.57,
+      "saved_bps": 1.9,
+      "pnl": -349.0,
+      "pnl_pct": -1.77,
+      "reason": "HYSTERESIS_REPLACE"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-21 18:11:06",
+      "contract_id": "WT-20261221-0118",
+      "action": "BUY",
+      "ticker": "688017.SS",
+      "name": "绿的谐波",
+      "shares": 100,
+      "price": 319.88,
+      "amount": 31988.0,
+      "fee": 6.4,
+      "saved_bps": 2.1,
+      "reason": "消灭现金拖累·动用闲置资金建仓强Alpha龙头 (AI服务器与PCB高多层突破)"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-21 18:11:06",
+      "contract_id": "WT-20261221-0119",
+      "action": "BUY",
+      "ticker": "688223.SS",
+      "name": "晶科能源",
+      "shares": 1700,
+      "price": 3.84,
+      "amount": 6528.0,
+      "fee": 1.31,
       "saved_bps": 2.1,
       "reason": "HYSTERESIS_ENTRY"
     }
