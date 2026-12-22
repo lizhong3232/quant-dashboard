@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-21 22:15:17",
+  "audit_time": "2026-12-21 22:30:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "688981.SS": {
+      "ticker": "688981.SS",
+      "name": "中芯国际",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "600519.SS": {
       "ticker": "600519.SS",
       "name": "贵州茅台",
@@ -26,6 +35,34 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-22 14:18:48",
+      "text": "【港股AI硬件股跌幅扩大 中际旭创和长飞光纤光缆跌超10%】AI硬件股午后跌幅扩大，截至发稿中际旭创(03308.HK)和长飞光纤光缆(06869.HK)跌超10%，华虹宏力(01347.HK)跌逾6%、中芯国际(00981.HK)跌逾5%。相关市场上，隔夜美股费城半导体指数跌0.67%，盘中一度跌约2.7%。",
+      "analysis": {
+        "matched_tickers": [
+          "688981.SS"
+        ],
+        "matched_names": [
+          "中芯国际"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-22 14:18:36",
+      "text": "【高盛：信达生物拟收购普合生物强化小分子研发能力，维持“买入”评级】高盛发表研报指，信达生物宣布计划以现金代价15亿元，额外加上与对外授权收入相关的潜在有条件付款，收购苏州普合生物医药100%股权。此次为信达生物首次进行全面规模收购，交易完成后普合生物将成为其全资附属。该行指出，交易成功完成可为信达生物带来涵盖pan-RAS、PRMT5／MAT2A、STAT6等早期但具吸引力的小分子管线；PROTAC、分子胶等新技术；以及经验丰富的小分子研发团队。虽然交易规模相对较小，但此举或显示信达生物在传统授权及研发合作之外，将进一步通过并购引入外部创新。高盛指，信达生物截至今年上半年在手现金约174亿元，其业务已录得盈利并快速增长，资产负债表稳健，物色互补资产可强化多元化管线的灵活性。该行维持“买入”评级，目标价122.28港元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-22 14:09:31",
       "text": "【高盛：内地电讯商加大数据中心及算力投资 拓展AI应用】高盛发布研报称，在5G基建资本开支放缓下，中国电讯营运商正优先加大数据中心及人工智能相关投资，并拓展AI应用以释放更多增长空间。该行指出，2026年10月5G基站部署降至2.7万个，低于同年9月的5.9万个及2025年10月的5.3万个；2026年首十个月新增5G基站44.3万个，同比下跌12.6%，目前预测2026年全年新增5G基站约54万个，低于2025年的58.8万个。尽管5G基站部署放缓，中国移动(00941)2027年采购计划显示其目标算力投资达到逾1,000亿元人民币；而中国电信(00728)推出星辰超智能体TeleAgent，拓展AI应用将推动用户token消费；中国联通(00762)则强调持续加强算力平台投资并提升效率。",
@@ -188,18 +225,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 12:43:46",
-      "text": "【澳大利亚数据中心运营商NextDC股价下跌 因信息披露违规遭集体诉讼】在连续四个交易日累计上涨近8%后，数据中心运营商NextDC股价回落，盘中最大跌幅1.5%，至13.17澳元。赔偿法律服务公司Gordon Legal于周一对这家数据中心运营商提起集体诉讼。诉讼指控NextDC未能及时报告其知悉的问题，违反了信息披露义务并误导了股东。此次诉讼涉及其墨尔本旗舰项目M3数据中心扩建工程遭遇的挫折，该事件曾导致公司股价在10月份暴跌42%。计入本交易日的变动，该股年初至今累计上涨约7%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "涉诉法律风险",
-        "sentiment_score": -0.35,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
