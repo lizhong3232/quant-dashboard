@@ -1,12 +1,50 @@
 {
-  "audit_time": "2026-12-21 18:30:16",
+  "audit_time": "2026-12-21 18:45:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 9,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-22 10:40:03",
+      "text": "【主力资金：长鑫科技净卖出超6亿】截至目前，今日主力资金净流出226.39亿；净流入减速器、汽车零部件、灵巧手等板块，其中减速器板块净流入16.12亿；净流出融资融券、转融券标的、TMT等板块，其中融资融券板块净流出188.03亿。\n  \n个股方面，锋龙股份净买入3.58亿元位居首位，兆威机电、长盈精密、宁德时代主力资金净流入居前；长鑫科技净卖出6.98亿元位居首位，新易盛、中际旭创、华胜天成净流出额居前。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-22 10:39:39",
+      "text": "【Omdia：第三季度中国大陆地区PC出货量下降9%，预计2027年市场将进一步下滑14%】根据Omdia最新研究，2026年第三季度中国大陆地区PC出货量同比下降9%，创下自2024年第一季度以来最大降幅。零部件价格上涨导致所有PC品类的需求均出现疲软。台式机和笔记本电脑出货量降幅相同，分别降至300万台和730万台。平板电脑出货量降幅更为明显，同比下滑26%至650万台。Omdia预计，供应链成本压力在短期内仍将持续，这将导致中国大陆地区PC出货量在2027年进一步下降14%，平板电脑出货量下降6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-22 10:25:39",
       "text": "【中国河南国际合作集团有限公司国际协作中心原主任郭志坚被“双开”】近日，河南省纪委监委对中国河南国际合作集团有限公司国际协作中心原主任郭志坚严重违纪违法问题进行了立案审查调查。经查，郭志坚丧失理想信念，背离初心使命，违反中央八项规定精神，收受可能影响公正执行公务的礼品，接受可能影响公正执行公务的宴请；廉洁底线失守，违规从事营利活动；公器私用，利用职务便利大肆侵吞公款；毫无纪法观念，大搞权钱交易，利用职务便利为他人在项目承揽等方面提供帮助，非法收受巨额财物。郭志坚严重违反党的廉洁纪律和生活纪律，构成严重职务违法并涉嫌贪污、受贿犯罪，且在党的十八大、十九大后不收敛、不收手，性质严重，影响恶劣，应予严肃处理。依据《中国共产党纪律处分条例》《中华人民共和国监察法》《中华人民共和国公职人员政务处分法》等有关规定，经河南省纪委常委会会议研究，决定给予郭志坚开除党籍处分；由河南省监委给予其开除公职处分；收缴其违纪违法所得；将其涉嫌犯罪问题移送检察机关依法审查起诉，所涉财物一并移送。",
@@ -82,66 +120,6 @@
     {
       "timestamp": "2026-12-22 09:54:50",
       "text": "【今年前11个月 浦东新区进出口总值首次突破3万亿元】据上海海关统计，今年前11个月，上海浦东新区外贸进出口总值历史首次突破3万亿元，达3.13万亿元，同比增长24.9%，船舶、集成电路、新能源汽车等高端制造产品出口均实现两位数高速增长。打造社会主义现代化建设引领区六年来，浦东新区累计实现外贸进出口总值16.13万亿元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 09:28:47",
-      "text": "韩国财政部长：预计今年韩国GDP将增长3.8%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 09:27:53",
-      "text": "韩国预计2027年GDP增长3.9%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 09:20:40",
-      "text": "片山：预算必须推动向增长型经济的转型。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 09:20:27",
-      "text": "片山：预算正处于促使工资增长与投资增加的临界点。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-22 09:17:43",
-      "text": "日本财务大臣片山：2027财年预算必须能够确保经济增长，并产生切实的宏观经济影响。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
