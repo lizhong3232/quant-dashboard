@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-22 19:30:17",
+  "audit_time": "2026-12-22 19:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 13,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "601985.SS": {
+      "ticker": "601985.SS",
+      "name": "中国核电",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
@@ -26,6 +35,34 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-23 11:39:01",
+      "text": "泰国 11 月汽车产量同比增长 9.42%（10 月为下降 35.19%）。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 11:32:28",
+      "text": "【中国核电等成立新能源公司，含AI软件开发业务】企查查APP显示，近日，中核（连城）新能源有限公司成立，经营范围包含：软件开发；人工智能应用软件开发；信息系统集成服务；互联网数据服务等。企查查股权穿透显示，该公司由中国核电旗下中核汇能有限公司等共同持股。",
+      "analysis": {
+        "matched_tickers": [
+          "601985.SS"
+        ],
+        "matched_names": [
+          "中国核电"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
     {
       "timestamp": "2026-12-23 11:25:05",
       "text": "【瑞银：降老铺黄金目标价至350港元，维持“买入”评级】瑞银发表报告指，将老铺黄金目标价由600港元降至350港元，维持“买入”评级。该行指出，自2026年1月高位以来金价持续下跌，抑制珠宝需求，消费者因预期金价进一步走弱而延迟购买；老铺黄金调价较慢，进一步削弱相对大众市场珠宝商的竞争力。该行预期，同店销售于2027年首季对比异常高基数下将持续显著下跌，2027年第二季随基数正常化或成转折点。现货金价约每盎司3600美元，对比该行对2027年预测每盎司4600美元，金价回升可望带动消费需求及盈利预期，销售趋势自2027年第二季起企稳。该行下调2026至2028年每股盈利预测21%、49%及48%，主要反映较弱同店销售增长及毛利率假设，新预测意味经调整纯利同比分别升14%、跌25%及升15%。",
@@ -152,42 +189,6 @@
         "sentiment_score": -0.95,
         "is_black_swan": true,
         "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:28:56",
-      "text": "【日本央行警示AI热潮可能触发金融风险】日本央行会议纪要指出，AI相关投资正在提振经济增长，但决策者警告称，若利润未能跟上大规模投资步伐，金融市场可能面临显著回调。日本股市正受益于全球AI需求，但AI相关股价的急剧调整可能带来更广泛的金融风险。日本金融体系保持稳定，但AI投资融资、海外非银行金融机构和潜在市场调整带来的风险不容忽视。决策者还指出，网络攻击威胁上升是金融稳定面临的风险。（新华财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:28:40",
-      "text": "越南央行：明年将重点关注通胀管理，同时支持经济增长。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:21:21",
-      "text": "【阿伏利尤单抗治疗皮肤型红斑狼疮的全球III期临床研究成功】12月22日，阿斯利康宣布，其阿伏利尤单抗治疗皮肤型红斑狼疮的LAVENDER III期试验达到主要终点及所有关键次要终点。这使阿伏利尤单抗成为唯一在系统性红斑狼疮和皮肤型红斑狼疮研究中均取得阳性结果的生物制剂。该研究是一项全球多中心、随机、双盲、安慰剂对照研究，以第24周的CLASI-70应答率为主要终点。其是指皮肤型红斑狼疮面积与严重程度指数的活动度评分（CLASI-A）较基线下降至少70%。这意味着狼疮相关皮肤病变获得明显改善，包括皮损红斑、鳞屑和增厚、黏膜病变和脱发等表现。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
