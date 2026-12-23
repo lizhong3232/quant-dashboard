@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-22 19:45:17",
+  "audit_time": "2026-12-22 20:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 12,
+  "relevant_events_found": 11,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -14,27 +14,33 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600519.SS": {
-      "ticker": "600519.SS",
-      "name": "贵州茅台",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-23 11:52:58",
+      "text": "泰国11月国内汽车销量同比增长17.08%（10月为增长8.71%）。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 11:49:49",
+      "text": "日本财务大臣片山：正如我多次说过的那样，减税带来的预期收入下降将被各种措施所抵消。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-23 11:39:01",
       "text": "泰国 11 月汽车产量同比增长 9.42%（10 月为下降 35.19%）。",
@@ -145,50 +151,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:41:37",
-      "text": "【比亚迪印度商用车累计交付超5000台】据比亚迪消息，北京时间2026年12月17日，比亚迪累计向印度市场出口商用车突破5000台，产品覆盖电动巴士与电动重卡。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:39:24",
-      "text": "【贵州茅台集团在天津成立租赁新公司】企查查APP显示，近日，长风一号租赁（天津）有限公司成立，经营范围包含：融资租赁公司在境内保税地区设立项目公司开展融资租赁业务。企查查股权穿透显示，该公司由中国贵州茅台酒厂（集团）有限责任公司间接全资持股。",
-      "analysis": {
-        "matched_tickers": [
-          "600519.SS"
-        ],
-        "matched_names": [
-          "贵州茅台"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-23 10:38:43",
-      "text": "【润邦股份：GENMA与马尔代夫MPL签署供货合同】据润邦股份消息，近日，GENMA与马尔代夫港口有限公司（MPL）正式签署供货合同。根据合同，GENMA将为MPL提供2台STS、6台RTG和1台MHC。这批设备将服务于MPL位于Thilafushi的新码头，进一步增强MPL整体的港口装卸能力与运营效率。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
