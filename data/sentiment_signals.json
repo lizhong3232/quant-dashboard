@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-22 18:15:19",
-  "total_news_scanned": 50,
-  "relevant_events_found": 6,
+  "audit_time": "2026-12-22 18:30:20",
+  "total_news_scanned": 100,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -17,6 +17,66 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-23 10:28:56",
+      "text": "【日本央行警示AI热潮可能触发金融风险】日本央行会议纪要指出，AI相关投资正在提振经济增长，但决策者警告称，若利润未能跟上大规模投资步伐，金融市场可能面临显著回调。日本股市正受益于全球AI需求，但AI相关股价的急剧调整可能带来更广泛的金融风险。日本金融体系保持稳定，但AI投资融资、海外非银行金融机构和潜在市场调整带来的风险不容忽视。决策者还指出，网络攻击威胁上升是金融稳定面临的风险。（新华财经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 10:28:40",
+      "text": "越南央行：明年将重点关注通胀管理，同时支持经济增长。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 10:21:21",
+      "text": "【阿伏利尤单抗治疗皮肤型红斑狼疮的全球III期临床研究成功】12月22日，阿斯利康宣布，其阿伏利尤单抗治疗皮肤型红斑狼疮的LAVENDER III期试验达到主要终点及所有关键次要终点。这使阿伏利尤单抗成为唯一在系统性红斑狼疮和皮肤型红斑狼疮研究中均取得阳性结果的生物制剂。该研究是一项全球多中心、随机、双盲、安慰剂对照研究，以第24周的CLASI-70应答率为主要终点。其是指皮肤型红斑狼疮面积与严重程度指数的活动度评分（CLASI-A）较基线下降至少70%。这意味着狼疮相关皮肤病变获得明显改善，包括皮损红斑、鳞屑和增厚、黏膜病变和脱发等表现。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 10:17:01",
+      "text": "【华谊兄弟王忠军所持1亿元股权被冻结】国家企业信用信息公示系统网站显示，12月22日，中创前海资本有限公司新增一则股权冻结信息，被执行人为华谊兄弟创始人、董事长王忠军，股权所在企业为该公司，冻结股权数额1亿人民币，冻结期限为三年，执行法院为广州市中级人民法院。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 10:16:40",
+      "text": "截至12月21日，越南银行业信贷增长率为15.5%，2025年底为15.5%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-23 10:07:20",
       "text": "【华谊兄弟王忠军所持1亿股权被冻结】天眼查法律诉讼信息显示，近期，中创前海资本有限公司新增一则股权冻结信息，被执行人为华谊兄弟创始人、董事长王忠军，股权所在企业为该公司，冻结股权数额1亿人民币，冻结期限为三年，执行法院为广州市中级人民法院。中创前海资本有限公司成立于2016年7月，法定代表人为王忠军，注册资本6亿人民币，经营范围包括实业投资管理、投资咨询、以自有资金从事投资活动等。股东信息显示，该公司由王忠军、姚克金、刘金成等共同持股，王忠军在该公司的持股比例约为17%。",
@@ -91,6 +151,30 @@
         "sentiment_score": -0.35,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 09:30:31",
+      "text": "问界汽车公众号消息，问界成为北京首批智能网联汽车保险试点车企。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-23 09:28:11",
+      "text": "【商务部：1-11月消费品以旧换新带动相关商品销售超2.2万亿元 惠及超2.8亿人次】商务部消费促进司负责人谈2026年1-11月我国消费市场情况。1-11月，社会消费品零售总额46.1万亿元，增长1.0%，其中，除汽车以外的消费品零售额增长2.8%。基本生活类商品增势良好，粮油食品、饮料、服装分别增长5.8%、4.6%、3.5%。升级类商品保持较快增长，通讯器材、化妆品分别增长15.1%、4.6%。1-11月，消费品以旧换新带动相关商品销售超2.2万亿元，惠及超2.8亿人次。绿色、智能消费需求旺盛，高能效等级家电零售额增长超20%，智能眼镜等可穿戴智能设备零售额持续高速增长，新能源乘用车零售市场渗透率连续八个月突破60%，其中11月份达72.6%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
