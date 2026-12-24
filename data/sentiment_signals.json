@@ -1,12 +1,60 @@
 {
-  "audit_time": "2026-12-23 20:30:18",
+  "audit_time": "2026-12-23 20:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-24 12:42:56",
+      "text": "【南非MeerKAT射电望远镜拍摄到“非洲星云”清晰图像 】南非科技创新部日前发布消息说，扩展后的南非MeerKAT射电望远镜项目拍摄到距离地球约3万光年的“非洲星云”清晰图像。 南非科技创新部22日发表声明说，南非射电天文台本月早些时候发布了扩展后的MeerKAT项目首批观测图像。其中的“非洲星云”图像利用55座MeerKAT天线和9座MeerKAT扩展项目天线共同拍摄，呈现了超新星残骸圆规座X-1的“最佳射电图像”。这是一颗数千年前在银河系内爆炸的恒星留下的残骸，距离地球约3万光年，因其外形轮廓酷似非洲大陆而被称作“非洲星云”。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 12:39:19",
+      "text": "丰田：11月份全球产量同比下降0.2%，至932,408辆。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 12:37:18",
+      "text": "丰田汽车：11月集团全球销量同比下降7.8%，至890,849辆。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 12:36:43",
+      "text": "【最低气温将下降10℃以上 山西发布寒潮黄色预警】12月24日中午，山西省气象台发布寒潮黄色预警，预警区域为临汾市、忻州市、运城市、晋中市、朔州市、大同市、太原市、吕梁市、长治市、晋城市、阳泉市，预警区域48小时内最低气温将下降10℃以上，最低气温小于等于4℃。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-24 12:27:02",
       "text": "【全国住房城乡建设工作会议：房地产市场回稳态势增强 全国新房和二手房交易总量保持平稳】12月23日至24日，全国住房城乡建设工作会议在北京召开。房地产发展新模式稳步构建。巩固保交房攻坚战成果，多措并举满足刚性和改善性住房需求。房地产市场回稳态势增强，各地因城施策稳定房地产市场，全国新房和二手房交易总量保持平稳。常态化推进房地产项目“白名单”机制，满足房地产企业合理融资需求。自3月起全国商品房待售面积连续9个月同比下降。加快构建房地产发展新模式。保障性住房建设稳步推进，完善多层次住房保障体系，推动地级及以上城市建立健全住房保障轮候库。有序推进城中村改造，加快推进城镇危旧房改造。住房公积金制度改革取得重要进展，国务院修订颁布《住房公积金管理条例》，将提取使用范围从6项扩展到9项，满足缴存人不同阶段的多样化住房需求。全年办理住房消费提取2.3万亿元，发放个人住房贷款1.4万亿元。",
@@ -137,42 +185,6 @@
         "sentiment_score": 0.75,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 11:02:30",
-      "text": "【国家能源局：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%】国家能源局发布1-11月份全国电力统计数据。截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%。其中，太阳能发电装机容量13.4亿千瓦，同比增长15.7%；风电装机容量7.2亿千瓦，同比增长20.0%。1-11月份，全国发电设备累计平均利用2633小时，比上年同期降低224小时。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 11:01:34",
-      "text": "隔夜SHIBOR报1.2380%，下降1.50个基点。7天SHIBOR报1.2600%，下降0.90个基点。3个月SHIBOR报1.3790%，下降0.10个基点。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 10:57:25",
-      "text": "【高盛：预计2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%】高盛研究部预计，2027年MSCI中国指数和沪深300指数每股盈利将分别增长15%和12%。高盛首席中国股票策略分析师刘劲津在报告中写道，从主题来看，假设这些主题驱动因素的基本假设成立，高盛研究部10%的中期盈利增速预测也可以分解为三个特有驱动因素的支持：AI、中企出海和影响程度较小的反内卷。分市场来看，刘劲津认为2027年港股盈利增速有望高于趋势水平。推动力主要来自互联网板块和广义软科技板块，预计二者盈利增速将分别从2026年的-3%和14%升至2027年的18% 和22%，得益于利润率正常化（补贴导致的餐饮外卖亏损减少）以及AI/云收入稳健增长。与之相反，占沪深300指数40%盈利权重的AI硬科技板块的盈利增速可能从2026年的 85%放缓至明年的46%。分板块来看，除了互联网公司之外，该研究团队预计，随着净息差和投入成本适度改善，银行和“旧消费”板块将实现稳定的盈利和现金流增长。同时，该团队在报告中强调偏于谨慎的方面包括，预计能源板块盈利同比下降，而且出于对公司具体/特殊原因的考虑，对汽车和科技硬件板块的看法不如卖方预期乐观。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
