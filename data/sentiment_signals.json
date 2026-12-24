@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-23 19:15:17",
+  "audit_time": "2026-12-23 19:30:20",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 8,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -141,18 +141,6 @@
         "matched_names": [
           "中国平安"
         ],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 09:58:50",
-      "text": "【1-11月我国企业在共建“一带一路”国家非金融类直接投资2243.6亿元人民币，同比下降12.2%】商务部数据显示，2026年1-11月，我国企业在共建“一带一路”国家非金融类直接投资2243.6亿元人民币，同比下降12.2%（以美元计为328.5亿美元，下降8%）。对外承包工程方面，我国企业在共建“一带一路”国家承包工程完成营业额10223.7亿元人民币，同比增长11.2%（以美元计为1496.9亿美元，增长16.4%）；新签合同额16219亿元人民币，增长12.4%（以美元计为2374.7亿美元，增长17.7%）。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
         "event_category": "温和经营利好",
         "sentiment_score": 0.4,
         "is_black_swan": false,
