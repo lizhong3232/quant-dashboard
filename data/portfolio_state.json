@@ -1,66 +1,66 @@
 {
   "initial_capital": 1000000.0,
   "cash": 318665.79,
-  "portfolio_value": 944276.79,
+  "portfolio_value": 947098.79,
   "positions": {
     "601166.SS": {
       "name": "兴业银行",
       "shares": 3300,
       "avg_cost": 19.671,
-      "last_price": 19.7,
-      "market_value": 65010.0
+      "last_price": 19.95,
+      "market_value": 65835.0
     },
     "601225.SS": {
       "name": "陕西煤业",
       "shares": 3800,
       "avg_cost": 27.714,
-      "last_price": 29.3,
-      "market_value": 111340.0
+      "last_price": 29.48,
+      "market_value": 112024.0
     },
     "002415.SZ": {
       "name": "海康威视",
       "shares": 3100,
       "avg_cost": 34.096,
-      "last_price": 35.95,
-      "market_value": 111445.0
+      "last_price": 36.34,
+      "market_value": 112654.0
     },
     "600690.SS": {
       "name": "海尔智家",
       "shares": 4800,
       "avg_cost": 23.733,
-      "last_price": 23.24,
-      "market_value": 111552.0
+      "last_price": 23.34,
+      "market_value": 112032.0
     },
     "601318.SS": {
       "name": "中国平安",
       "shares": 1600,
       "avg_cost": 55.013,
-      "last_price": 54.26,
-      "market_value": 86816.0
+      "last_price": 54.9,
+      "market_value": 87840.0
     },
     "601985.SS": {
       "name": "中国核电",
       "shares": 8700,
       "avg_cost": 9.442,
-      "last_price": 9.45,
-      "market_value": 82215.0
+      "last_price": 9.48,
+      "market_value": 82476.0
     },
     "600584.SS": {
       "name": "长电科技",
       "shares": 1100,
       "avg_cost": 54.591,
-      "last_price": 52.03,
-      "market_value": 57233.0
+      "last_price": 50.52,
+      "market_value": 55572.0
     }
   },
   "benchmark": {
     "ticker": "510300.SS",
     "name": "沪深300 ETF",
     "initial_price": 4.616,
-    "last_price": 4.032,
-    "nav": 0.8735
+    "last_price": 4.003,
+    "nav": 0.8672
   },
-  "account_nav": 0.9443,
+  "account_nav": 0.9471,
   "nav_history": [
     {
       "date": "2026-09-06",
@@ -715,6 +715,15 @@
       "account_nav": 0.9443,
       "bench_nav": 0.8735,
       "alpha": 7.08
+    },
+    {
+      "timestamp": "2026-12-23 00:05:11",
+      "date": "2026-12-23",
+      "cash": 318665.79,
+      "portfolio_value": 947098.79,
+      "account_nav": 0.9471,
+      "bench_nav": 0.8672,
+      "alpha": 7.99
     }
   ],
   "created_at": "2026-09-06 11:12:43.386346"
