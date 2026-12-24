@@ -1,22 +1,36 @@
 {
-  "audit_time": "2026-12-23 20:00:16",
+  "audit_time": "2026-12-23 20:15:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 11,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "300750.SZ": {
-      "ticker": "300750.SZ",
-      "name": "宁德时代",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-24 12:06:23",
+      "text": "印度方面表示，火力发电厂煤炭库存较10月份低点增长约49%。截至12月22日，印度火电厂煤炭库存为2587万吨。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 12:05:15",
+      "text": "【法国今年猴痘病例数大幅增长】法国公共卫生署23日发布报告说，今年法国猴痘病例数大幅增长，前11个月共报告533例猴痘病例，约为去年全年报告病例数的近3倍。报告显示，在已确定病毒分支的病例中，84%感染分支Ib毒株，其余感染分支IIb毒株。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-24 11:57:15",
       "text": "【机构：2030年中国AI云市场将迈向万亿规模】国际数据公司（IDC）最新发布的《中国AI云市场半年度追踪，2026H1》显示，2026上半年中国AI云市场规模达609.7亿元人民币，同比增长123.0%。IDC预测，2030年中国AI云市场规模将达9,498.6亿元，2026—2030年复合增长率为57.0%。IDC中国高级分析师洪婉婷表示，2026年上半年，中国AI云市场同比翻倍增长。AI IaaS仍是规模基本盘，MaaS正成为最重要的增量来源。这背后是企业用AI方式的变化：大模型与智能体进入核心业务流程，云上负载从“单次调用”走向“持续运行”。IDC预计，到2030年中国AI云市场规模将接近万亿元。未来，算力、数据、模型与安全的协同交付能力，将成为云厂商竞争的关键。从609.7亿元的半年规模到2030年接近万亿元的预测，这一增长并非单一场景驱动，而是新型AI负载自上而下逐层渗透的结果。以下从负载变化、市场结构、竞争格局与未来展望四个层面展开分析。",
@@ -123,22 +137,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 10:40:02",
-      "text": "【主力资金：九阳股份净卖出超8亿】截至目前，今日主力资金净流出27.74亿；净流入人形机器人、机器人概念、减速器等板块，其中人形机器人板块净流入66.61亿；净流出政府控股、国企改革、沪股通等板块，其中政府控股板块净流出43.10亿。\n  \n个股方面，三花智控净买入3.43亿元位居首位，宇树科技、光洋股份、绿的谐波主力资金净流入居前；九阳股份净卖出8.54亿元位居首位，新易盛、宁德时代、永泰能源净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
