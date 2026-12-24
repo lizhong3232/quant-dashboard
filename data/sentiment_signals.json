@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-23 19:30:20",
+  "audit_time": "2026-12-23 19:45:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 8,
+  "relevant_events_found": 7,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -19,22 +19,25 @@
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": -0.35,
-      "news_count": 2,
-      "latest_events": [
-        "涉诉法律风险"
-      ]
-    },
-    "601318.SS": {
-      "ticker": "601318.SS",
-      "name": "中国平安",
-      "avg_sentiment": 0.4,
       "news_count": 1,
       "latest_events": [
-        "温和经营利好"
+        "涉诉法律风险"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-24 11:39:42",
+      "text": "【量子等技术进管网拉动1500亿投资】国家管网集团牵头的战略基础设施场景入选国家发展改革委首批标志性重大应用场景。量子测量、量子通信、工业世界模型等前沿技术已在管网试验场完成真实工况验证，管网调度预测精度达98%。在国家管网战略基础设施应用场景中，多项前沿技术正在协同发挥作用：量子测量实现广覆盖泄漏监测与地质灾害预警，人工智能实现秒级预测性维护与调度，量子通信提供加密指令传输，再加上工业世界模型和国产工业操作系统，共同构建起覆盖感知、决策、控制和传输的安全体系。按规划，战略基础设施应用场景将攻关28项新技术、研发21项新产品，直接带动光纤网络、网络安全设备、数据中心、智能感知终端等领域投资约330亿元，间接激发上下游配套产业活力，形成有效投资拉动超1500亿元，推动前沿技术从行业试验场走向广阔产业大市场。 (央视财经)",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-24 11:02:30",
       "text": "【国家能源局：截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%】国家能源局发布1-11月份全国电力统计数据。截至11月底，全国累计发电装机容量42.0亿千瓦，同比增长10.8%。其中，太阳能发电装机容量13.4亿千瓦，同比增长15.7%；风电装机容量7.2亿千瓦，同比增长20.0%。1-11月份，全国发电设备累计平均利用2633小时，比上年同期降低224小时。",
@@ -109,38 +112,6 @@
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 10:10:44",
-      "text": "【比亚迪与捷豹路虎侵权诉讼，迎来新裁决】今日，荷兰鹿特丹法院驳回捷豹路虎以版权侵权为由针对方程豹钛7提出的全部诉讼请求，其中包含临时禁令申请，并判令捷豹路虎向比亚迪支付28041.7欧元诉讼费用。",
-      "analysis": {
-        "matched_tickers": [
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪"
-        ],
-        "event_category": "涉诉法律风险",
-        "sentiment_score": -0.35,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 10:07:55",
-      "text": "【中国平安继续增持农业银行H股 所持股份占该行H股总数突破27%】港交所披露易最新信息显示，12月21日，中国平安通过旗下公司在场内增持约1.21亿股农业银行H股股份。增持完成后，中国平安通过平安人寿、平安产险、平安健康险合计持有的农行H股数量增至84.17亿股，占该行H股总数突破27%。",
-      "analysis": {
-        "matched_tickers": [
-          "601318.SS"
-        ],
-        "matched_names": [
-          "中国平安"
-        ],
         "event_category": "温和经营利好",
         "sentiment_score": 0.4,
         "is_black_swan": false,
