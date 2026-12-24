@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-23 22:45:17",
+  "audit_time": "2026-12-23 23:00:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 15,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "600030.SS": {
+      "ticker": "600030.SS",
+      "name": "中信证券",
+      "avg_sentiment": -0.4,
+      "news_count": 1,
+      "latest_events": [
+        "温和业绩承压"
+      ]
+    },
     "600276.SS": {
       "ticker": "600276.SS",
       "name": "恒瑞医药",
@@ -26,6 +35,58 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-24 14:59:04",
+      "text": "【埃隆·马斯克距离再度成为万亿美元富豪仅一步之遥】全球首富埃隆·马斯克的身家再次逼近1万亿美元。受SpaceX股价飙升推动，此前该公司成功连续两天完成星舰（Starship）火箭的历史性捕获操作，同时分析师上调了其乐观的目标估值，进一步提振了市场情绪。截至周三下午早些时候，马斯克的净资产增长超过3.7%，增加约350亿美元，达到9788亿美元。不过，当天早些时候，其身家一度达到9879亿美元。此次财富增长主要得益于SpaceX股价周三上涨4.6%。此前一天，SpaceX在得克萨斯州发射场首次利用发射塔上类似筷子的机械臂成功捕获了星舰火箭助推器；随后，公司又成功利用同一套装置捕获了星舰火箭的上面级。截至周三，马斯克仍是全球首富，远远领先于全球第二富豪杰夫·贝索斯，后者的估计身家为3879亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 14:55:34",
+      "text": "【毛里求斯计划依托燃气轮机新增80兆瓦电力满足用电需求】媒体援引2026至2035年综合电力规划报道，毛里求斯计划在2030年前新增两台单机容量40兆瓦的开式循环燃气轮机，以应对不断增长的用电需求，并替换这座印度洋岛国老旧电站。规划同时包含十座变电站的新建与改造工程。变电站及电池储能项目投资合计1.35亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 14:50:23",
+      "text": "【中信证券：年末理财赎回压力有望继续缓释】中信证券测算，截至2026年12月22日，银行理财存续规模约34.7万亿元，较11月末下降约6000亿元，接近2023年—2025年12月平均回撤6600亿元的季节性水平，明显小于2022年末赎回潮期间的单月降幅。12月以来债市逐步企稳，理财产品净值有所修复，但年末银行存款考核及资金回表需求仍对规模形成约束。展望年末，理财赎回压力有望继续缓释，预计全年规模或在34.5万亿元左右。",
+      "analysis": {
+        "matched_tickers": [
+          "600030.SS"
+        ],
+        "matched_names": [
+          "中信证券"
+        ],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-24 14:46:27",
+      "text": "【京东方A：2026年第三季度以来，中小尺寸显示产品出货明显承压】12月24日，京东方A（000725.SZ）发布投资者关系活动记录表。其中提到，2026年第三季度以来，存储短缺和涨价影响持续冲击消费电子行业，相应成本压力传导到消费端，引发部分产品因售价上涨导致销量同比、环比大幅回落，中小尺寸显示产品出货明显承压。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-24 14:37:19",
       "text": "【中国摄像头在巴西卖爆了 中国智能家居火到南半球】年底假期出行催生安防需求，智能摄像头、智能门锁等家用安防产品，在巴西掀起购物热潮。依托人工智能等技术创新，中国智能家居产品正受到越来越多巴西消费者的青睐。“我们有能够识别婴儿呛咳的摄像头。一旦婴儿出现呛咳，摄像头就会识别并向父母发送提醒。如果老人跌倒，摄像头也能够检测到这一动作，并发出提醒。” 巴西电子安防企业协会预计，2026年巴西电子安防市场规模将超过190亿雷亚尔、约合人民币225亿元，同比增长接近两成。不少巴西业内人士表示，人工智能技术的创新应用，将为中国智能家居产品开拓巴西市场带来更多机遇。 （央视财经）",
@@ -144,78 +205,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:41:27",
-      "text": "政府数据显示，沙特10月份进口下降4.8%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:41:19",
-      "text": "沙特10月非石油出口（含再出口）下降12.0%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:41:06",
-      "text": "沙特政府数据显示，10月份商品出口增长28.9%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:40:54",
-      "text": "沙特政府数据显示，沙特10月石油出口增长48.9%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:37:51",
-      "text": "【广州今年涉宅用地出让收官：总成交额超774亿元，比去年增长52.8%】广州本年度涉宅用地出让正式收官。12月24日，广州迎来2026年涉宅用地最后一拍，当日推出的白云区一宗宅地由越秀地产旗下广州悦城房地产开发有限公司以总价42.79亿元竞得。随着该宗地块落槌，广州年内土拍圆满收官。中指研究院监测显示，2026年广州累计成交涉宅用地32宗，成交总金额774.2亿元。（澎湃新闻）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-24 13:30:04",
-      "text": "【日本瑞萨电子将与机器人初创企业Atom合作开发人形机器人芯片】瑞萨电子正与日本机器人初创企业Atom公司建立合作伙伴关系，共同开发人形机器人芯片，以期抓住人工智能驱动型机器设备日益增长的市场需求。瑞萨电子在一份声明中表示，目前正在评估的芯片包括用于控制机器人躯体的微处理器、用于操控关节的微控制器，以及触摸传感器和电源管理组件。双方尚未确定具体的量产和出货时间。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
