@@ -2,30 +2,30 @@
   "account_id": "WHALE-100K-AGGRESSIVE",
   "account_name": "10万元小微基金·20%高弹性复利账户",
   "initial_capital": 100000.0,
-  "cash": 31453.14,
-  "portfolio_value": 78332.14,
-  "account_nav": 0.7833,
+  "cash": 7978.82,
+  "portfolio_value": 78361.82,
+  "account_nav": 0.7836,
   "bench_nav": 1.0017,
   "positions": {
-    "688223.SS": {
-      "name": "晶科能源",
-      "shares": 1700,
-      "avg_cost": 3.84,
-      "last_price": 3.71,
-      "market_value": 6307.0,
-      "pnl": -102.0,
-      "pnl_pct": -1.56,
-      "highest": 3.84
-    },
     "688036.SS": {
       "name": "传音控股",
       "shares": 700,
       "avg_cost": 57.93,
-      "last_price": 57.96,
-      "market_value": 40572.0,
+      "last_price": 58.09,
+      "market_value": 40663.0,
+      "pnl": 112.0,
+      "pnl_pct": 0.28,
+      "highest": 58.09
+    },
+    "300124.SZ": {
+      "name": "汇川技术",
+      "shares": 500,
+      "avg_cost": 59.44,
+      "last_price": 59.44,
+      "market_value": 29720.0,
       "pnl": 0.0,
       "pnl_pct": 0.0,
-      "highest": 57.93
+      "highest": 59.44
     }
   },
   "rules": {
@@ -35,7 +35,7 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-23 00:05:11",
+  "last_updated": "2026-12-23 18:11:06",
   "benchmark": {
     "last_price": 4.003,
     "nav": 0.8672
