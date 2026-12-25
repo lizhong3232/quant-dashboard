@@ -1,31 +1,24 @@
 {
-  "audit_time": "2026-12-24 22:15:17",
+  "audit_time": "2026-12-24 22:30:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 16,
+  "relevant_events_found": 13,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {
-    "600036.SS": {
-      "ticker": "600036.SS",
-      "name": "招商银行",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600519.SS": {
-      "ticker": "600519.SS",
-      "name": "贵州茅台",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    }
-  },
+  "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-25 14:23:04",
+      "text": "【Seedance 2.6发布、豆包工作上新，字节大模型业务ARR超500亿】今天，火山引擎在 FORCE 原动力大会上带来多项发布和产品升级：豆包工作发布企业定制工作台、AI同事会中实时交互等新功能。豆包视频生成模型 Seedance 2.6、豆包3D生成模型 Seed3D 3.0 、Seed 2.2 turbo 发布，豆包世界模型 Seed-World 1.0预览发布，Seedance 3.0也即将与大家见面。豆包大模型家族中，包括视频生成、图像生成、语音生成、世界模型、3D模型在内的五大 GenMedia 模型不断实现 SOTA。当前，Agent 开始参与任务执行与团队协作，AI进入企业生产流程，企业和用户对AI的需求持续增长。截至今年12月，豆包大模型日均 Token 调用量超过400万亿，同比去年增长6倍。截至11月底，字节跳动的大模型业务 ARR 突破500亿元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-25 14:05:03",
       "text": "【比特币明年Q1或反弹至9万美元 但加密老兵警告：只是死猫反弹】受到投资者情绪改善的提振，加密货币市场近日连续反弹，比特币价格重返48000美元上方，以太坊、Solana等代币价格也得到支撑。BitMEX联合创始人Arthur Hayes表示，他已转为看涨比特币，并增持了其他加密货币，但他认为这只是死猫反弹的最后挣扎，而非新一轮牛市的开始。他预测，比特币可能在明年第一季度反弹至7万至9万美元，之后人工智能投资热潮将达到顶峰，包括加密货币在内的所有市场都可能同步暴跌，重演2008年金融危机的崩盘模式。",
@@ -168,50 +161,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25 12:23:55",
-      "text": "【2.3亿条客户记录暗网780美元被卖？招商银行暂未回应】12月25日消息，近日有消息称，专门监测暗网地下市场的DarkWebInformer 披露，有暗网卖家挂牌，标价780美元出售 2.3亿条招商银行客户记录，宣称字段包含姓名、身份证、手机号、开户行、账户余额、客户等级、交易流水等，附带少量样例（标注为2026-09的交易）。监测方本身标注：claim unverified（主张未经核实）。根据截图及境外网络安全资讯平台披露，发帖时间是2026年12月23日，发帖人是“rezee”。招商银行2026年三季报显示，截至9月末，零售客户有2.36亿户。分析人士认为，也可能是卖家利用公开财报数据包装虚假商品，尤其是所谓“订单、购买历史、订阅状态”等字段，带有一定电商数据库特征。至发稿时，招商银行及金融监管部门对此没有回应。（新浪科技）",
-      "analysis": {
-        "matched_tickers": [
-          "600036.SS"
-        ],
-        "matched_names": [
-          "招商银行"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-25 12:20:56",
-      "text": "【华为nova 17 View由龙旗科技代工】华为nova 17 View发布在即，记者从供应链人士处获悉，“该机由龙旗科技独家代工，屏幕由深天马供应，首批规模预计为100万至200万台。”据悉，华为nova数字系列此前由中诺通讯代工。（蓝鲸新闻）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-25 12:19:27",
-      "text": "【酱香白酒行业产教融合共同体成立】据贵州日报今日报道，12月18日，酱香白酒行业产教融合共同体成立大会在贵州轻工职业大学举行，来自省内33家高校、科研机构、行业协会和酱香白酒上下游企业的代表参会。酱香白酒行业产教融合共同体由贵州轻工职业大学、贵州茅台酒股份有限公司、贵阳学院、茅台学院和贵州食品工程职业学院共同牵头组建。会上，酱香白酒行业产教融合共同体正式揭牌，并为28家理事单位授牌，搭建起覆盖贵州酱酒全产业链的常态化协同联动机制。会议发布了该共同体2027年度建设任务，聚焦酿造工艺优化、品质控制、数字化应用等产业真实需求，面向社会公开发布技术攻关课题6项、“揭榜挂帅”课题1项。同时，3所高校聚焦博士创新站建设、校企协同育人和人工智能赋能轻工产业等内容签署校企合作协议。",
-      "analysis": {
-        "matched_tickers": [
-          "600519.SS"
-        ],
-        "matched_names": [
-          "贵州茅台"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
