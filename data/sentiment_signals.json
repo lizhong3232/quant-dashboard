@@ -1,11 +1,29 @@
 {
-  "audit_time": "2026-12-27 18:15:16",
+  "audit_time": "2026-12-27 18:30:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 6,
-  "black_swan_count": 0,
-  "black_swan_alerts": [],
+  "relevant_events_found": 8,
+  "black_swan_count": 1,
+  "black_swan_alerts": [
+    {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "event": "流动性与债务违约",
+      "score": -0.9,
+      "news": "【比亚迪方程豹成被执行人】企查查APP显示，近日，比亚迪汽车工业有限公司、上海方程豹汽车销售有限公司、深圳方程豹汽车销售有限公司新增一则被执行人信息，执行法院为上海市浦东新区人民法院。信息显示，上海方",
+      "time": "2026-12-28 10:17:50"
+    }
+  ],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "002594.SZ": {
+      "ticker": "002594.SZ",
+      "name": "比亚迪",
+      "avg_sentiment": -0.9,
+      "news_count": 1,
+      "latest_events": [
+        "流动性与债务违约"
+      ]
+    },
     "688981.SS": {
       "ticker": "688981.SS",
       "name": "中芯国际",
@@ -17,6 +35,58 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-28 10:29:26",
+      "text": "【全球AI大模型周调用量榜单出炉：TOP 5中国占四席】根据OpenRouter最新数据测算，上周（12月21日至27日）全球AI大模型总调用量为280万亿Token，环比下滑9.09%。其中，上榜的AI大模型中，中国AI大模型周调用量达183.12万亿Token，同期美国AI大模型周调用量为19.18万亿Token。中国大模型周调用量连续35周超过美国，稳居全球首位。上周，全球调用量排名前五的AI大模型中，有四款中国大模型。其中，DeepSeek V4.1 Flash 1214连续两周位居第一，周调用量达118万亿Token，环比增长7%；DeepSeek V4.1 Flash 1017排名第二，周调用量达29.1万亿Token，环比下滑42%；而DeepSeek V4.1 Flash位居第四，周调用量达10.4万亿Token，环比下滑11%。三款上榜DeepSeek模型的调用量合计达157.5万亿Token，占平台总调用量的56.25%。（每经）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 10:25:48",
+      "text": "【北京：1-11月，全市规模以上工业企业实现营业收入29930.2亿元，同比增长1.8%】北京市统计局发布数据显示，1-11月，全市规模以上工业企业实现营业收入29930.2亿元，同比增长1.8%；实现利润总额1952.3亿元，同比增长13%。分登记注册类型看，内资企业实现利润总额1503.6亿元，同比增长39.7%；外商及港澳台投资企业实现利润总额448.7亿元，同比下降31.1%。分规模看，大中型企业实现利润总额1743.1亿元，同比增长18.4%。分行业看，在36个工业行业大类中，11个行业利润同比增长，1个行业由亏转盈。其中，计算机、通信和其他电子设备制造业实现利润总额725.8亿元，同比增长超1倍；医药制造业实现利润总额148.3亿元，同比下降4%；汽车制造业利润总额33.5亿元，同比下降83.4%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 10:19:28",
+      "text": "【大摩：Anthropic企业IT支出占比将升至11%】摩根士丹利估算，Anthropic 在企业信息技术支出中的占比将从 2026 年的 1% 升至 2031 年的约 11%，这一增长前提是客户把 Claude 从试点阶段投入正式业务使用。该行预测，同期其营收将从 530 亿美元增长至约 9500 亿美元，增长动力来自更多大客户以及单个客户支出提升；而 2031 年企业信息技术总支出规模约为 9 万亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 10:17:50",
+      "text": "【比亚迪方程豹成被执行人】企查查APP显示，近日，比亚迪汽车工业有限公司、上海方程豹汽车销售有限公司、深圳方程豹汽车销售有限公司新增一则被执行人信息，执行法院为上海市浦东新区人民法院。信息显示，上海方程豹、深圳方程豹由比亚迪工业间接或者直接控股，比亚迪工业则由比亚迪股份有限公司、BYD (H.K.) CO., LIMITED共同持股。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ"
+        ],
+        "matched_names": [
+          "比亚迪"
+        ],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
     {
       "timestamp": "2026-12-28 10:00:35",
       "text": "【检察机关依法对孙绍骋涉嫌受贿案提起公诉】记者今天（28日）从最高人民检察院获悉，十四届全国人大社会建设委员会原副主任委员孙绍骋涉嫌受贿一案，由国家监察委员会调查终结，移送检察机关审查起诉。最高人民检察院依法以涉嫌受贿罪对孙绍骋作出逮捕决定，并指定由黑龙江省大庆市人民检察院审查起诉。近日，大庆市人民检察院已向大庆市中级人民法院提起公诉。检察机关在审查起诉阶段，依法告知了被告人孙绍骋享有的诉讼权利，并讯问了被告人，听取了辩护人的意见。检察机关起诉指控：被告人孙绍骋利用担任山西省委常委、统战部部长，退役军人事务部党组书记、部长，内蒙古自治区党委书记等职务上的便利以及职权或者地位形成的便利条件，为他人谋取利益，非法收受他人财物，数额特别巨大，依法应当以受贿罪追究其刑事责任。（央视新闻）",
@@ -67,30 +137,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 09:33:00",
-      "text": "【A股电池板块异动拉升】滨海能源、龙蟠科技触及涨停，时代万恒、ST南都、曼恩斯特、石大胜华、科恒股份跟涨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 09:33:00",
-      "text": "【A股磷酸铁锂板块异动拉升】龙蟠科技触及涨停，ST南都、石大胜华、凯恩股份、天力锂能、万润新能、鹏辉能源跟涨。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "退市警示",
-        "sentiment_score": -0.95,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
       }
     }
   ]
