@@ -983,5 +983,104 @@
     "amount": 60038.0,
     "fee": 12.01,
     "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.097978",
+    "action": "SELL",
+    "ticker": "601166.SS",
+    "name": "兴业银行",
+    "shares": 200,
+    "price": 19.92,
+    "amount": 3984.0000000000005,
+    "fee": 2.79,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098036",
+    "action": "SELL",
+    "ticker": "601985.SS",
+    "name": "中国核电",
+    "shares": 8700,
+    "price": 9.78,
+    "amount": 85086.0,
+    "fee": 59.56,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098063",
+    "action": "SELL",
+    "ticker": "600584.SS",
+    "name": "长电科技",
+    "shares": 1100,
+    "price": 48.21,
+    "amount": 53031.0,
+    "fee": 37.12,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098094",
+    "action": "BUY",
+    "ticker": "002415.SZ",
+    "name": "海康威视",
+    "shares": 700,
+    "price": 36.39,
+    "amount": 25473.0,
+    "fee": 5.09,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098123",
+    "action": "BUY",
+    "ticker": "600690.SS",
+    "name": "海尔智家",
+    "shares": 1200,
+    "price": 23.14,
+    "amount": 27768.0,
+    "fee": 5.55,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098149",
+    "action": "BUY",
+    "ticker": "601318.SS",
+    "name": "中国平安",
+    "shares": 700,
+    "price": 54.97,
+    "amount": 38479.0,
+    "fee": 7.7,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098176",
+    "action": "BUY",
+    "ticker": "601225.SS",
+    "name": "陕西煤业",
+    "shares": 400,
+    "price": 29.23,
+    "amount": 11692.0,
+    "fee": 2.34,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098208",
+    "action": "BUY",
+    "ticker": "600276.SS",
+    "name": "恒瑞医药",
+    "shares": 1600,
+    "price": 42.66,
+    "amount": 68256.0,
+    "fee": 13.65,
+    "reason": "LightGBM V2 调仓优化"
+  },
+  {
+    "timestamp": "2026-12-27 18:15:11.098234",
+    "action": "BUY",
+    "ticker": "002463.SZ",
+    "name": "沪电股份",
+    "shares": 1000,
+    "price": 66.66,
+    "amount": 66660.0,
+    "fee": 13.33,
+    "reason": "LightGBM V2 调仓优化"
   }
 ]
