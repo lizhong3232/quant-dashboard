@@ -1,5 +1,5 @@
 {
-  "audit_time": "2026-12-27 20:15:16",
+  "audit_time": "2026-12-27 20:30:15",
   "total_news_scanned": 100,
   "relevant_events_found": 18,
   "black_swan_count": 0,
@@ -7,6 +7,30 @@
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-28 12:22:02",
+      "text": "泰国工业部：预计明年工厂产出将增长2.0%-2.80%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 12:19:47",
+      "text": "【九号公司发布电摩快充方案，拟在苏锡常试点建设补能网络】12月28日消息，界面新闻获悉，九号公司日前在经销商大会暨新品发布会发布SegPower电立方能源方案，涵盖锂电池、快充设备及补能网络。其中，采用电池车身一体化设计的踏板车电池最大容量达12千瓦时，自研的10千瓦充电器支持电摩接入汽车公共充电桩，可在约15分钟内将5千瓦时电池的电量从30%充至80%。九号公司计划整合自建门店快充桩、汽车公共充电站及第三方两轮车充电网点等资源，首批在苏州、无锡、常州的部分门店开展试点，未来将补能网络服务半径缩小至1至3公里。今年1月，九号公司将“电切油”列为三大战略之一，计划用十年时间推动智能电动两轮车替代燃油摩托车。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-28 11:59:38",
       "text": "泰国11月制造业产出同比增长7.66%（调查预估为增长4.80%）。",
@@ -161,30 +185,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 11:18:10",
-      "text": "【多家量化私募暂时“掉队”】种种数据表明，量化私募新一轮洗牌已然启动。某券商渠道的统计数据显示，截至12月18日，多家头部量化私募旗下中证1000、沪深300等指数增强策略产品年内出现负超额，机构之间的超额收益差距显著拉大。与此同时，中国证券投资基金业协会（简称“中基协”）最新数据显示，去年以来新晋的多家百亿级量化私募，如海南盛丰私募、超量子私募、上海睿量私募、上海量魁私募、天算量化等，最新公示管理规模已暂时回落至100亿元以下。多位业内人士认为，一场行业大洗牌可能又要来了。每一轮规模快速增长之后，都会迎来行业的大浪淘沙，而今年市场的极致行情让这一过程来得更快。接下来，量化私募比拼的将是包括人才、算力、超额收益来源丰富性、投资者陪伴等在内的综合实力。（上证报）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 11:15:17",
-      "text": "【中青宝：公司旗下拥有多个数据中心，为客户提供机柜租用、带宽租用等IDC基础服务】有投资者向中青宝（300052.SZ）提问，请问公司有网络安全的技术服务能力吗/宝德控股/宝德科技质押股份若无力还款是否会转入给慧博云通（301316.SZ）实控人？公司连年亏损是否考虑并购量子算力半导体优质资产扭亏为盈？12月28日，公司回答表示，公司旗下拥有多个数据中心，为客户提供机柜租用、带宽租用等IDC基础服务及网络安全等增值服务。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
       }
     }
   ]
