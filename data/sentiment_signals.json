@@ -1,12 +1,48 @@
 {
-  "audit_time": "2026-12-27 20:30:15",
+  "audit_time": "2026-12-27 20:45:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 18,
+  "relevant_events_found": 19,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-28 12:40:18",
+      "text": "【受人工智能相关需求推动，泰国11月工厂产出超预期】在人工智能（AI）相关投资蓬勃发展的强劲推动下，泰国11月制造业产出涨幅超出经济学家预期。 泰国工业经济办公室（OIE）数据显示，11月制造业产出同比增长 7.66%（预期为增长3.78%），10月数据修正为同比增长0.79%。 6位受访经济学家的预期区间为增长0.60%至6.80%。 工业经济办公室主任威拉蓬（Weeraphong Iamjaroenchai）在周一的新闻发布会上表示，电子机械及零部件的产量超出了预期。 威拉蓬预计，受中东紧张局势及全球利率走高拖累，2027年制造业生产指数（MPI）将增长 2%–2.8%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "重大业绩预增",
+        "sentiment_score": 0.95,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 12:30:56",
+      "text": "日本经济产业省：日本11月煤油销售同比下降1.2%，11月汽油销售同比下降1.1%，11月石油产品总销量同比下降3.9%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-28 12:30:28",
+      "text": "日本11月原油进口量同比增长5.3%。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-28 12:22:02",
       "text": "泰国工业部：预计明年工厂产出将增长2.0%-2.80%。",
@@ -142,42 +178,6 @@
     {
       "timestamp": "2026-12-28 11:24:44",
       "text": "【新财年预算再创新高 日本财政可持续性遭质疑】12月25日，日本政府在内阁会议上通过2027年度预算案，一般会计支出总额高达151.66万亿日元（约合9370亿美元），连续第三年刷新历史纪录。面对经济复苏乏力、物价上涨及复杂的地缘政治环境，高市政府试图通过扩大公共投资、增加防卫开支以及减税来提振经济。然而，在日本政府债务高企、国债收益率持续走高的背景下，这份创纪录的预算案迅速引发了国内外媒体对日本财政可持续性的广泛质疑。日本《每日新闻》25日的报道指出，日本政府一边大幅增加防卫与增长领域开支，一边计划自2027年4月起暂时下调食品消费税以缓解民生压力。在缺乏长期稳定资金来源的情况下贸然减税，叠加支出持续扩张，可能加剧市场对日本财政可持续性的担忧。（央视）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 11:23:28",
-      "text": "【华发集团所持305.4亿股权被冻结】天眼查法律诉讼信息显示，近日，珠海华发集团有限公司新增多条股权冻结信息，被执行人均为该公司，股权所在企业分别为珠海科技产业集团有限公司、珠海农村商业银行股份有限公司、珠海华发投资控股集团有限公司，冻结股权数额分别为300亿人民币、3亿余元人民币、2.4亿余元人民币，冻结期限均为三年，执行法院包括福建省厦门市思明区人民法院、广东省珠海市香洲区人民法院等。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "流动性与债务违约",
-        "sentiment_score": -0.9,
-        "is_black_swan": true,
-        "action_signal": "EMERGENCY_LIQUIDATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 11:22:55",
-      "text": "德国联邦劳工局局长Andrea Nahles预计，受制造业增长乏力影响，德国就业市场2027年仅会出现小幅改善。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-28 11:18:45",
-      "text": "【花旗：下调微软目标价至650美元，维持“买入”评级】花旗发表报告指，微软股价自第一财季业绩公布以来跑输同业17%，今年以来亦跌10%，投资者正权衡人工智能实验室竞争影响、系统中断，以及OpenAI收入的利弊。该行仍看好2027财年余下时间，预期微软仍是企业AI普及及持续保安需求的主要受惠者。该行因11月Outlook系统中断及汇兑逆风，下调短期增长预测。管理层指中断对M365固定汇率增长构成约1至2个百分点影响，主要集中于第二财季，同时调整Azure增长轨迹，认为Foundry将成为日益重要的增长动力。该行估计微软网络保安业务过去12个月收入接近330亿美元，在AI驱动威胁加速下仍有上行空间。该行维持“买入”评级，但将目标价由680美元下调至650美元，相当于2029财年每股盈利约22倍。",
       "analysis": {
         "matched_tickers": [],
         "matched_names": [],
