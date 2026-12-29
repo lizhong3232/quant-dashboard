@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-28 22:45:25",
+  "audit_time": "2026-12-28 23:00:22",
   "total_news_scanned": 100,
-  "relevant_events_found": 20,
+  "relevant_events_found": 19,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -12,8 +12,8 @@
       "avg_sentiment": 0.2,
       "news_count": 2,
       "latest_events": [
-        "行业资讯/宏观动态",
-        "温和经营利好"
+        "温和经营利好",
+        "行业资讯/宏观动态"
       ]
     },
     "600030.SS": {
