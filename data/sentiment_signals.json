@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-28 18:15:16",
+  "audit_time": "2026-12-28 18:30:15",
   "total_news_scanned": 100,
-  "relevant_events_found": 6,
+  "relevant_events_found": 9,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -26,6 +26,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-29 10:26:34",
+      "text": "低价地产股遭遇抛售，荣盛发展、*ST发展、栖霞建设、绿地控股、福星股份等跌停，抛压向板块扩散，深深房A、华侨城A、华发股份、新城控股、万科A、苏宁环球、金地集团等大幅走低。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-29 10:23:20",
+      "text": "【中公教育所持317万股权被冻结】天眼查法律诉讼信息显示，近日，中公教育科技股份有限公司新增一则股权冻结信息，被执行人为该公司，股权所在企业为上海最会保网络科技有限公司，冻结股权数额317.25万人民币，冻结期限为三年，执行法院为杭州市钱塘区人民法院。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "流动性与债务违约",
+        "sentiment_score": -0.9,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-29 10:18:24",
+      "text": "【五年多来，北京总消费年均增长3.7%】昨天，市政府新闻办举行北京培育建设国际消费中心城市工作成效和亮点新闻发布会，披露北京培育建设国际消费中心城市“成绩单”。五年多来，北京消费市场韧性持续增强，总消费年均增长3.7%。据市统计局监测评估，2025年，北京培育建设国际消费中心城市总指数达111.8，较2021年提升17.1个百分点。市商务局副局长、新闻发言人卢慧玲介绍，北京首店品牌矩阵持续扩容，2021年以来，全市引进各类首店超5000家，其中落地全球首店、亚洲首店等高能级首店763家。今年1至11月，北京新增各类首店超900家，举办首发、首秀、首展活动千余场。（北京日报）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-29 10:06:18",
       "text": "【天赐材料与宁德时代深化长期合作】12月29日，据天赐材料消息，近日，天赐材料全资子公司天赐（广州）供应链有限公司与宁德时代新能源科技股份有限公司签订《采购合作协议》。根据协议，2027年至2029年，宁德时代预计向天赐材料采购225万吨电解液产品，并额外采购六氟磷酸锂产品，具体采购量以实际订单为准。",
