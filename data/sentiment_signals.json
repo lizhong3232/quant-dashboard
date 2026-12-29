@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-28 18:45:16",
+  "audit_time": "2026-12-28 19:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 9,
+  "relevant_events_found": 8,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -128,18 +128,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-29 09:46:28",
-      "text": "【宁夏电网装机突破1亿千瓦】今天，随着中衡直流配套龙轩第一风电场第三批35.75万千瓦风电机组顺利并入电网，宁夏电网统调装机容量达到10002万千瓦，首次实现“亿千瓦级”突破。其中，新能源装机6521万千瓦，占总装机的65.2%，新能源占比位居全国第7位，新能源利用率达92.8%。近年来，宁夏电网发展迅速，统调装机容量由“十四五”初期的5587万千瓦增长至如今的“破亿”大关。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
