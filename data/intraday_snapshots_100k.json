@@ -2,84 +2,6 @@
   {
     "account_id": "WHALE-100K-AGGRESSIVE",
     "account_name": "10万元小微基金·20%高弹性主升浪账户",
-    "timestamp": "2026-12-09 10:00:15 CST",
-    "time_str": "10:00",
-    "date_str": "2026-12-09",
-    "portfolio_value": 82912.27,
-    "cash": 38584.27,
-    "stock_market_value": 44328.0,
-    "cash_ratio_pct": 46.54,
-    "stock_ratio_pct": 53.46,
-    "account_nav": 0.8291,
-    "bench_nav": 0.8817,
-    "bench_change_pct": -0.44,
-    "alpha_pct": -5.26,
-    "warnings_count": 0,
-    "warnings": [],
-    "positions": [
-      {
-        "ticker": "300124.SZ",
-        "name": "汇川技术",
-        "shares": 800,
-        "avg_cost": 53.99,
-        "last_price": 55.41,
-        "market_value": 44328.0,
-        "change_pct": 2.03,
-        "pnl": 1136.0,
-        "pnl_pct": 2.63,
-        "ofi": 0.19,
-        "flow_status": "强势主动扫货",
-        "weight_pct": 53.46
-      }
-    ],
-    "quant_data": {
-      "portfolio_value": 82912.27,
-      "cash": 38584.27,
-      "stock_market_value": 44328.0,
-      "cash_ratio_pct": 46.54,
-      "stock_ratio_pct": 53.46,
-      "account_nav": 0.8291,
-      "bench_nav": 0.8817,
-      "alpha_pct": -5.26,
-      "warnings_count": 0,
-      "warnings": [],
-      "positions": [
-        {
-          "ticker": "300124.SZ",
-          "name": "汇川技术",
-          "shares": 800,
-          "avg_cost": 53.99,
-          "last_price": 55.41,
-          "market_value": 44328.0,
-          "change_pct": 2.03,
-          "pnl": 1136.0,
-          "pnl_pct": 2.63,
-          "ofi": 0.19,
-          "flow_status": "强势主动扫货",
-          "weight_pct": 53.46
-        }
-      ]
-    },
-    "text_intel": {
-      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术高景气逻辑持续验证",
-      "macro_sentiment_tag": "积极看多 (High Momentum)",
-      "macro_score": 0.58,
-      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
-      "holding_news": [],
-      "nlp_score": 0.62,
-      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
-    },
-    "control_record": {
-      "has_trades": false,
-      "trades": [],
-      "control_status": "ALPHA_DOMINANCE_HOLD",
-      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
-      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
-    }
-  },
-  {
-    "account_id": "WHALE-100K-AGGRESSIVE",
-    "account_name": "10万元小微基金·20%高弹性主升浪账户",
     "timestamp": "2026-12-09 10:15:14 CST",
     "time_str": "10:15",
     "date_str": "2026-12-09",
@@ -33930,6 +33852,165 @@
           "ofi": 0.172,
           "flow_status": "强势主动扫货",
           "weight_pct": 8.95
+        }
+      ]
+    },
+    "text_intel": {
+      "macro_headline": "硬核算力与20%弹性板块放量进攻，汇川技术、绿的谐波、沪电股份高景气逻辑持续验证",
+      "macro_sentiment_tag": "积极看多 (High Momentum)",
+      "macro_score": 0.58,
+      "macro_summary": "创业板 300 与科创板 688 标的动量加速度明显提升，当前双龙头持仓 汇川技术 (300124.SZ) | 绿的谐波 (688017.SS) | 沪电股份 (002463.SZ) 高景气逻辑持续验证，全天维持高弹性主升浪进攻形态。",
+      "holding_news": [
+        {
+          "ticker": "688017.SS",
+          "name": "绿的谐波",
+          "time": "今日研判",
+          "title": "人形机器人谐波减速器核心龙头，特斯拉 Optimus 量产预期驱动订单放量",
+          "source": "华安证券 / 机器人产业链快报",
+          "sentiment": "积极偏多",
+          "score": 0.6,
+          "summary": "绿的谐波是国产谐波减速器绝对龙头，深度绑定人形机器人与工业协作机器人赛道；特斯拉 Optimus Gen-3 量产爬坡带动上游核心零部件放量，公司在精度、寿命与量产一致性上具备国际竞争力。"
+        },
+        {
+          "ticker": "002463.SZ",
+          "name": "沪电股份",
+          "time": "今日研判",
+          "title": "AI 算力高多层 PCB 景气度持续攀升，服务器与交换机订单饱满",
+          "source": "国信证券 / 电子行业",
+          "sentiment": "积极偏多",
+          "score": 0.55,
+          "summary": "沪电股份受益于全球 AI 算力基础设施建设浪潮，高多层 PCB 产品在 GPU 服务器与高速交换机市场份额持续提升，产能利用率维持高位。"
+        }
+      ],
+      "nlp_score": 0.62,
+      "black_swan_status": "0 项违规触发，龙头持仓经营态势强劲"
+    },
+    "control_record": {
+      "has_trades": false,
+      "trades": [],
+      "control_status": "ALPHA_DOMINANCE_HOLD",
+      "decision_badge": "🔒 坚决锁仓吃主升浪 (KEEP_HOLDING)",
+      "decision_rationale": "当前龙头持仓 (汇川技术 (300124.SZ) | 绿的谐波 (688017.SS) | 沪电股份 (002463.SZ)) 稳居第一梯队；外部最强候选未超越现有持仓 15% 门限；且硬性止损 (-2.8%) 与移动止盈 (3.5%) 均未触及，AI 坚决锁仓保护主升浪利润。"
+    }
+  },
+  {
+    "account_id": "WHALE-100K-AGGRESSIVE",
+    "account_name": "10万元小微基金·20%高弹性主升浪账户",
+    "timestamp": "2026-12-29 14:00:15 CST",
+    "time_str": "14:00",
+    "date_str": "2026-12-29",
+    "portfolio_value": 76327.9,
+    "cash": 8170.9,
+    "stock_market_value": 68157.0,
+    "cash_ratio_pct": 10.7,
+    "stock_ratio_pct": 89.3,
+    "account_nav": 0.7633,
+    "bench_nav": 0.864,
+    "bench_change_pct": 0.43,
+    "alpha_pct": -10.07,
+    "warnings_count": 1,
+    "warnings": [
+      "[🚨硬性止损预警] 绿的谐波 (688017.SS) 浮亏 -3.57% 跌破 -2.8% 止损保护红线！"
+    ],
+    "positions": [
+      {
+        "ticker": "300124.SZ",
+        "name": "汇川技术",
+        "shares": 500,
+        "avg_cost": 59.44,
+        "last_price": 58.68,
+        "market_value": 29340.0,
+        "change_pct": -0.2,
+        "pnl": -380.0,
+        "pnl_pct": -1.28,
+        "ofi": 0.088,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 38.44
+      },
+      {
+        "ticker": "688017.SS",
+        "name": "绿的谐波",
+        "shares": 100,
+        "avg_cost": 331.86,
+        "last_price": 320.01,
+        "market_value": 32001.0,
+        "change_pct": -1.04,
+        "pnl": -1185.0,
+        "pnl_pct": -3.57,
+        "ofi": -0.005,
+        "flow_status": "买卖力量均衡",
+        "weight_pct": 41.93
+      },
+      {
+        "ticker": "002463.SZ",
+        "name": "沪电股份",
+        "shares": 100,
+        "avg_cost": 68.49,
+        "last_price": 68.16,
+        "market_value": 6816.0,
+        "change_pct": 0.9,
+        "pnl": -33.0,
+        "pnl_pct": -0.48,
+        "ofi": 0.068,
+        "flow_status": "强势主动扫货",
+        "weight_pct": 8.93
+      }
+    ],
+    "quant_data": {
+      "portfolio_value": 76327.9,
+      "cash": 8170.9,
+      "stock_market_value": 68157.0,
+      "cash_ratio_pct": 10.7,
+      "stock_ratio_pct": 89.3,
+      "account_nav": 0.7633,
+      "bench_nav": 0.864,
+      "alpha_pct": -10.07,
+      "warnings_count": 1,
+      "warnings": [
+        "[🚨硬性止损预警] 绿的谐波 (688017.SS) 浮亏 -3.57% 跌破 -2.8% 止损保护红线！"
+      ],
+      "positions": [
+        {
+          "ticker": "300124.SZ",
+          "name": "汇川技术",
+          "shares": 500,
+          "avg_cost": 59.44,
+          "last_price": 58.68,
+          "market_value": 29340.0,
+          "change_pct": -0.2,
+          "pnl": -380.0,
+          "pnl_pct": -1.28,
+          "ofi": 0.088,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 38.44
+        },
+        {
+          "ticker": "688017.SS",
+          "name": "绿的谐波",
+          "shares": 100,
+          "avg_cost": 331.86,
+          "last_price": 320.01,
+          "market_value": 32001.0,
+          "change_pct": -1.04,
+          "pnl": -1185.0,
+          "pnl_pct": -3.57,
+          "ofi": -0.005,
+          "flow_status": "买卖力量均衡",
+          "weight_pct": 41.93
+        },
+        {
+          "ticker": "002463.SZ",
+          "name": "沪电股份",
+          "shares": 100,
+          "avg_cost": 68.49,
+          "last_price": 68.16,
+          "market_value": 6816.0,
+          "change_pct": 0.9,
+          "pnl": -33.0,
+          "pnl_pct": -0.48,
+          "ofi": 0.068,
+          "flow_status": "强势主动扫货",
+          "weight_pct": 8.93
         }
       ]
     },
