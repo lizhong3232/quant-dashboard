@@ -1,16 +1,52 @@
 {
-  "audit_time": "2026-12-29 19:45:17",
+  "audit_time": "2026-12-29 20:00:18",
   "total_news_scanned": 100,
   "relevant_events_found": 19,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "600900.SS": {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "600519.SS": {
       "ticker": "600519.SS",
       "name": "贵州茅台",
       "avg_sentiment": 0.0,
-      "news_count": 4,
+      "news_count": 5,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "600036.SS": {
+      "ticker": "600036.SS",
+      "name": "招商银行",
+      "avg_sentiment": 0.0,
+      "news_count": 2,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "601318.SS": {
+      "ticker": "601318.SS",
+      "name": "中国平安",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -20,24 +56,6 @@
       "name": "五粮液",
       "avg_sentiment": 0.0,
       "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "600036.SS": {
-      "ticker": "600036.SS",
-      "name": "招商银行",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "300750.SZ": {
-      "ticker": "300750.SZ",
-      "name": "宁德时代",
-      "avg_sentiment": 0.0,
-      "news_count": 3,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -53,6 +71,54 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 11:56:45",
+      "text": "【春季行情或1月下旬启动，红利打底、消费中期布局、成长修复并行，沪深300ETF华泰柏瑞（510300）引关注】12月30日，截止午盘，沪深300ETF华泰柏瑞（510300）涨0.23%，成交额17.44亿元。重仓股方面，宁德时代涨3.84%，贵州茅台、中国平安、长江电力涨超1%，招商银行、紫金矿业、药明康德等跟涨。华泰证券表示，展望后市，春季行情大概率不会缺席，1月下旬或是重要的启动窗口。当前看，配置上维持适度均衡，红利继续作底仓，消费中期仍有配置价值，临近春节时可向小盘小幅倾斜。银河证券表示，建议投资者采取“杠铃”策略。一端聚焦成长板块，经历近期调整后，AI产业链短期存在修复空间，主线凝聚仍需成交放量与产业催化配合，重点布局国产算力、半导体零部件、半导体设备等方向。另一端以红利为底仓，布局银行、煤炭、公用事业、交通运输等板块，并关注向食品饮料、家用电器等消费类红利方向扩散机会。内需方面，以“六张网”为确定性投资底盘，关注服务消费、医疗健康等结构性修复。在产品费率方面，沪深300ETF华泰柏瑞（510300）的管理费率、托管费率分别为0.15%/年、0.05%/年，是当前A股市场权益指数产品中的最低一档费率结构水平，投资者可借道该产品一键布局。",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ",
+          "600900.SS",
+          "600519.SS",
+          "600036.SS",
+          "601318.SS"
+        ],
+        "matched_names": [
+          "宁德时代",
+          "招商银行",
+          "贵州茅台",
+          "中国平安",
+          "长江电力"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 11:54:40",
+      "text": "国家能源局关于进一步推动抽水蓄能高质量发展的指导意见。 其中提到，到2030年，全国抽水蓄能装机规模达到1.6亿千瓦左右，新一代抽水蓄能技术取得突破，“抽水蓄能+”新模式新业态蓬勃发展，一批储能时长8小时以上、具有跨日或周以上调节能力项目启动实施，储能成本稳中有降，布局科学合理、建设积极有序、创新动能强劲、治理协同高效的高质量发展格局基本形成。到2035年，全国抽水蓄能装机规模稳步增长，新一代抽水蓄能技术加快应用，具有跨日或周以上调节能力项目比重显著提升、力争成为新增项目主力，性能更加适配新型电力系统需要，储能成本进一步降低，高质量发展格局更加巩固。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 11:46:49",
+      "text": "越南财政部：2026年越南外商直接投资流入量同比增长17.7%，达325亿美元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-30 11:44:29",
       "text": "【贵州茅台盘中股价1561.12元/股 创2024年10月以来新高】12月30日早盘交易中，贵州茅台盘中上涨1.90%，股价达到1561.12元/股，创下2024年10月以来的新高。2026年初至今，贵州茅台股价上涨17.95%，区间内最大振幅为38.72%，6月29日曾一度跌至1125.41元/股。",
@@ -174,12 +240,12 @@
       "text": "【酿酒板块走强 皇台酒业涨超5%】酿酒板块走强，皇台酒业涨超5%，贵州茅台、兰州黄河、古井贡酒、五粮液等股跟涨。",
       "analysis": {
         "matched_tickers": [
-          "000858.SZ",
-          "600519.SS"
+          "600519.SS",
+          "000858.SZ"
         ],
         "matched_names": [
-          "贵州茅台",
-          "五粮液"
+          "五粮液",
+          "贵州茅台"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
@@ -213,52 +279,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 10:40:03",
-      "text": "【主力资金：新易盛净卖出超6亿】截至目前，今日主力资金净流出169.42亿；净流入白马股、中特估、反内卷等板块，其中白马股板块净流入18.00亿；净流出融资融券、转融券标的、深股通等板块，其中融资融券板块净流出144.72亿。\n  \n个股方面，宁德时代净买入9.03亿元位居首位，比亚迪、榕基软件、紫光股份主力资金净流入居前；新易盛净卖出6.34亿元位居首位，中际旭创、东山精密、强一股份净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ",
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "比亚迪",
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 10:38:53",
-      "text": "【贵州茅台涨超1%，刷新阶段新高】贵州茅台涨超1%，现报1548.58元，刷新阶段新高，较9月低点反弹超27%。",
-      "analysis": {
-        "matched_tickers": [
-          "600519.SS"
-        ],
-        "matched_names": [
-          "贵州茅台"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 10:30:14",
-      "text": "【2027年元旦铁路上海站将迎客流最高峰，预计发送旅客64万人次】记者从铁路上海站获悉，铁路2027年元旦运输期限自2026年12月31日起至2027年1月4日止，共计5天，铁路上海站预计发送旅客228万人次，日均45.6万人次，同比增长2.6%。1月1日，该站将迎来假期客流最高峰，预计发送旅客64万人次；1月3日为返程客流最高峰。 (上观新闻)",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
