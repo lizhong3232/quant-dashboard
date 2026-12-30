@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-29 19:15:18",
+  "audit_time": "2026-12-29 19:30:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 17,
+  "relevant_events_found": 16,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -50,18 +50,21 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "600028.SS": {
-      "ticker": "600028.SS",
-      "name": "中国石化",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 11:18:20",
+      "text": "【科兴制药出海产品英夫利西单抗获巴西ANVISA批准上市】12月30日，据科兴制药消息，其与泰州迈博太科药业有限公司合作出海产品英夫利西单抗生物类似药——类停®（Reminton），近日获得巴西国家卫生监督管理局（ANVISA）颁发的药品注册证书。截至目前，该产品已在印尼、马来西亚、泰国、秘鲁等多个国家获批上市，海外商业化持续推进。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "技术与产品批件",
+        "sentiment_score": 0.75,
+        "is_black_swan": false,
+        "action_signal": "STRONG_ACCUMULATE"
+      }
+    },
     {
       "timestamp": "2026-12-30 11:14:49",
       "text": "【国家能源局：进一步推动抽水蓄能高质量发展】国家能源局发布《关于进一步推动抽水蓄能高质量发展的指导意见》提出，到2030年，全国抽水蓄能装机规模达到1.6亿千瓦左右，新一代抽水蓄能技术取得突破，“抽水蓄能+”新模式新业态蓬勃发展，一批储能时长8小时以上、具有跨日或周以上调节能力项目启动实施，储能成本稳中有降，布局科学合理、建设积极有序、创新动能强劲、治理协同高效的高质量发展格局基本形成。到2035年，全国抽水蓄能装机规模稳步增长，新一代抽水蓄能技术加快应用，具有跨日或周以上调节能力项目比重显著提升、力争成为新增项目主力，性能更加适配新型电力系统需要，储能成本进一步降低，高质量发展格局更加巩固。",
@@ -260,22 +263,6 @@
         "sentiment_score": 0.75,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 10:12:18",
-      "text": "【固态电池概念局部异动 鼎胜新材涨停】固态电池概念盘中局部异动，鼎胜新材涨停，中仑新材、尚水智能、恩捷股份、科恒股份、宁德时代、新宙邦跟涨。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ"
-        ],
-        "matched_names": [
-          "宁德时代"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
