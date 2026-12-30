@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-29 22:45:19",
+  "audit_time": "2026-12-29 23:00:23",
   "total_news_scanned": 100,
-  "relevant_events_found": 20,
+  "relevant_events_found": 21,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -19,13 +19,53 @@
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": 0.0,
-      "news_count": 3,
+      "news_count": 2,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 14:49:05",
+      "text": "【阿维塔T09开启盲订：搭载昆仑3.0智能混动技术，全系标配华为乾崑ADS 5】阿维塔科技举行阿维塔T09技术发布会，正式公布阿维塔T09核心技术。新车基于原生旗舰平台打造，搭载太行架构 3.0 × HUAWEI XMC 3.0、昆仑3.0智能混动技术、华为乾崑ADS 5、宁德时代骁遥超级增·混电池与第三代麒麟电池等多项核心技术。发布会上，阿维塔T09同步开启盲订。（新浪科技）",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 14:48:20",
+      "text": "【ST华谊“20cm”涨停，股价重返1元上方】12月30日，ST华谊（原“华谊兄弟”）高开高走，股价重返1元上方（此前一个交易日收跌0.89元/股），午后实现“20cm”涨停，现报1.07元/股。消息面上，12月29日，ST华谊公告，公司、预重整临时管理人、产业投资人华人文化与三家财务投资人正式签署《财务投资人重整投资协议》。根据协议，三家财务投资人拟以1.2元/股的价格，合计受让约1.42亿股转增股票，投资金额合计约1.7亿元。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 14:47:01",
+      "text": "【康冠科技：智能交互平板产品主要面向海外教育市场，已覆盖行业头部客户】12月30日，康冠科技（001308.SZ）发布投资者关系活动记录表。其中提到，今年前三季度，公司智能交互产品营收规模同比增长约11%。其中，公司该业务分类中的智能交互平板产品主要面向海外教育市场，目前已覆盖行业头部客户。根据DISCIEN数据统计，2026年上半年，公司智能交互平板在生产制造型供应商中的出货量全球排名第一。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-30 14:39:39",
       "text": "【日本 IPO 市场创十余年最差，主板零上市】日本交易所集团数据显示，2026 年日本预计仅 56 家企业上市，为 2013 年以来最低；IPO 募资额约 3600 亿日元，较去年的 1.3 万亿日元下降逾 70%。东京证券交易所主板今年无企业上市。市场放缓主要受下半年股市下跌、美国科技巨头 IPO 分流资金、私募融资增加及利率上升影响。今年退市公司接近 150 家，连续第三年创纪录；上市公司总数预计减少 89 家至 3688 家。贝恩资本和 GIC 投资的软件公司 WHI 因网络攻击放弃年内最大 IPO；SmartNews 上市后股价下跌，估值较 2021 年峰值缩水逾 80%。安永预计，2027 年日本 IPO 数量约为 60 家，仅小幅回升。",
@@ -167,49 +207,13 @@
           "002594.SZ"
         ],
         "matched_names": [
-          "比亚迪",
-          "宁德时代"
+          "宁德时代",
+          "比亚迪"
         ],
         "event_category": "行业资讯/宏观动态",
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:09:23",
-      "text": "【花旗力挺美股AI基础设施软件股】花旗在最新公布的研报中表示，其更新后的指标成绩单显示，基础设施软件领域多个子类别及细分市场的营收增长趋势正在改善，反映出市场需求健康，同时AI驱动及AI赋能的长期增长顺风持续有利。该行认为，随着AI应用逐渐成熟，这些有利因素有望在未来12个月进一步增强。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:06:51",
-      "text": "【瑞银维持Lululemon“中性”评级：客户转化回升，但品牌创新与溢价感知下滑】瑞银维持Lululemon“中性”评级与 92 美元 12 个月目标价，认为这家高端运动服饰品牌在美国的复苏仍需要时间。瑞银依据的是 UBS Evidence Lab 第 12 届年度全球运动服消费者调查，其结论“喜忧参半”：美国消费者购买意愿与老客户转化均在改善，但品牌在创新、高端属性与认知度上一系列历来支撑溢价的特征正在弱化。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:05:00",
-      "text": "【华硕、宏碁和微星库存同比激增140% 存货爆仓仍不打算降价出清】由于需求疲软，中国台湾地区三大个人电脑品牌正面临严峻的库存压力，华硕、宏碁和微星的财报显示，截至今年第三季度末，三家公司的库存总额同比增长近140%，达到6454亿新台币。截至目前，这三家厂商都没有因为库存压力而打算降价销售，专家们也预期短期内个人电脑市场不会出现价格回调。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
