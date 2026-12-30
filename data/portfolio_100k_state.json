@@ -2,39 +2,29 @@
   "account_id": "WHALE-100K-AGGRESSIVE",
   "account_name": "10万元小微基金·20%高弹性复利账户",
   "initial_capital": 100000.0,
-  "cash": 8170.9,
-  "portfolio_value": 77136.9,
-  "account_nav": 0.7714,
+  "cash": 38659.54,
+  "portfolio_value": 74514.54,
+  "account_nav": 0.7451,
   "bench_nav": 1.0017,
   "positions": {
     "300124.SZ": {
       "name": "汇川技术",
       "shares": 500,
       "avg_cost": 59.44,
-      "last_price": 58.85,
-      "market_value": 29425.0,
-      "pnl": -375.0,
-      "pnl_pct": -1.26,
+      "last_price": 58.31,
+      "market_value": 29155.0,
+      "pnl": -565.0,
+      "pnl_pct": -1.9,
       "highest": 59.94
-    },
-    "688017.SS": {
-      "name": "绿的谐波",
-      "shares": 100,
-      "avg_cost": 331.86,
-      "last_price": 326.83,
-      "market_value": 32683.0,
-      "pnl": -361.0,
-      "pnl_pct": -1.09,
-      "highest": 331.86
     },
     "002463.SZ": {
       "name": "沪电股份",
       "shares": 100,
       "avg_cost": 68.49,
-      "last_price": 68.58,
-      "market_value": 6858.0,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
+      "last_price": 67.0,
+      "market_value": 6700.0,
+      "pnl": -149.0,
+      "pnl_pct": -2.18,
       "highest": 68.49
     }
   },
@@ -45,7 +35,7 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-29 00:05:11",
+  "last_updated": "2026-12-29 18:11:09",
   "benchmark": {
     "last_price": 3.988,
     "nav": 0.864
