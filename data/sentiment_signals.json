@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-29 23:15:21",
+  "audit_time": "2026-12-29 23:30:21",
   "total_news_scanned": 100,
-  "relevant_events_found": 20,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -10,15 +10,6 @@
       "ticker": "300750.SZ",
       "name": "宁德时代",
       "avg_sentiment": 0.0,
-      "news_count": 2,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "002594.SZ": {
-      "ticker": "002594.SZ",
-      "name": "比亚迪",
-      "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
@@ -26,6 +17,42 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 15:25:42",
+      "text": "【中邮证券：维持歌华有线“买入”评级，关注估值提升计划进展】中邮证券研报指出，歌华有线Q3业绩阶段性承压，关注估值提升计划进展。2026年前三季度归母净利润1.24亿元，同比增长7146.42%。2026Q3归母净利润亏损0.89亿元，同比由盈转亏。收入端：传统业务承压叠加项目确收节奏影响，收入增长阶段性放缓。利润端：主营业务毛利率持续改善，投资收益波动拖累Q3盈利表现。随着新兴业务拓展、经营效率改善及资本运作持续推进，公司盈利能力与资产回报水平有望逐步提升，叠加市值管理举措落地，长期投资价值有望进一步显现。按2026年12月28日收盘价计算，对应PE分别为32/27/23倍，维持“买入”评级。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 15:22:08",
+      "text": "【小摩：美国空袭古巴为油轮船运再添脆弱因素，重申中远海能H股“增持”评级】摩根大通发表研报指，美国周一对古巴发动空袭，目标据称为无人机制造设施，并警告若谈判失败将采取进一步军事行动。鉴于古巴邻近佛罗里达海峡及尤卡坦海峡(美国墨西哥湾能源出口两大海上通道)，航运投资者密切关注。该行主要观点包括：商业航运大致未受影响，基本情景为不会出现重大中断；若佛罗里达海峡受阻，将较大影响运往欧洲的货运及中型油轮，惟仍有替代航线；海上局势升级或会在运费及中东货源出现回升迹象之际，放大现有油轮供应紧张。该行重申对油轮船运的建设性看法，并维持中远海能H股“增持”评级，目标价26港元，受惠于中东冲突带来的持续船队效率低下，以及潜在货运需求回升。任何与古巴相关的运费上行空间，将属现有投资论点的增量。该行维持中远海能盈利预测不变。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 15:15:49",
+      "text": "【国际机构看好中国、跨国企业加码中国，外交部：中国经济综合优势突出】12月30日，外交部发言人毛宁主持例行记者会。有记者提问，临近年终，世界银行、经合组织等多家国际机构上调全年中国经济增速预期。特尼欧等国际主流咨询机构调查显示，跨国企业看好中国强大的制造能力、经济增长潜力和创新科技实力，近六成投资者认为未来十年中国将成为极其重要的投资市场。发言人对此有何评论?毛宁表示，国际机构看好中国，跨国企业加码中国，反映出对中国经济前景的信心。正如今年中央经济工作会议指出，依托巨大的市场潜力、完整的产业体系、雄厚的人才资源、完备的基础设施、增势强劲的新动能，中国经济基础稳、韧性强、后劲足的综合优势突出。中国将既当好世界工厂，也当好世界市场，不断以中国新发展为世界提供新机遇。（澎湃新闻）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-30 15:06:19",
       "text": "土耳其资本市场委员会宣布调整资本市场监管规则，放宽对冲基金对个股的投资限制，允许适用灵活投资规则的基金扩大对BIST-100指数成分股的投资比例，原有豁免范围仅限于BIST-30成分股。",
@@ -88,18 +115,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:39:39",
-      "text": "【日本 IPO 市场创十余年最差，主板零上市】日本交易所集团数据显示，2026 年日本预计仅 56 家企业上市，为 2013 年以来最低；IPO 募资额约 3600 亿日元，较去年的 1.3 万亿日元下降逾 70%。东京证券交易所主板今年无企业上市。市场放缓主要受下半年股市下跌、美国科技巨头 IPO 分流资金、私募融资增加及利率上升影响。今年退市公司接近 150 家，连续第三年创纪录；上市公司总数预计减少 89 家至 3688 家。贝恩资本和 GIC 投资的软件公司 WHI 因网络攻击放弃年内最大 IPO；SmartNews 上市后股价下跌，估值较 2021 年峰值缩水逾 80%。安永预计，2027 年日本 IPO 数量约为 60 家，仅小幅回升。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     },
     {
@@ -184,30 +199,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:12:42",
-      "text": "【越南将于1月5日开放加密货币市场，可交易比特币】媒体援引越南财政部与SCEX的消息在官网报道，越南将允许在本土交易所开展加密货币交易，Sacom Crypto Asset Exchange（SCEX）成为该国首家持牌平台，自1月5日起提供比特币交易。SCEX公布首批上线16种加密资产，包括比特币（BTC）、以太坊（ETH）、索拉纳（SOL）、BNB、瑞波币（XRP）、波场（TRX）、泰达币（USDT）、美元币（USDC）、泰达黄金（XAUT）、Uniswap（UNI）、Chainlink（LINK）、Ondo（ONDO）、PAX黄金（PAXG）、Ethena（ENA）、Aave（AAVE）以及Worldcoin（WLD）。除比特币这类区块链资产外，名单中还包含锚定美元的稳定币，以及两种黄金背书代币：泰达黄金与PAX黄金。这两种代币每一枚对应一金衡盎司实物黄金，约合31.1克。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "技术与产品批件",
-        "sentiment_score": 0.75,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:12:00",
-      "text": "【张旭：利率新低之后 2027年债市中枢仍可下移、信用分层更明显】光大证券固定收益首席分析师张旭对2027年的判断是：利率中枢仍可下移，二季度或为主要下行窗口，但年内路径并非单边；信用债分化与波动并存，高等级底仓价值仍在，资质偏弱主体需更重视风险补偿与流动性安排。对投资者而言，以长债获取资本利得、以中短债杠杆增强底仓收益、以高等级信用资产稳定组合，同时为供给超预期和机构赎回保留调整空间，或是更稳妥的选择。（新华财经）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "重大业绩预增",
-        "sentiment_score": 0.95,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
       }
     }
   ]
