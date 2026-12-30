@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-29 23:00:23",
+  "audit_time": "2026-12-29 23:15:21",
   "total_news_scanned": 100,
-  "relevant_events_found": 21,
+  "relevant_events_found": 20,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -19,13 +19,37 @@
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": 0.0,
-      "news_count": 2,
+      "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 15:06:19",
+      "text": "土耳其资本市场委员会宣布调整资本市场监管规则，放宽对冲基金对个股的投资限制，允许适用灵活投资规则的基金扩大对BIST-100指数成分股的投资比例，原有豁免范围仅限于BIST-30成分股。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 15:05:54",
+      "text": "【浙大课题组：小城外卖订单量达三年前3.1倍，近六成外卖骑手是本地人】12月30日，浙江大学民营经济研究中心袁哲课题组发布《即时零售如何改变中国小城——基于338个小城的即时服务研究报告》。报告援引淘宝闪购数据显示，外卖服务已100%覆盖调研的338个小城。三年间，这些小城的外卖订单量达到三年前同期的3.1倍，活跃下单用户增长149%，人均下单量增加24%。从就业情况看，与大城市相比，小城骑手呈现出明显的本地化、年轻化特征。淘宝闪购数据显示，小城本地骑手占58.9%，远高于大城市的11.3%。其中129个小城的本地户籍骑手占比超过八成；小城25岁以下骑手占45.2%，也高于大城市的37.",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-30 14:49:05",
       "text": "【阿维塔T09开启盲订：搭载昆仑3.0智能混动技术，全系标配华为乾崑ADS 5】阿维塔科技举行阿维塔T09技术发布会，正式公布阿维塔T09核心技术。新车基于原生旗舰平台打造，搭载太行架构 3.0 × HUAWEI XMC 3.0、昆仑3.0智能混动技术、华为乾崑ADS 5、宁德时代骁遥超级增·混电池与第三代麒麟电池等多项核心技术。发布会上，阿维塔T09同步开启盲订。（新浪科技）",
@@ -184,36 +208,6 @@
         "sentiment_score": 0.95,
         "is_black_swan": false,
         "action_signal": "STRONG_ACCUMULATE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:10:12",
-      "text": "【字节海外再现亿级爆款 PineDrama借两大优势搅动全球短剧格局】一边是国内市场，红果短剧实现月活突破4亿；另一边，凭借这套成熟商业模式，字节跳动在海外市场再次交出一份亮眼成绩单。今年1月，字节跳动海外短剧产品PineDrama正式上线。就在日前，据第三方机构Sensor Tower估算，其全球累计下载量已达1.44亿次，月活跃用户规模攀升至5000万。在竞争白热化的美国应用市场，该产品曾冲上苹果App Store非游戏免费榜前五，排位仅次于ChatGPT，海外增长势头迅猛。（上证报）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 14:10:02",
-      "text": "【主力资金：芯片概念板块净流出超106亿】截至目前，今日主力资金净流出136.20亿；净流入白马股、新能源、央企央资等板块，其中白马股板块净流入35.52亿；净流出芯片概念、融资融券、转融券标的等板块，其中芯片概念板块净流出106.81亿。\n  \n个股方面，宁德时代净买入9.26亿元位居首位，比亚迪、启明星辰、榕基软件主力资金净流入居前；中际旭创净卖出6.90亿元位居首位，新易盛、东山精密、中国长城净流出额居前。",
-      "analysis": {
-        "matched_tickers": [
-          "300750.SZ",
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "宁德时代",
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
