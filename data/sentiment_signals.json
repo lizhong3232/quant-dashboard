@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-29 18:30:17",
+  "audit_time": "2026-12-29 18:45:19",
   "total_news_scanned": 100,
-  "relevant_events_found": 10,
+  "relevant_events_found": 12,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -10,7 +10,7 @@
       "ticker": "002594.SZ",
       "name": "比亚迪",
       "avg_sentiment": 0.0,
-      "news_count": 3,
+      "news_count": 2,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -19,7 +19,16 @@
       "ticker": "300750.SZ",
       "name": "宁德时代",
       "avg_sentiment": 0.0,
-      "news_count": 3,
+      "news_count": 4,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
+    "600519.SS": {
+      "ticker": "600519.SS",
+      "name": "贵州茅台",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
       "latest_events": [
         "行业资讯/宏观动态"
       ]
@@ -32,18 +41,67 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "601633.SS": {
-      "ticker": "601633.SS",
-      "name": "长城汽车",
-      "avg_sentiment": 0.0,
-      "news_count": 2,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-30 10:41:27",
+      "text": "【中国气象局启动重大气象灾害四级应急响应】中央气象台发布寒潮蓝色预警。经综合研判和应急会商，中国气象局于30日9时启动重大气象灾害（寒潮、大风）四级应急响应。受强冷空气影响，预计12月30日至2027年1月2日，我国中东部大部气温普遍下降6℃至8℃，西北地区东部、华北西部和北部、内蒙古、东北地区、黄淮东部等地下降8℃至12℃，内蒙古中东部、黑龙江、吉林东部等地部分地区下降12℃至14℃，局地降温16℃以上；江淮、江南、西南地区东南部等地部分地区下降8℃至10℃，局地降温12℃以上。上述北方部分地区并伴有4至6级风，阵风7至8级，内蒙古中部、华北北部等地局地阵风8至9级；东部和南部海域有7至8级风，阵风9至10级。气象专家提醒，本轮寒潮过程移动速度快、影响范围广，中东部地区降温显著，注意防范心脑血管疾病、呼吸道感染等。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 10:40:03",
+      "text": "【主力资金：新易盛净卖出超6亿】截至目前，今日主力资金净流出169.42亿；净流入白马股、中特估、反内卷等板块，其中白马股板块净流入18.00亿；净流出融资融券、转融券标的、深股通等板块，其中融资融券板块净流出144.72亿。\n  \n个股方面，宁德时代净买入9.03亿元位居首位，比亚迪、榕基软件、紫光股份主力资金净流入居前；新易盛净卖出6.34亿元位居首位，中际旭创、东山精密、强一股份净流出额居前。",
+      "analysis": {
+        "matched_tickers": [
+          "002594.SZ",
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "比亚迪",
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 10:38:53",
+      "text": "【贵州茅台涨超1%，刷新阶段新高】贵州茅台涨超1%，现报1548.58元，刷新阶段新高，较9月低点反弹超27%。",
+      "analysis": {
+        "matched_tickers": [
+          "600519.SS"
+        ],
+        "matched_names": [
+          "贵州茅台"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-30 10:30:14",
+      "text": "【2027年元旦铁路上海站将迎客流最高峰，预计发送旅客64万人次】记者从铁路上海站获悉，铁路2027年元旦运输期限自2026年12月31日起至2027年1月4日止，共计5天，铁路上海站预计发送旅客228万人次，日均45.6万人次，同比增长2.6%。1月1日，该站将迎来假期客流最高峰，预计发送旅客64万人次；1月3日为返程客流最高峰。 (上观新闻)",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-30 10:28:43",
       "text": "港股比亚迪股涨幅扩大至5%。",
@@ -158,42 +216,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 09:38:46",
-      "text": "【港股新能源车股走强 比亚迪股份涨超3%】截至发稿，比亚迪股份(01211.HK)涨3.68%，小鹏集团-W(09868.HK)涨3.66%，长城汽车(02333.HK)涨2.91%，零跑汽车(09863.HK)涨2.76%，理想汽车-W(02015.HK)涨2.02%。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS",
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "长城汽车",
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-30 09:33:21",
-      "text": "【汽车整车板块异动走高，比亚迪涨超5%】汽车整车板块异动走高，比亚迪涨超5%，曙光股份、东风股份、长城汽车、海马汽车跟涨。",
-      "analysis": {
-        "matched_tickers": [
-          "601633.SS",
-          "002594.SZ"
-        ],
-        "matched_names": [
-          "长城汽车",
-          "比亚迪"
-        ],
-        "event_category": "行业资讯/宏观动态",
-        "sentiment_score": 0.0,
-        "is_black_swan": false,
-        "action_signal": "NEUTRAL"
       }
     }
   ]
