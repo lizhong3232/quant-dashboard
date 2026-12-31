@@ -1,11 +1,11 @@
 {
   "summary": {
     "total_trades_1m": 19,
-    "total_trades_100k": 110,
+    "total_trades_100k": 113,
     "avg_saved_slippage_bps": 1.89,
     "stop_loss_execution_rate": "100.0%",
     "last_rebalance_time_1m": "2026-09-08 09:30:00 CST (实施进攻期增仓与负Alpha大扫除, 权益升至82.5%)",
-    "last_rebalance_time_100k": "2026-12-29 18:11:09"
+    "last_rebalance_time_100k": "2026-12-30 18:11:00"
   },
   "trades_1m": [
     {
@@ -2060,6 +2060,53 @@
       "pnl": -2676.0,
       "pnl_pct": -8.06,
       "reason": "STOP_LOSS"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-30 18:11:00",
+      "contract_id": "WT-20261230-0131",
+      "action": "SELL",
+      "ticker": "300124.SZ",
+      "name": "汇川技术",
+      "shares": 500,
+      "price": 58.17,
+      "amount": 29085.0,
+      "fee": 20.36,
+      "saved_bps": 1.9,
+      "pnl": -635.0,
+      "pnl_pct": -2.14,
+      "reason": "STOP_LOSS"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-30 18:11:00",
+      "contract_id": "WT-20261230-0132",
+      "action": "BUY",
+      "ticker": "688041.SS",
+      "name": "海光信息",
+      "shares": 200,
+      "price": 186.5,
+      "amount": 37300.0,
+      "fee": 7.46,
+      "saved_bps": 2.1,
+      "reason": "消灭现金拖累·动用闲置资金建仓强Alpha龙头 (AI服务器与PCB高多层突破)"
+    },
+    {
+      "account": "100k",
+      "account_name": "10万激进高弹性",
+      "timestamp": "2026-12-30 18:11:00",
+      "contract_id": "WT-20261230-0133",
+      "action": "BUY",
+      "ticker": "300014.SZ",
+      "name": "亿纬锂能",
+      "shares": 600,
+      "price": 41.01,
+      "amount": 24606.0,
+      "fee": 4.92,
+      "saved_bps": 2.1,
+      "reason": "HYSTERESIS_ENTRY"
     }
   ]
 }
