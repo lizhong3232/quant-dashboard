@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-30 20:30:17",
+  "audit_time": "2026-12-30 20:45:18",
   "total_news_scanned": 100,
-  "relevant_events_found": 16,
+  "relevant_events_found": 18,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -35,6 +35,30 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-31 12:36:29",
+      "text": "【富时新加坡海峡时报指数收跌0.2%报4846.56点，2026年全年累涨4.3%】 新加坡股市今日迎来2026年最后一个交易日，因元旦前夕实施半日市提前休市，富时新加坡海峡时报指数（STI）收跌0.2%（或11.46点），报4846.56点；2026年全年累计上涨4.3%。\n盘面上，受年末假期交投清淡及获利了结影响，大盘早盘低开后维持窄幅震荡。本地三大银行股集体走软，星展集团（DBS）、华侨银行（OCBC）及大华银行（UOB）均小幅收低；前一日大涨的能源与海事板块出现回调，海庭（Seatrium）回吐部分涨幅；房地产投资信托（REITs）板块表现平淡，消费股泰国酿酒（Thai Beverage）则逆势小幅走高。\n纵观2026年全年，海指走出“先扬后抑”行情，年内曾一度冲高触及5828.50点的历史高位，全年板块分化显著：银行、地产及海事造船板块领涨大盘，其中华侨银行、置地控股（Hongkong Land）及扬子江船业表现尤为突出；而受利率预期波动及基本面因素拖累，部分工业及物流类REITs、博彩旅游及海工股全年承压明显。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "退市警示",
+        "sentiment_score": -0.95,
+        "is_black_swan": true,
+        "action_signal": "EMERGENCY_LIQUIDATE"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 12:33:37",
+      "text": "【上海发布寒潮和大风预警 48小时内降温8℃以上】上海市气象台12月31日10时发布中心城区寒潮蓝色预警信号：预计未来48小时内，上海中心城区大部最低气温将下降8℃以上，最低气温将下降到0℃以下，提醒市民注意防范大风、强降温及持续低温对交通、住建等的不利影响。同时发布的中心城区大风蓝色预警信号显示，预计未来24小时内，上海中心城区大部将出现阵风7级或平均风力5级以上的大风。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
     {
       "timestamp": "2026-12-31 12:24:51",
       "text": "【马斯克发文猛烈抨击《纽约时报》，称其已“堕落腐烂”】12月31日，埃隆·马斯克（Elon Musk）在社交媒体平台X上转发了一则关于《纽约时报》的贴文，并直接发表评论称：“《纽约时报》是堕落腐烂的毒瘤（NY Times is a depraved necrosis）。”马斯克与《纽约时报》长期以来关系紧张，近期双方的摩擦再度升级。就在前一日（12月30日），《纽约时报》发文报道称，马斯克旗下的SpaceX工程师曾秘密使用人工智能公司Anthropic的模型来训练自家聊天机器人Grok，并因此遭到Anthropic切断访问权限。针对该报道，马斯克迅速在X平台上予以反驳。他澄清并非被对方切断权限，而是自己出于数据归属与知识产权的考量主动暂停了相关访问，且双方已在数日内达成共识并恢复了正常使用，特斯拉也于上周与Anthropic签署了长期合作协议。受相关报道影响，SpaceX股价在周三交易中一度承压下跌。此外，本月早些时候，《纽约时报》还对SpaceX旗下人工智能部门提起诉讼，指控其在AI系统训练中侵犯了新闻内容版权。接连的负面报道与法律纠纷，进一步加剧了马斯克对该报的强烈不满。",
@@ -201,30 +225,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-31 11:20:04",
-      "text": "美国政府表示，卢旺达和南非不符合《非洲增长与机遇法案》的要求。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-31 11:18:07",
-      "text": "特朗普终止卢旺达和南非的《非洲增长与机会法案》待遇。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
