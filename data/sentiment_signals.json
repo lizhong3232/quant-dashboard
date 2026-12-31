@@ -1,12 +1,74 @@
 {
-  "audit_time": "2026-12-30 22:45:16",
+  "audit_time": "2026-12-30 23:00:17",
   "total_news_scanned": 100,
-  "relevant_events_found": 11,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
-  "stock_sentiment_summary": {},
+  "stock_sentiment_summary": {
+    "300750.SZ": {
+      "ticker": "300750.SZ",
+      "name": "宁德时代",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    }
+  },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-31 14:57:39",
+      "text": "【群智咨询：预计2030年全球DMS与OMS用CIS出货量增至约1亿颗】群智咨询表示，舱内视觉感知正由驾驶员监测（DMS）向乘员监测（OMS）及全舱环境感知延伸，DMS与OMS协同将推动舱内摄像头配置和系统架构升级。群智咨询预测，全球DMS与OMS用CIS合计出货量将由2025年的3440万颗增长至2030年的约1亿颗；OMS将成为中长期重要增量。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 14:56:33",
+      "text": "【宗馥莉最新发声：跌倒之处 正是蓄力再起的基石】12月31日，宗馥莉在宏盛集团官方公众号发布新年贺词，这也是近期娃哈哈与宏胜停工风波后，宗馥莉最新发声。文中称，回望这一年，市场的风浪从未停歇，变革的浪潮滚滚而来。我们于静夜伏案,反复斟酌每一份方案于晨光之中，共商擘画每一项目标。面对原料波动运力承压的重重考验，仍坚守承诺，将每一车货品如期送达。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和业绩承压",
+        "sentiment_score": -0.4,
+        "is_black_swan": false,
+        "action_signal": "TRIM_RISK"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 14:56:04",
+      "text": "【报道：Palantir扩大与美国国防部的AI合作】美国国防与数据分析公司Palantir正在扩大与美国国防部的人工智能（AI）合作。全球投资银行 William Blair 分析师路易斯·德帕尔马在近期报告中表示，Palantir旗下军事 AI 平台“Maven 智能系统”今年的ARR同比增长158%，突破10亿美元。他预计，该平台明年的 ARR 将达到约20亿美元。美国国防部 2027 财年预算申请中，包含运营 Maven 及另一套战场管理平台所需的23亿美元。为保障政府运营资金至明年 3 月 19 日而制定的临时预算，也为 Maven 相关支出安排了最高 5.68 亿美元。据美国政府官员透露，目前国防部内部已有超过 10 万人使用 Maven。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 14:53:24",
+      "text": "【峰飞航空2吨级eVTOL实现单次飞行航程905.6公里，刷新世界航程纪录】近日，在山东济宁，由峰飞航空科技自主研制的2吨级混合动力电动垂直起降航空器（eVTOL）以平均每小时206公里的航速，连续飞行4小时27分钟，实现单次飞行航程905.6公里，创造了全球2吨级eVTOL航程世界纪录。本次执飞的V2000混动机型搭载航空级大功率增程器，匹配宁德时代专为该机型研制适配、符合航空安全等级要求的大功率混动专用电池系统，在大幅提升续航能力的同时，兼顾飞行的安全性与可靠性。（新浪科技）",
+      "analysis": {
+        "matched_tickers": [
+          "300750.SZ"
+        ],
+        "matched_names": [
+          "宁德时代"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
     {
       "timestamp": "2026-12-31 14:41:23",
       "text": "【博世智能驾控中国区总裁吴永桥：新项目获取额达到年度目标145%，明年出口业务是重要增长机会】博世智能驾控中国区总裁吴永桥今日发布题为《征途万里风正劲 同心奋进再攀峰》的新年信。据悉，2026年博世智能驾控中国区销售额首次突破百亿，同比增长8%，创历史新高；新项目获取额达到年度目标的145%。吴永桥判断，明年的汽车行业更加挑战。“但我始终相信，越是在充满挑战的时期，越是企业实现突破、展现韧性的关键时刻。真正的竞争优势，不仅来自市场增长，更来自客户信任、技术实力、成本竞争力和组织韧性。只要我们坚定战略方向，持续夯实核心能力，深化与客户及合作伙伴的协作，就有信心在行业变革中逆势前行，赢得更大的发展空间。”（新浪科技）",
