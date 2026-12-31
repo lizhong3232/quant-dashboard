@@ -1,11 +1,20 @@
 {
-  "audit_time": "2026-12-30 19:15:14",
+  "audit_time": "2026-12-30 19:30:18",
   "total_news_scanned": 100,
   "relevant_events_found": 4,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {
+    "600030.SS": {
+      "ticker": "600030.SS",
+      "name": "中信证券",
+      "avg_sentiment": 0.0,
+      "news_count": 1,
+      "latest_events": [
+        "行业资讯/宏观动态"
+      ]
+    },
     "002594.SZ": {
       "ticker": "002594.SZ",
       "name": "比亚迪",
@@ -17,6 +26,46 @@
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2026-12-31 11:20:36",
+      "text": "【基金投顾试点机构已超百家】近日，中国证监会宣布了第三批基金投顾试点机构名单，至此，全部入围机构已超百家。其中，券商从29家扩容至53家、基金(含子公司)从25家扩容至40家、第三方销售机构从2家扩容至4家、银行仍为3家。值得一提的是，两家外资机构首次入围，分别是摩根基金和宏利基金。中信证券认为，此次试点扩围后，基金投顾试点机构已超百家，这标志着以基金投顾业务为代表的买方投顾服务已经迈向多层次、广覆盖的常态化发展新阶段。",
+      "analysis": {
+        "matched_tickers": [
+          "600030.SS"
+        ],
+        "matched_names": [
+          "中信证券"
+        ],
+        "event_category": "行业资讯/宏观动态",
+        "sentiment_score": 0.0,
+        "is_black_swan": false,
+        "action_signal": "NEUTRAL"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 11:20:04",
+      "text": "美国政府表示，卢旺达和南非不符合《非洲增长与机遇法案》的要求。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
+    {
+      "timestamp": "2026-12-31 11:18:07",
+      "text": "特朗普终止卢旺达和南非的《非洲增长与机会法案》待遇。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2026-12-31 11:12:07",
       "text": "【美对华光伏反倾销终裁税率有变，公司回应系常规正常浮动】12月28日，美国商务部公布对华晶硅光伏电池及组件反倾销行政复审终裁，将列名主体分为三档现金保证金率：越南VSUN系5家适用6.25%；比亚迪香港公司、晶澳越南公司、隆基马来西亚公司、晶科马来西亚公司等10家适用20.71%；阿特斯系14家适用25.43%。与6月24日初裁相比，阿特斯税率下调0.68个百分点，VSUN上调4.19个百分点，其余获单独税率企业上调0.7个百分点。另有5家企业未获单独税率资格，适用238.95%的中国普遍税率。12月31日，上述列名企业中，一位不愿具名的相关负责人表示，本轮属于常规年度行政复审，税率随核算年份正常浮动，短期内对企业正常经营冲击有限，“全球化贸易壁垒是行业共同面临的挑战”。（界面新闻）",
@@ -31,42 +80,6 @@
         "sentiment_score": 0.0,
         "is_black_swan": false,
         "action_signal": "NEUTRAL"
-      }
-    },
-    {
-      "timestamp": "2026-12-31 10:38:27",
-      "text": "【1-11月北京市大中型重点企业研发费用合计4460.5亿元，同比增长16.3%】2026年1-11月，全市大中型重点企业研发费用[1]合计4460.5亿元，同比增长16.3%，较上年同期提高9.2个百分点，今年以来增速稳步提升。其中，工业实现研发费用638.3亿元，同比增长10.1%，保持稳定增长；信息传输、软件和信息技术服务业在企业算力基础设施建设、算力及云服务采购、大模型研发与应用等方面研发投入持续增加带动下，实现研发费用3390.4亿元，同比增长17.1%，较上年同期提高11.3个百分点；科学研究和技术服务业实现研发费用431.7亿元，同比增长19.8%，较上年同期提高7.4个百分点。（北京市统计局）",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-31 10:33:31",
-      "text": "【佰维存储董事长孙成思：力争2027年度AI新兴端侧存储业务营业收入不低于100亿元】佰维存储董事长、总经理孙成思在2027年新年致辞中表示，2027年，做深场景，拓展高价值增长空间。坚持以场景定义存储，走进客户的真实场景，做深AI端侧，做强企业级与车规级，从响应需求走向与客户共创下一代产品。深化全球重点客户合作，加快新产品导入和规模化交付，力争2027年度AI新兴端侧存储业务营业收入不低于100亿元。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2026-12-31 10:27:44",
-      "text": "【苹果据悉接受三星电子提价 手机内存供货价上调约30%】当地时间12月30日，据市场调研机构群智咨询消息，三星电子要求将供应苹果的移动DRAM价格上调约30%。该机构还称，苹果已接受涨价。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "产品景气提价",
-        "sentiment_score": 0.7,
-        "is_black_swan": false,
-        "action_signal": "STRONG_ACCUMULATE"
       }
     }
   ]
