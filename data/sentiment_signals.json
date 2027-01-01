@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-31 18:45:14",
+  "audit_time": "2026-12-31 19:00:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 22,
+  "relevant_events_found": 21,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -18,24 +18,6 @@
     "600030.SS": {
       "ticker": "600030.SS",
       "name": "中信证券",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "000333.SZ": {
-      "ticker": "000333.SZ",
-      "name": "美的集团",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
-    },
-    "002415.SZ": {
-      "ticker": "002415.SZ",
-      "name": "海康威视",
       "avg_sentiment": 0.0,
       "news_count": 1,
       "latest_events": [
