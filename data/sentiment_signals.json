@@ -1,12 +1,24 @@
 {
-  "audit_time": "2026-12-31 23:30:18",
+  "audit_time": "2026-12-31 23:45:21",
   "total_news_scanned": 100,
-  "relevant_events_found": 19,
+  "relevant_events_found": 20,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2027-01-01 15:40:09",
+      "text": "【重庆江北国际机场口岸流量2026年同比增长超三成】2026年全年，重庆边检总站在江北国际机场口岸查验的出入境人员（含旅客、机组）总量突破320万人次、出入境航班突破2.4万架次，同比均增长约30.5%，创下近6年来江北国际机场口岸年度出入境人员数量新高。（新华社）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2027-01-01 15:16:28",
       "text": "【12月31日，全社会跨区域人员流动量20170.5万人次】2026年12月31日（元旦假期前1日，下同），全社会跨区域人员流动量20170.5万人次，环比增长29.4%，比2025年同期下降2.9%（以下同比均为与2025年同期比较）。其中：铁路客运量1723万人次，环比增长58.5%，同比增长3.3%。公路人员流动量（包括高速公路及普通国省道非营业性小客车人员出行量、公路营业性客运量）18175万人次，环比增长27.7%，同比下降3.5%。其中，公路营业性客运量3392万人次，环比增长14.1%，同比下降5.9%；高速公路及普通国省道非营业性小客车人员出行量14783万人次，环比增长31.3%，同比下降2.9%。水路客运量56.7万人次，环比下降0.3%，同比下降9.5%。民航客运量215.8万人次，环比增长5.3%，同比下降0.5%。（交通运输部）",
@@ -173,18 +185,6 @@
         "sentiment_score": 0.4,
         "is_black_swan": false,
         "action_signal": "MILD_POSITIVE"
-      }
-    },
-    {
-      "timestamp": "2027-01-01 12:45:57",
-      "text": "澳门12月幸运博彩毛收入同比下降4.2%，预估为下降7.7%。",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和业绩承压",
-        "sentiment_score": -0.4,
-        "is_black_swan": false,
-        "action_signal": "TRIM_RISK"
       }
     }
   ]
