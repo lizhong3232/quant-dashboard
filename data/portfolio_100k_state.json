@@ -13,8 +13,8 @@
       "avg_cost": 68.49,
       "last_price": 67.68,
       "market_value": 6768.0,
-      "pnl": -164.0,
-      "pnl_pct": -2.39,
+      "pnl": -81.0,
+      "pnl_pct": -1.18,
       "highest": 68.49
     },
     "688041.SS": {
@@ -23,9 +23,9 @@
       "avg_cost": 186.5,
       "last_price": 192.2,
       "market_value": 38440.0,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
-      "highest": 186.5
+      "pnl": 1140.0,
+      "pnl_pct": 3.06,
+      "highest": 192.2
     },
     "300014.SZ": {
       "name": "亿纬锂能",
@@ -33,9 +33,9 @@
       "avg_cost": 41.01,
       "last_price": 41.44,
       "market_value": 24864.0,
-      "pnl": 0.0,
-      "pnl_pct": 0.0,
-      "highest": 41.01
+      "pnl": 258.0,
+      "pnl_pct": 1.05,
+      "highest": 41.44
     }
   },
   "rules": {
@@ -45,7 +45,7 @@
     "capital_universe": "ChiNext + STAR Market + High-Beta Tech (20% Limit)"
   },
   "created_at": "2026-09-06 23:47:52",
-  "last_updated": "2026-12-31 00:05:12",
+  "last_updated": "2026-12-31 18:11:02",
   "benchmark": {
     "last_price": 4.067,
     "nav": 0.8811

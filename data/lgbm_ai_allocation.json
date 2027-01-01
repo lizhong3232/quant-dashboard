@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30 18:10:57.802557",
+  "timestamp": "2026-12-31 18:11:00.736233",
   "model": "LightGBM GBDT Regressor (16 Microstructure Factors)",
   "features": [
     "mom5",
@@ -54,8 +54,8 @@
       "ticker": "600276.SS",
       "name": "恒瑞医药",
       "industry": "医药生物",
-      "last_price": 43.72,
-      "pure_ai_alpha": 2.1837463759554394,
+      "last_price": 44.34,
+      "pure_ai_alpha": 2.431132166964539,
       "opt_weight_pct": 12.0,
       "shares": 2700
     },
@@ -63,8 +63,8 @@
       "ticker": "000858.SZ",
       "name": "五粮液",
       "industry": "食品饮料",
-      "last_price": 76.65,
-      "pure_ai_alpha": 1.6336547561615498,
+      "last_price": 77.31,
+      "pure_ai_alpha": 1.351099092682236,
       "opt_weight_pct": 12.0,
       "shares": 1500
     },
@@ -72,91 +72,91 @@
       "ticker": "601318.SS",
       "name": "中国平安",
       "industry": "非银金融",
-      "last_price": 56.22,
-      "pure_ai_alpha": 1.263098792054575,
+      "last_price": 56.66,
+      "pure_ai_alpha": 0.9540502057198802,
       "opt_weight_pct": 12.0,
       "shares": 2100
-    },
-    {
-      "ticker": "688981.SS",
-      "name": "中芯国际",
-      "industry": "电子科技",
-      "last_price": 110.23,
-      "pure_ai_alpha": 0.9025716192197166,
-      "opt_weight_pct": 12.0,
-      "shares": 1000
-    },
-    {
-      "ticker": "600900.SS",
-      "name": "长江电力",
-      "industry": "公用事业",
-      "last_price": 30.98,
-      "pure_ai_alpha": 0.8170938340837296,
-      "opt_weight_pct": 12.0,
-      "shares": 3800
-    },
-    {
-      "ticker": "601225.SS",
-      "name": "陕西煤业",
-      "industry": "煤炭能源",
-      "last_price": 30.04,
-      "pure_ai_alpha": 0.7803242000183027,
-      "opt_weight_pct": 12.0,
-      "shares": 3900
     },
     {
       "ticker": "002463.SZ",
       "name": "沪电股份",
       "industry": "电子科技",
-      "last_price": 66.92,
-      "pure_ai_alpha": 0.7419923880103613,
-      "opt_weight_pct": 4.9,
-      "shares": 700
+      "last_price": 67.68,
+      "pure_ai_alpha": 0.9299323650116267,
+      "opt_weight_pct": 12.0,
+      "shares": 1700
+    },
+    {
+      "ticker": "601225.SS",
+      "name": "陕西煤业",
+      "industry": "煤炭能源",
+      "last_price": 30.06,
+      "pure_ai_alpha": 0.8856832206964884,
+      "opt_weight_pct": 12.0,
+      "shares": 3900
+    },
+    {
+      "ticker": "688981.SS",
+      "name": "中芯国际",
+      "industry": "电子科技",
+      "last_price": 111.91,
+      "pure_ai_alpha": 0.8404948407692977,
+      "opt_weight_pct": 12.0,
+      "shares": 1000
+    },
+    {
+      "ticker": "601766.SS",
+      "name": "中国中车",
+      "industry": "机械装备",
+      "last_price": 7.03,
+      "pure_ai_alpha": 0.7231976171655605,
+      "opt_weight_pct": 12.0,
+      "shares": 17000
     },
     {
       "ticker": "601633.SS",
       "name": "长城汽车",
       "industry": "汽车制造",
-      "last_price": 12.21,
-      "pure_ai_alpha": 0.7417522519573867,
-      "opt_weight_pct": 10.1,
-      "shares": 8200
+      "last_price": 12.36,
+      "pure_ai_alpha": 0.5373386438812895,
+      "opt_weight_pct": 3.0,
+      "shares": 2400
     },
     {
       "ticker": "600584.SS",
       "name": "长电科技",
       "industry": "电子科技",
-      "last_price": 49.49,
-      "pure_ai_alpha": 0.5221628698595618,
+      "last_price": 50.34,
+      "pure_ai_alpha": 0.4881873489427695,
       "opt_weight_pct": 2.0,
-      "shares": 400
-    },
-    {
-      "ticker": "600690.SS",
-      "name": "海尔智家",
-      "industry": "家用电器",
-      "last_price": 23.5,
-      "pure_ai_alpha": 0.4075002408935713,
-      "opt_weight_pct": 2.0,
-      "shares": 800
+      "shares": 300
     },
     {
       "ticker": "600519.SS",
       "name": "贵州茅台",
       "industry": "食品饮料",
-      "last_price": 1564.17,
-      "pure_ai_alpha": 0.2160852449205887,
+      "last_price": 1568.0,
+      "pure_ai_alpha": 0.43629910821135914,
       "opt_weight_pct": 2.0,
       "shares": 0
     },
     {
-      "ticker": "601166.SS",
-      "name": "兴业银行",
-      "industry": "银行金融",
-      "last_price": 20.33,
-      "pure_ai_alpha": 0.14828821533632774,
+      "ticker": "600690.SS",
+      "name": "海尔智家",
+      "industry": "家用电器",
+      "last_price": 23.52,
+      "pure_ai_alpha": 0.433008115499651,
       "opt_weight_pct": 2.0,
-      "shares": 900
+      "shares": 800
+    },
+    {
+      "ticker": "600900.SS",
+      "name": "长江电力",
+      "industry": "公用事业",
+      "last_price": 31.17,
+      "pure_ai_alpha": 0.39731724481344005,
+      "opt_weight_pct": 2.0,
+      "shares": 600
     }
   ]
 }
