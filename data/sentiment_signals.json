@@ -1,12 +1,24 @@
 {
-  "audit_time": "2026-12-31 22:15:18",
+  "audit_time": "2026-12-31 22:30:23",
   "total_news_scanned": 100,
-  "relevant_events_found": 14,
+  "relevant_events_found": 15,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
   "stock_sentiment_summary": {},
   "recent_analyzed_news": [
+    {
+      "timestamp": "2027-01-01 14:16:19",
+      "text": "【2026年度冠军基金业绩接近翻倍】2026年A股行情正式收官，基金业绩年度榜单也随之出炉。这一年，A股先扬后挫：二季度科技主线极致单边上扬，下半年整体承压。全年沪深300指数下跌13.91%，创业板指跌幅达30.47%。上半年全市场199只主动权益基金收益翻倍，而走完全年，已无一只“翻倍基”。在这样的市场环境中，主动权益基金年度排名出现明显分化。全市场5048只主动权益基金（按基金主代码计）2026年平均单位净值增长率为-12.12%，仅957只产品取得正收益，正收益占比为18.96%，年度回报率首尾相差166个百分点。（中国基金报）",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2027-01-01 14:14:19",
       "text": "【金鹰重工：目前暂无股份回购或增持计划】近日，公司回答表示，公司目前暂无股份回购或增持计划。股份回购需综合考虑公司财务状况、现金流、股价表现及股东回报安排等因素。公司将结合自身实际研究论证，后续如有相关安排，将及时履行信息披露义务。",
