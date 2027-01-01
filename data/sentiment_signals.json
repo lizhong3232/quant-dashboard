@@ -1,7 +1,7 @@
 {
-  "audit_time": "2026-12-31 19:15:14",
+  "audit_time": "2026-12-31 19:30:16",
   "total_news_scanned": 100,
-  "relevant_events_found": 19,
+  "relevant_events_found": 18,
   "black_swan_count": 0,
   "black_swan_alerts": [],
   "positive_catalysts": [],
@@ -14,18 +14,21 @@
       "latest_events": [
         "行业资讯/宏观动态"
       ]
-    },
-    "600030.SS": {
-      "ticker": "600030.SS",
-      "name": "中信证券",
-      "avg_sentiment": 0.0,
-      "news_count": 1,
-      "latest_events": [
-        "行业资讯/宏观动态"
-      ]
     }
   },
   "recent_analyzed_news": [
+    {
+      "timestamp": "2027-01-01 11:15:59",
+      "text": "【印度央行行长称加息对经济增长影响有限】印度央行行长桑杰·马尔霍特拉（Sanjay Malhotra）表示，印度经济足够强劲，能够抵御12月份大幅加息带来的冲击；他同时淡化了人们对经济放缓的担忧。马尔霍特拉在周五发表的一篇采访中表示：“经济活动依然稳健，宏观经济基本面强劲，营商环境良好，政府也持续致力于推动改革与增长。因此，经济增长所付出的代价相当小。”马尔霍特拉表示，鉴于经济活动强劲、产能利用率保持高位且需求旺盛，加息对投资的影响预计将较为有限。他指出，紧缩政策的幅度和持续时间目前尚无法预知，货币政策的走向将取决于相关数据；他还补充道，这种审慎的紧缩立场意味着短期内不会出现降息。",
+      "analysis": {
+        "matched_tickers": [],
+        "matched_names": [],
+        "event_category": "温和经营利好",
+        "sentiment_score": 0.4,
+        "is_black_swan": false,
+        "action_signal": "MILD_POSITIVE"
+      }
+    },
     {
       "timestamp": "2027-01-01 10:38:40",
       "text": "【上海口岸2026年全年出入境人员数量超4395.7万人次】从上海边检机关获悉，2026年全年，上海边检机关累计查验出入境人员超4395.7万人次，同比增长2.4%；查验出入境（港）交通运输工具29.8万架（艘）次。从国际航线持续拓展、外籍人员往来日益频繁，到国际航运蓬勃发展、邮轮旅游新业态加快培育，上海口岸人员和货物跨境流动更加活跃，国际开放枢纽功能持续增强。",
@@ -196,18 +199,6 @@
         "sentiment_score": -0.4,
         "is_black_swan": false,
         "action_signal": "TRIM_RISK"
-      }
-    },
-    {
-      "timestamp": "2027-01-01 08:52:28",
-      "text": "【横琴口岸单日出入境车流首破1.5万辆次】记者从珠海边检总站横琴边检站获悉，2026年12月31日，横琴口岸单日出入境车流突破1.5万辆次，创下口岸启用以来单日车流的历史新高。据了解，2026年以来，横琴口岸车流持续高位运行。横琴边检站数据显示，2026年全年，横琴边检站共查验出入境车辆超468万辆次，同比增长34.0%，出入境车流总量位居全国口岸第三。(大湾区之声)",
-      "analysis": {
-        "matched_tickers": [],
-        "matched_names": [],
-        "event_category": "温和经营利好",
-        "sentiment_score": 0.4,
-        "is_black_swan": false,
-        "action_signal": "MILD_POSITIVE"
       }
     }
   ]
